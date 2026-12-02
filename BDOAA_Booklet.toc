@@ -12,7 +12,7 @@
 \contentsline {subsection}{\numberline {}১.৯}{১০}{section*.11}%
 \contentsline {subsection}{\numberline {}১.১০}{১১}{section*.12}%
 \contentsline {subsection}{\numberline {}১.১১}{১১}{section*.13}%
-\contentsline {subsection}{\numberline {}১.১২}{১১}{section*.14}%
+\contentsline {subsection}{\numberline {}১.১২}{১২}{section*.14}%
 \contentsline {subsection}{\numberline {}১.১৩}{১২}{section*.15}%
 \contentsline {subsection}{\numberline {}১.১৪}{১৩}{section*.16}%
 \contentsline {subsection}{\numberline {}১.১৫}{১৪}{section*.17}%

@@ -25,7 +25,7 @@ Use the latest user instruction when it explicitly changes a preference. Do not 
 
 - Edit the existing reference rather than duplicating its rules in this file.
 - Keep stable BS IDs, including the two original occurrences of কোনরূপ → কোনোরূপ (BS-024 and BS-032).
-- Add new rules under the appropriate topic with the next unused BS ID.
+- Add new rules to the single alphabetical table with the next unused BS ID. Sort by the Bangla wrong/avoided form using Bangla locale collation, preserve existing IDs, and retain the topic in its own column.
 - Keep long explanations and examples under the corresponding note anchor.
 - Preserve every original mapping, condition, explanation, example, and duplicate during organization-only edits.
 - Keep editorial review comments separate from source text. Never present a suspected correction as approved.

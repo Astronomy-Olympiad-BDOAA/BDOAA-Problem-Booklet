@@ -24,10 +24,10 @@ Use the latest user instruction when it explicitly changes a preference. Do not 
 ## Maintain the reference
 
 - Edit the existing reference rather than duplicating its rules in this file.
-- Keep stable BS IDs, including the two original occurrences of কোনরূপ → কোনোরূপ (BS-024 and BS-032).
+- Keep stable BS IDs. Merge duplicate rules into one existing entry and preserve any distinct explanations, examples, or conditions. BS-032 is retired into BS-024; do not reuse retired IDs.
 - Add new rules to the single alphabetical table with the next unused BS ID. Sort by the Bangla wrong/avoided form using Bangla locale collation, preserve existing IDs, and retain the topic in its own column.
 - Keep long explanations and examples under the corresponding note anchor.
-- Preserve every original mapping, condition, explanation, example, and duplicate during organization-only edits.
+- Preserve every distinct mapping, condition, explanation, and example. Before adding a rule, check for an existing entry and update it instead of creating a duplicate.
 - Keep editorial review comments separate from source text. Never present a suspected correction as approved.
 - When the user approves a substantive correction, update both the table and its explanation, resolve the corresponding review flag, and record the supplied source or approval in that note.
 - Keep YAML metadata and the reference link intact.

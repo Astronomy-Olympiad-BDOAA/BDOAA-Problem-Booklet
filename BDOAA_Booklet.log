@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.10.28)  7 DEC 2026 15:42
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.10.28)  7 DEC 2026 23:15
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1877,42 +1877,56 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [15]
+[16]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [16]
-[17]
-Overfull \hbox (4.52896pt too wide) in paragraph at lines 1001--1002
+ [17]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [18]
+Overfull \hbox (0.75671pt too wide) in paragraph at lines 1063--1064
+\TU/bmfont/m/n/10 পর্যায়কালের \OT1/lmr/m/n/10 ($\OT1/cmr/m/n/10 365\OML/cmm/m/
+it/10 :\OT1/cmr/m/n/10 242190402$ \TU/bmfont/m/n/10 দিন\OT1/lmr/m/n/10 ) \TU/bm
+font/m/n/10 সাথে হুবহু মিলে যায়। তবে পৃথিবীর অক্ষীয় অয়নচলনের
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [19]
+[20]
+Overfull \hbox (4.52896pt too wide) in paragraph at lines 1096--1097
 []\OT1/lmr/m/n/10 What was the altitude of the Sun, $\OML/cmm/m/it/10 a[]$ \OT1
 /lmr/m/n/10 at that time in the afternoon? [] 
  []
 
 File: ./images/bdoaa19_r_moon.png Graphic file (type bmp)
 <./images/bdoaa19_r_moon.png>
-[18
+[21
 
 ]
 File: ./images/bdoaa18_r_moon.png Graphic file (type bmp)
 <./images/bdoaa18_r_moon.png>
- [19]
-Overfull \hbox (6.86147pt too wide) in paragraph at lines 1082--1083
+ [22]
+Overfull \hbox (6.86147pt too wide) in paragraph at lines 1177--1178
 []\OT1/lmr/m/n/10 On 12 May, Bangladesh launched its first geostationary satell
 ite, Bangabandhu
  []
 
 
-Overfull \hbox (18.8958pt too wide) in paragraph at lines 1092--1093
+Overfull \hbox (18.8958pt too wide) in paragraph at lines 1187--1188
 []\OT1/lmr/m/n/10 What percentage of Earth's total surface area is visible from
  a geostationary
  []
 
 
-Overfull \hbox (3.81079pt too wide) in paragraph at lines 1096--1097
+Overfull \hbox (3.81079pt too wide) in paragraph at lines 1191--1192
 []\OT1/lmr/m/n/10 What is the maximum latitude from which the satellite can be 
 observed?
  []
 
 
-Overfull \hbox (5.0317pt too wide) in paragraph at lines 1102--1103
+Overfull \hbox (5.0317pt too wide) in paragraph at lines 1197--1198
 []\TU/bmfont/m/n/10 বঙ্গবন্ধু\OT1/lmr/m/n/10 -\TU/bmfont/m/n/10 ১ স্যাটেলাইট ঠি
 ক ইন্দোনেশিয়ার মাথার উপরে অবস্থিত। অর্থাৎ\OT1/lmr/m/n/10 , \TU/bmfont/m/n/10 এট
 ি সরাসরি বাংলাদেশের
@@ -1921,16 +1935,16 @@ Overfull \hbox (5.0317pt too wide) in paragraph at lines 1102--1103
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [20]
-[21]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [22]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
  [23]
 [24]
-Overfull \hbox (8.81952pt too wide) in paragraph at lines 1299--1300
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [25]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [26]
+[27]
+Overfull \hbox (8.81952pt too wide) in paragraph at lines 1394--1395
 []\TU/bmfont/m/n/10 ত্রুটিপূর্ণ যন্ত্রে পর্যবেক্ষিত গ্লোবুলার ক্লাস্টারটির সমন্
 বিত আপাত ঔজ্জ্বল্য \OT1/lmr/m/n/10 (Combined Apparent
  []
@@ -1938,16 +1952,16 @@ Overfull \hbox (8.81952pt too wide) in paragraph at lines 1299--1300
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [25
+ [28
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [26]
+ [29]
 LaTeX Font Info:    Font shape `TU/bmfont/b/n' will be
-(Font)              scaled to size 7.59473pt on input line 1364.
+(Font)              scaled to size 7.59473pt on input line 1459.
 
-Overfull \hbox (5.09451pt too wide) in paragraph at lines 1372--1373
+Overfull \hbox (5.09451pt too wide) in paragraph at lines 1467--1468
 []\OT1/lmr/m/n/10 Calculate the star's apparent bolometric magnitude, absolute 
 bolometric
  []
@@ -1955,22 +1969,22 @@ bolometric
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [27]
+ [30]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [28]
-[29]
-Overfull \hbox (16.1421pt too wide) in paragraph at lines 1446--1447
+ [31]
+[32]
+Overfull \hbox (16.1421pt too wide) in paragraph at lines 1541--1542
 []\OT1/lmr/m/n/10 Assuming diffraction-limited performance, calculate the minim
 um aperture
  []
 
-[30] [31]
+[33] [34]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [32]
-[33]
-Overfull \hbox (1.59322pt too wide) in paragraph at lines 1567--1568
+ [35]
+[36]
+Overfull \hbox (1.59322pt too wide) in paragraph at lines 1662--1663
 []\OT1/lmr/m/n/10 Calculate the luminosity of the star, defined as the total en
 ergy radiated
  []
@@ -1978,17 +1992,17 @@ ergy radiated
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [34
+ [37
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [35]
+ [38]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [36]
-[37]
-Overfull \hbox (2.81706pt too wide) in paragraph at lines 1742--1743
+ [39]
+[40]
+Overfull \hbox (2.81706pt too wide) in paragraph at lines 1837--1838
 []\OT1/lmr/m/n/10 What is the ratio of the luminosities of Awesome 1 and Awesom
 e 2? [] 
  []
@@ -1996,62 +2010,62 @@ e 2? []
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [38]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [39]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [40]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
  [41]
-[42] [43]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [42]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [43]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [44]
+[45] [46]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [45]
-[46]
+ [47]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [48]
+[49]
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 6.64539pt on input line 1991.
+(Font)              scaled to size 6.64539pt on input line 2086.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [47
+ [50
 
 ]
 LaTeX Font Info:    Font shape `TU/bmfont/b/n' will be
-(Font)              scaled to size 11.39209pt on input line 2059.
+(Font)              scaled to size 11.39209pt on input line 2154.
 
-Underfull \hbox (badness 1394) in paragraph at lines 2110--2111
+Underfull \hbox (badness 1394) in paragraph at lines 2205--2206
 [][]\OT1/lmr/m/n/10 Two planets, X and Y, revolve
  []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [48]
+ [51]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [49]
+ [52]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [50]
-Overfull \hbox (3.91139pt too wide) in paragraph at lines 2174--2175
+ [53]
+Overfull \hbox (3.91139pt too wide) in paragraph at lines 2269--2270
 \OT1/lmr/m/n/10 with a period of $\OT1/cmr/m/n/10 400$ \OT1/lmr/m/n/10 days. As
 suming conservation of angular momentum
  []
 
 
-Overfull \hbox (3.74074pt too wide) in paragraph at lines 2180--2181
+Overfull \hbox (3.74074pt too wide) in paragraph at lines 2275--2276
 \OT1/lmr/m/n/10 selected contracted cloud lies entirely within the habitable zo
 ne. Neglect
  []
 
-[51]
-Overfull \hbox (5.84004pt too wide) in paragraph at lines 2227--2228
+[54]
+Overfull \hbox (5.84004pt too wide) in paragraph at lines 2322--2323
 []\OT1/lmr/m/n/10 What fraction of Earth's total surface area is visible from a
  geostationary
  []
@@ -2059,19 +2073,19 @@ Overfull \hbox (5.84004pt too wide) in paragraph at lines 2227--2228
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [52]
+ [55]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [53]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [54]
-[55] [56]
+ [56]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [57]
-[58]
-Overfull \hbox (9.96684pt too wide) in paragraph at lines 2470--2471
+[58] [59]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [60]
+[61]
+Overfull \hbox (9.96684pt too wide) in paragraph at lines 2565--2566
 []\OT1/lmr/m/n/10 The fastest space-ship built by hu-mans can travel at a speed
  of $\OT1/cmr/m/n/10 192 []$\OT1/lmr/m/n/10 .
  []
@@ -2079,9 +2093,9 @@ Overfull \hbox (9.96684pt too wide) in paragraph at lines 2470--2471
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [59]
-[60]
-Overfull \hbox (10.30396pt too wide) in paragraph at lines 2519--2520
+ [62]
+[63]
+Overfull \hbox (10.30396pt too wide) in paragraph at lines 2614--2615
 \OT1/lmr/m/n/10 (opposition) $\OT1/cmr/m/n/10 0\OML/cmm/m/it/10 :\OT1/cmr/m/n/1
 0 8$ \TU/bmfont/m/n/10 আর্কসেকেন্ড হিসেবে দেখা যায় এবং এর পৃষ্ঠের মহাকর্ষীয় ত্ব
 রণ $\OT1/cmr/m/n/10 1\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 35 []$
@@ -2090,8 +2104,8 @@ Overfull \hbox (10.30396pt too wide) in paragraph at lines 2519--2520
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [61]
-[62] 
+ [64]
+[65] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 
 Package lastpage Warning: The \pageref{LastPage} link does not work
@@ -2109,15 +2123,15 @@ L3 programming layer <2020/03/25>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `BDOAA_Booklet.out' has not changed.
-(rerunfilecheck)             Checksum: DE2952754865A4FC3435ACB4E1F3EDBC;8302.
+(rerunfilecheck)             Checksum: 224C25009EC89B4BF151616A11B78241;8833.
  ) 
 Here is how much of TeX's memory you used:
  37104 strings out of 470158
  805466 string characters out of 5477571
- 1254679 words of memory out of 5000000
+ 1255249 words of memory out of 5000000
  65074 multiletter control sequences out of 15000+600000
  705297 words of font info for 160 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  102i,13n,129p,1045b,1201s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on BDOAA_Booklet.pdf (68 pages).
+Output written on BDOAA_Booklet.pdf (71 pages).

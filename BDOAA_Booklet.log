@@ -1,6 +1,5 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.10.28)  11 DEC 2026 09:56
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.10.28)  22 DEC 2026 10:09
 entering extended mode
- restricted \write18 enabled.
  %&-line parsing enabled.
 **BDOAA_Booklet.tex
 (./BDOAA_Booklet.tex
@@ -474,6 +473,9 @@ Package: enumitem 2025/02/06 v3.11 Customized lists
 \enit@inbox=\box57
 \enit@count@id=\count324
 \enitdp@description=\count325
+)
+(/usr/share/texlive/texmf-dist/tex/latex/needspace/needspace.sty
+Package: needspace 2025/03/13 v1.3e reserve vertical space
 )
 (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
@@ -1471,39 +1473,39 @@ See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.218 \newcounter{problem}
+l.219 \newcounter{problem}
                           [section]
 Your command was ignored.
 Type  I <command> <return>  to replace it with another command,
 or  <return>  to continue without it.
 
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 9.49341pt on input line 272.
+(Font)              scaled to size 9.49341pt on input line 273.
 (./BDOAA_Booklet.aux)
 \openout1 = `BDOAA_Booklet.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for U/mathx/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 272.
-LaTeX Font Info:    ... okay on input line 272.
-LaTeX Info: Command `\dddot' is already robust on input line 272.
-LaTeX Info: Command `\ddddot' is already robust on input line 272.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for U/mathx/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 273.
+LaTeX Font Info:    ... okay on input line 273.
+LaTeX Info: Command `\dddot' is already robust on input line 273.
+LaTeX Info: Command `\ddddot' is already robust on input line 273.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1511,58 +1513,58 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup12
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 272.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 272.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 272.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 272.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 272.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 272.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 272.
-LaTeX Font Info:    Redeclaring math accent \check on input line 272.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 272.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 272.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 272.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 272.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 272.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 273.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 273.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 273.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 273.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 273.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 273.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 273.
+LaTeX Font Info:    Redeclaring math accent \check on input line 273.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 273.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 273.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 273.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 273.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 273.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 272.
+(Font)              `operators' in the math version `normal' on input line 273.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 272.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 273.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 272.
+(Font)              `operators' in the math version `bold' on input line 273.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 272.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 273.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 272.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 272.
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 272.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 272.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 272.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 273.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 272.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 272.
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 272.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 273.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 272.
-Package hyperref Info: Link coloring OFF on input line 272.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 273.
+Package hyperref Info: Link coloring OFF on input line 273.
  (./BDOAA_Booklet.out) (./BDOAA_Booklet.out)
 \@outlinefile=\write4
 \openout4 = `BDOAA_Booklet.out'.
@@ -1606,7 +1608,7 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: wrapfig package is loaded.
 Package caption Info: End \AtBeginDocument code.
 Package translations Info: no dictionary file `translations-basic-dictionary-be
-ngali.trsl' found. on input line 272.
+ngali.trsl' found. on input line 273.
 
 Package polyglossia Warning: Unknown Bengali numeral `Bengali'
 
@@ -1616,7 +1618,7 @@ Package polyglossia Warning: Unknown Bengali numeral `Bengali'
 
 Package polyglossia Warning: Unknown Bengali numeral `Bengali'
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 278.
+Package hyperref Info: Option `pageanchor' set `false' on input line 279.
 
 ! Package polyglossia Error: The current main sans serif font,
 (polyglossia)                lmsans10-regular, does not contain the
@@ -1627,7 +1629,7 @@ Package hyperref Info: Option `pageanchor' set `false' on input line 278.
 Type <return> to continue.
  ...                                              
                                                   
-l.333 ^^I^^I^^I^^I\sffamily
+l.334 ^^I^^I^^I^^I\sffamily
                            \bfseries
 
 LaTeX does not know anything more about this error, sorry.
@@ -1637,7 +1639,7 @@ If that doesn't work, type X <return> to quit.
 
 
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 3
-35.
+36.
 (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -1651,7 +1653,7 @@ File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 Type <return> to continue.
  ...                                              
                                                   
-l.360 ^^I^^I^^I^^I^^I\sffamily
+l.361 ^^I^^I^^I^^I^^I\sffamily
                               \bfseries
 
 LaTeX does not know anything more about this error, sorry.
@@ -1672,7 +1674,7 @@ File: ./images/cover00.jpg Graphic file (type bmp)
 Type <return> to continue.
  ...                                              
                                                   
-l.416 ^^I^^I^^I^^I\sffamily
+l.417 ^^I^^I^^I^^I\sffamily
                            \bfseries
 
 LaTeX does not know anything more about this error, sorry.
@@ -1685,42 +1687,42 @@ If that doesn't work, type X <return> to quit.
 
 ]
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 20.8855pt on input line 441.
+(Font)              scaled to size 20.8855pt on input line 442.
 
 
 LaTeX Font Warning: Font shape `TU/bmfont/m/sc' undefined
-(Font)              using `TU/bmfont/m/n' instead on input line 443.
+(Font)              using `TU/bmfont/m/n' instead on input line 444.
 
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 16.1388pt on input line 448.
+(Font)              scaled to size 16.1388pt on input line 449.
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 14.24011pt on input line 454.
+(Font)              scaled to size 14.24011pt on input line 455.
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 11.39209pt on input line 466.
+(Font)              scaled to size 11.39209pt on input line 467.
 File: ./images/bdoaa_logo.png Graphic file (type bmp)
 <./images/bdoaa_logo.png>
 [2]
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 8.54407pt on input line 492.
+(Font)              scaled to size 8.54407pt on input line 493.
 LaTeX Font Info:    Font shape `TU/bmfont/b/n' will be
-(Font)              scaled to size 8.54407pt on input line 494.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 516
+(Font)              scaled to size 8.54407pt on input line 495.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 517
 .
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 516
+LaTeX Font Info:    Trying to load font information for U+msb on input line 517
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 5.69604pt on input line 516.
+(Font)              scaled to size 5.69604pt on input line 517.
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 7.59473pt on input line 526.
+(Font)              scaled to size 7.59473pt on input line 527.
 LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 
-527.
+528.
 
 (/usr/share/texmf/tex/latex/lm/ot1lmtt.fd
 File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -1728,9 +1730,9 @@ File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 
 ]
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 13.6705pt on input line 552.
+(Font)              scaled to size 13.6705pt on input line 553.
 LaTeX Font Info:    Font shape `TU/bmfont/b/n' will be
-(Font)              scaled to size 13.6705pt on input line 552.
+(Font)              scaled to size 13.6705pt on input line 553.
  (./BDOAA_Booklet.toc
 
 Package polyglossia Warning: Unknown Bengali numeral `Bengali'
@@ -1755,37 +1757,37 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [3]
-Overfull \hbox (3.57384pt too wide) in paragraph at lines 581--582
+Overfull \hbox (3.57384pt too wide) in paragraph at lines 582--583
 \OT1/lmr/m/n/10 of young students are discovering astronomy through education, 
 competitions,
  []
 
 
-Overfull \hbox (15.54094pt too wide) in paragraph at lines 583--584
+Overfull \hbox (15.54094pt too wide) in paragraph at lines 584--585
 \OT1/lmr/m/n/10 challenge students to approach unfamiliar problems using fundam
 ental principles
  []
 
 
-Overfull \hbox (5.34808pt too wide) in paragraph at lines 583--584
+Overfull \hbox (5.34808pt too wide) in paragraph at lines 584--585
 \OT1/lmr/m/n/10 to explore astronomy and astrophysics through challenging scien
 tific problems. 
  []
 
 
-Overfull \hbox (0.85165pt too wide) in paragraph at lines 585--586
+Overfull \hbox (0.85165pt too wide) in paragraph at lines 586--587
 \OT1/lmr/m/n/10 and the interpretation of observational data. It is inherently 
 interdisciplinary,
  []
 
 
-Overfull \hbox (24.97035pt too wide) in paragraph at lines 585--586
+Overfull \hbox (24.97035pt too wide) in paragraph at lines 586--587
 \OT1/lmr/m/n/10 bringing together geometry, mathematics, statistics, physics, c
 hemistry, geography,
  []
 
 
-Overfull \hbox (8.05684pt too wide) in paragraph at lines 585--586
+Overfull \hbox (8.05684pt too wide) in paragraph at lines 586--587
 \OT1/lmr/m/n/10 preparing for an Astronomy Olympiad requires a broader perspect
 ive: students
  []
@@ -1793,33 +1795,33 @@ ive: students
 [1
 
 ]
-Overfull \hbox (7.04218pt too wide) in paragraph at lines 589--590
+Overfull \hbox (7.04218pt too wide) in paragraph at lines 590--591
 []\OT1/lmr/m/n/10 BDOAA's mission extends beyond preparing students for interna
 tional medals.
  []
 
 LaTeX Font Info:    Font shape `TU/bmfont/m/it' will be
-(Font)              scaled to size 9.49341pt on input line 591.
+(Font)              scaled to size 9.49341pt on input line 592.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [2]
-Overfull \hbox (19.32611pt too wide) in paragraph at lines 593--594
+Overfull \hbox (19.32611pt too wide) in paragraph at lines 594--595
 \OT1/lmr/m/n/10 geometrical intuition, sound physical reasoning, and familiarit
 y with astronomical
  []
 
 
-Overfull \hbox (26.10838pt too wide) in paragraph at lines 595--596
+Overfull \hbox (26.10838pt too wide) in paragraph at lines 596--597
 \OT1/lmr/m/n/10 Problems may require students to combine several concepts, inte
 rpret observational
  []
 
 [3]
 LaTeX Font Info:    Font shape `TU/bttfont/m/n' will be
-(Font)              scaled to size 8.00003pt on input line 600.
+(Font)              scaled to size 8.00003pt on input line 601.
 
-Overfull \hbox (19.77405pt too wide) in paragraph at lines 602--603
+Overfull \hbox (19.77405pt too wide) in paragraph at lines 603--604
 []\OT1/lmr/m/n/10 Readers are encouraged to attempt the problems independently,
  draw appropriate
  []
@@ -1828,9 +1830,9 @@ Overfull \hbox (19.77405pt too wide) in paragraph at lines 602--603
 
 ]
 LaTeX Font Info:    Font shape `TU/bmfont/m/sc' will be
-(Font)              scaled to size 8.54407pt on input line 626.
+(Font)              scaled to size 8.54407pt on input line 627.
 LaTeX Font Info:    Font shape `TU/bmfont/m/it' will be
-(Font)              scaled to size 8.54407pt on input line 649.
+(Font)              scaled to size 8.54407pt on input line 650.
  [5
 
 ] [6
@@ -1845,8 +1847,13 @@ File: ./images/bdoaa20_r_01.png Graphic file (type bmp)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [9]
+Overfull \hbox (1.1736pt too wide) in paragraph at lines 784--785
+[]\TU/bmfont/m/n/10 গ্রহ দুটিকে আলাদাভাবে শনাক্ত করতে একটি আদর্শ অপবর্তন\OT1/lm
+r/m/n/10 -\TU/bmfont/m/n/10 সীমিত \OT1/lmr/m/n/10 (diffraction-limited)
+ []
+
 [10]
-Overfull \hbox (7.04929pt too wide) in paragraph at lines 814--815
+Overfull \hbox (7.04929pt too wide) in paragraph at lines 815--816
 []\OT1/lmr/m/n/10 During the 3rd century BC, Eratosthenes---a Greek mathematici
 an---measured
  []
@@ -1875,14 +1882,14 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [19
 
 ]
-Overfull \hbox (0.75671pt too wide) in paragraph at lines 1068--1069
+Overfull \hbox (0.75671pt too wide) in paragraph at lines 1069--1070
 \TU/bmfont/m/n/10 পর্যায়কালের \OT1/lmr/m/n/10 ($\OT1/cmr/m/n/10 365\OML/cmm/m/
 it/10 :\OT1/cmr/m/n/10 242190402$ \TU/bmfont/m/n/10 দিন\OT1/lmr/m/n/10 ) \TU/bm
 font/m/n/10 সাথে হুবহু মিলে যায়। তবে পৃথিবীর অক্ষীয় অয়নচলনের
  []
 
 [20]
-Overfull \hbox (4.52896pt too wide) in paragraph at lines 1101--1102
+Overfull \hbox (4.52896pt too wide) in paragraph at lines 1102--1103
 []\OT1/lmr/m/n/10 What was the altitude of the Sun, $\OML/cmm/m/it/10 a[]$ \OT1
 /lmr/m/n/10 at that time in the afternoon? [] 
  []
@@ -1892,7 +1899,7 @@ File: ./images/bdoaa19_r_moon.png Graphic file (type bmp)
 [21
 
 ]
-Underfull \hbox (badness 3514) in paragraph at lines 1134--1134
+Underfull \hbox (badness 3514) in paragraph at lines 1135--1135
 []\TU/bmfont/m/n/10 সাধারণত দিনের আকাশের পৃষ্ঠ ঔজ্জ্বল্য মান \OT1/lmr/m/n/10 (s
 urface magnitude) \TU/bmfont/m/n/10 থাকে
  []
@@ -1903,45 +1910,44 @@ File: ./images/bdoaa18_r_moon.png Graphic file (type bmp)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [22]
-Overfull \hbox (6.86147pt too wide) in paragraph at lines 1182--1183
+Overfull \hbox (6.86147pt too wide) in paragraph at lines 1183--1184
 []\OT1/lmr/m/n/10 On 12 May, Bangladesh launched its first geostationary satell
 ite, Bangabandhu
  []
 
 
-Overfull \hbox (18.8958pt too wide) in paragraph at lines 1192--1193
+Overfull \hbox (18.8958pt too wide) in paragraph at lines 1193--1194
 []\OT1/lmr/m/n/10 What percentage of Earth's total surface area is visible from
  a geostationary
  []
 
 
-Overfull \hbox (3.81079pt too wide) in paragraph at lines 1196--1197
+Overfull \hbox (3.81079pt too wide) in paragraph at lines 1197--1198
 []\OT1/lmr/m/n/10 What is the maximum latitude from which the satellite can be 
 observed?
  []
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [23]
-Overfull \hbox (5.0317pt too wide) in paragraph at lines 1202--1203
+[23]
+Overfull \hbox (5.0317pt too wide) in paragraph at lines 1204--1205
 []\TU/bmfont/m/n/10 বঙ্গবন্ধু স্যাটেলাইট\OT1/lmr/m/n/10 -\TU/bmfont/m/n/10 ১ ঠি
 ক ইন্দোনেশিয়ার মাথার উপরে অবস্থিত। অর্থাৎ\OT1/lmr/m/n/10 , \TU/bmfont/m/n/10 এট
 ি সরাসরি বাংলাদেশের
  []
 
-[24]
+[24] [25
+
+] [26
+
+] [27
+
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [25]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [28
 
- [26]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [27]
-[28] [29]
-Overfull \hbox (8.81952pt too wide) in paragraph at lines 1440--1441
+]
+[29] [30]
+Overfull \hbox (8.81952pt too wide) in paragraph at lines 1452--1453
 []\TU/bmfont/m/n/10 ত্রুটিপূর্ণ যন্ত্রে পর্যবেক্ষিত গ্লোবুলার ক্লাস্টারটির সমন্
 বিত আপাত ঔজ্জ্বল্য \OT1/lmr/m/n/10 (Combined Apparent
  []
@@ -1949,16 +1955,16 @@ Overfull \hbox (8.81952pt too wide) in paragraph at lines 1440--1441
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [30
+ [31
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [31]
+ [32]
 LaTeX Font Info:    Font shape `TU/bmfont/b/n' will be
-(Font)              scaled to size 7.59473pt on input line 1505.
+(Font)              scaled to size 7.59473pt on input line 1517.
 
-Overfull \hbox (5.09451pt too wide) in paragraph at lines 1513--1514
+Overfull \hbox (5.09451pt too wide) in paragraph at lines 1525--1526
 []\OT1/lmr/m/n/10 Calculate the star's apparent bolometric magnitude, absolute 
 bolometric
  []
@@ -1966,22 +1972,22 @@ bolometric
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [32]
+ [33]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [33]
-[34]
-Overfull \hbox (16.1421pt too wide) in paragraph at lines 1587--1588
+ [34]
+[35]
+Overfull \hbox (16.1421pt too wide) in paragraph at lines 1599--1600
 []\OT1/lmr/m/n/10 Assuming diffraction-limited performance, calculate the minim
 um aperture
  []
 
-[35] [36]
+[36] [37]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [37]
-[38]
-Overfull \hbox (1.59322pt too wide) in paragraph at lines 1708--1709
+ [38]
+[39]
+Overfull \hbox (1.59322pt too wide) in paragraph at lines 1720--1721
 []\OT1/lmr/m/n/10 Calculate the luminosity of the star, defined as the total en
 ergy radiated
  []
@@ -1989,25 +1995,22 @@ ergy radiated
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [39
+ [40
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [40]
+ [41]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [41]
-[42]
-Overfull \hbox (2.81706pt too wide) in paragraph at lines 1883--1884
+ [42]
+[43]
+Overfull \hbox (2.81706pt too wide) in paragraph at lines 1895--1896
 []\OT1/lmr/m/n/10 What is the ratio of the luminosities of Awesome 1 and Awesom
 e 2? [] 
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [43]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [44]
@@ -2017,52 +2020,55 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [46]
-[47] [48]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [49]
+ [47]
+[48] [49]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [50]
-[51]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [51]
+[52]
 LaTeX Font Info:    Font shape `TU/bmfont/m/n' will be
-(Font)              scaled to size 6.64539pt on input line 2132.
+(Font)              scaled to size 6.64539pt on input line 2144.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [52
+ [53
 
 ]
 LaTeX Font Info:    Font shape `TU/bmfont/b/n' will be
-(Font)              scaled to size 11.39209pt on input line 2200.
+(Font)              scaled to size 11.39209pt on input line 2212.
 
-Underfull \hbox (badness 1394) in paragraph at lines 2251--2252
+Underfull \hbox (badness 1394) in paragraph at lines 2263--2264
 [][]\OT1/lmr/m/n/10 Two planets, X and Y, revolve
  []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [53]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
  [54]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [55]
-Overfull \hbox (3.91139pt too wide) in paragraph at lines 2315--2316
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [56]
+Overfull \hbox (3.91139pt too wide) in paragraph at lines 2327--2328
 \OT1/lmr/m/n/10 with a period of $\OT1/cmr/m/n/10 400$ \OT1/lmr/m/n/10 days. As
 suming conservation of angular momentum
  []
 
 
-Overfull \hbox (3.74074pt too wide) in paragraph at lines 2321--2322
+Overfull \hbox (3.74074pt too wide) in paragraph at lines 2333--2334
 \OT1/lmr/m/n/10 selected contracted cloud lies entirely within the habitable zo
 ne. Neglect
  []
 
-[56]
-Overfull \hbox (5.84004pt too wide) in paragraph at lines 2368--2369
+[57]
+Overfull \hbox (5.84004pt too wide) in paragraph at lines 2380--2381
 []\OT1/lmr/m/n/10 What fraction of Earth's total surface area is visible from a
  geostationary
  []
@@ -2070,19 +2076,19 @@ Overfull \hbox (5.84004pt too wide) in paragraph at lines 2368--2369
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [57]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
  [58]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [59]
-[60] [61]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [62]
-[63]
-Overfull \hbox (9.96684pt too wide) in paragraph at lines 2611--2612
+ [60]
+[61] [62]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [63]
+[64]
+Overfull \hbox (9.96684pt too wide) in paragraph at lines 2623--2624
 []\OT1/lmr/m/n/10 The fastest space-ship built by hu-mans can travel at a speed
  of $\OT1/cmr/m/n/10 192 []$\OT1/lmr/m/n/10 .
  []
@@ -2090,9 +2096,9 @@ Overfull \hbox (9.96684pt too wide) in paragraph at lines 2611--2612
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [64]
-[65]
-Overfull \hbox (10.30396pt too wide) in paragraph at lines 2660--2661
+ [65]
+[66]
+Overfull \hbox (10.30396pt too wide) in paragraph at lines 2672--2673
 \OT1/lmr/m/n/10 (opposition) $\OT1/cmr/m/n/10 0\OML/cmm/m/it/10 :\OT1/cmr/m/n/1
 0 8$ \TU/bmfont/m/n/10 আর্কসেকেন্ড হিসেবে দেখা যায় এবং এর পৃষ্ঠের মহাকর্ষীয় ত্ব
 রণ $\OT1/cmr/m/n/10 1\OML/cmm/m/it/10 :\OT1/cmr/m/n/10 35 []$
@@ -2101,8 +2107,8 @@ Overfull \hbox (10.30396pt too wide) in paragraph at lines 2660--2661
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [66]
-[67] 
+ [67]
+[68] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 
 Package lastpage Warning: The \pageref{LastPage} link does not work
@@ -2123,12 +2129,12 @@ Package rerunfilecheck Info: File `BDOAA_Booklet.out' has not changed.
 (rerunfilecheck)             Checksum: 1223CF1D9CCC1556A25CEFCEB1AB0AA6;8742.
  ) 
 Here is how much of TeX's memory you used:
- 37104 strings out of 470158
- 805466 string characters out of 5477571
- 1255154 words of memory out of 5000000
- 65074 multiletter control sequences out of 15000+600000
+ 37127 strings out of 470158
+ 806091 string characters out of 5477571
+ 1255416 words of memory out of 5000000
+ 65093 multiletter control sequences out of 15000+600000
  705297 words of font info for 160 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  102i,13n,129p,1045b,1201s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on BDOAA_Booklet.pdf (73 pages).
+Output written on BDOAA_Booklet.pdf (74 pages).

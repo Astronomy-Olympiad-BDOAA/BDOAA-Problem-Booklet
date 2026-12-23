@@ -1,0 +1,51 @@
+\pr{In Astronomy, Everything Is a Metal!}{N}{2024}
+
+\begin{center}
+\IfFileExists{images/bdoaa24_n_metals.jpg}{%
+  \includegraphics[width=0.53\linewidth]{images/bdoaa24_n_metals.jpg}%
+}{%
+  \fbox{\parbox{0.70\linewidth}{\centering\small
+  Astronomers: "Anything heavier than helium? That's a metal!"}}%
+}
+\end{center}
+
+In astronomy, every chemical element heavier than helium is conventionally called a \emph{metal}. To describe the gas in stellar interiors, treat each species $i$ as an ideal gas. Let $\rho$ be the total mass density, $X_i$ the mass fraction of species $i$, $A_i$ its atomic mass number, and $Z_i$ the charge of its nucleus (the number of electrons released when the atom is fully ionized). Use $m_{\mathrm H}=1.67\times10^{-27}~\mathrm{kg}$ for the hydrogen mass and $k_{\mathrm B}$ for Boltzmann's constant. The mean molecular weights $\mu_I$, $\mu_e$ and $\mu$ are dimensionless and defined relative to $m_{\mathrm H}$.
+
+জ্যোতির্বিজ্ঞানে হিলিয়ামের চেয়ে ভারী সব রাসায়নিক মৌলকে প্রচলিতভাবে \emph{ধাতু} বলা হয়। তারার অভ্যন্তরের গ্যাস বর্ণনা করতে প্রতিটি $i$-তম মৌলকে আদর্শ গ্যাস হিসেবে বিবেচনা করো। মোট ভরঘনত্ব $\rho$, মৌলটির ভর-ভগ্নাংশ $X_i$, পারমাণবিক ভরসংখ্যা $A_i$ এবং নিউক্লিয়াসের আধানসংখ্যা $Z_i$ (সম্পূর্ণ আয়নিত হলে পরমাণুটি যে সংখ্যক ইলেকট্রন মুক্ত করে) দ্বারা প্রকাশ করো। হাইড্রোজেনের ভর $m_{\mathrm H}=1.67\times10^{-27}~\mathrm{kg}$ এবং বোলৎসমানের ধ্রুবক $k_{\mathrm B}$ ব্যবহার করো। গড় আণবিক ভরসূচক $\mu_I$, $\mu_e$ ও $\mu$ মাত্রাহীন এবং $m_{\mathrm H}$-এর সাপেক্ষে সংজ্ঞায়িত।
+
+For a fully ionized mixture, the total gas pressure is the sum of the ion and electron partial pressures. If $n_i$ is the number density of the nuclei of species $i$, the ion and electron number densities are $n_I=\sum_i n_i$ and $n_e=\sum_i Z_i n_i$.
+
+সম্পূর্ণ আয়নিত গ্যাসে মোট চাপ হলো আয়ন ও ইলেকট্রনের আংশিক চাপের যোগফল। $i$-তম মৌলের নিউক্লিয়াসের সংখ্যাঘনত্ব $n_i$ হলে আয়ন ও ইলেকট্রনের সংখ্যাঘনত্ব যথাক্রমে $n_I=\sum_i n_i$ এবং $n_e=\sum_i Z_i n_i$।
+
+\[
+n_i=\frac{\rho X_i}{A_i m_{\mathrm H}},
+\qquad
+P_I=\frac{\rho k_{\mathrm B}T}{m_{\mathrm H}\mu_I},
+\qquad
+P_e=\frac{\rho k_{\mathrm B}T}{m_{\mathrm H}\mu_e}.
+\]
+
+\begin{enumerate}[a.]
+\item Express the total ideal-gas pressure in terms of the overall mean molecular weight $\mu$. \m{2}
+
+সামগ্রিক গড় আণবিক ভরসূচক $\mu$-এর সাহায্যে আদর্শ গ্যাসের মোট চাপ প্রকাশ করো।
+
+\item Derive a general expression for $\mu$ for a fully ionized mixture with mass fractions $X_i$, mass numbers $A_i$, and nuclear charges $Z_i$. \m{2}
+
+$X_i$ ভর-ভগ্নাংশ, $A_i$ ভরসংখ্যা ও $Z_i$ নিউক্লীয় আধানসংখ্যাবিশিষ্ট মৌলগুলোর সম্পূর্ণ আয়নিত গ্যাসের জন্য $\mu$-এর সাধারণ রাশি প্রতিপাদন করো।
+\end{enumerate}
+
+Astronomers group the mass fractions into hydrogen ($X$), helium ($Y$), and metals ($Z$), where $X+Y+Z=1$. For the Sun, take $X=0.707$, $Y=0.274$, and $Z=0.019$. Assume full ionization. For the remaining parts, neglect the small contribution of metals to the ion number, and neglect metals altogether when approximating $\mu_e$ in terms of $X$ alone.
+
+জ্যোতির্বিজ্ঞানীরা হাইড্রোজেন ($X$), হিলিয়াম ($Y$) ও ধাতুর ($Z$) ভর-ভগ্নাংশ আলাদাভাবে প্রকাশ করেন, যেখানে $X+Y+Z=1$। সূর্যের জন্য $X=0.707$, $Y=0.274$ ও $Z=0.019$ ধরো। সব মৌল সম্পূর্ণ আয়নিত। পরবর্তী অংশে আয়নের মোট সংখ্যায় ধাতুর ক্ষুদ্র অবদান উপেক্ষা করো এবং কেবল $X$-এর সাহায্যে $\mu_e$-এর আসন্ন রাশি নির্ণয়ের সময় ধাতুর অবদান সম্পূর্ণ উপেক্ষা করো।
+
+\begin{enumerate}[a.]
+\setcounter{enumi}{2}
+\item Estimate the mean molecular weight per ion, $\mu_I$, for the fully ionized gas in the Sun's interior. \m{3}
+
+সূর্যের অভ্যন্তরের সম্পূর্ণ আয়নিত গ্যাসের জন্য প্রতি আয়নের গড় আণবিক ভরসূচক $\mu_I$-এর আসন্ন মান নির্ণয় করো।
+
+\item Express the mean molecular weight per free electron, $\mu_e$, in terms of the hydrogen mass fraction $X$ alone. \m{3}
+
+কেবল হাইড্রোজেনের ভর-ভগ্নাংশ $X$-এর সাহায্যে প্রতি মুক্ত ইলেকট্রনের গড় আণবিক ভরসূচক $\mu_e$ প্রকাশ করো।
+\end{enumerate}

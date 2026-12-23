@@ -1411,19 +1411,15 @@ Assuming that the obliquity of the ecliptic is $\varepsilon=23.5^\circ$, the ast
 	সমস্যাটির পরিস্থিতির একটি পরিষ্কার ও চিহ্নিত চিত্র আঁকো। গোলকীয় ত্রিকোণমিতি ব্যবহার করে সূর্যের উন্নতি $h$, পর্যবেক্ষকের অক্ষাংশ $\phi_{obs}$, সূর্যের বিষুবলম্ব $\delta_\odot$ এবং ঘণ্টা কোণ (hour angle) $HA$-এর মধ্যে সাধারণ সম্পর্কটি প্রতিপাদন করো, যা দিনের যেকোনো সময়ের জন্য সত্য।
 
 	\newpage
-	\item Recalling that the observation was made at sunrise (that is, $h=0^\circ$), arrive at a special case of the final expression for subtask (a), known as the sunrise equation:
-	\[
-	\cos HA=-\tan\phi_{obs}\tan\delta_\odot
-	\]
-	and further use the spherical cosine law to obtain the expression for the azimuth of sunrise, $A_0$, in terms of $\phi_{obs}$ and $\delta_\odot$. \m{3}
+	\item Recalling that the observation was made at sunrise (that is, $h=0^\circ$), derive the special case of the expression from part (a), known as the sunrise equation. Then use the spherical law of cosines to express the azimuth of sunrise, $A_0$, in terms of $\phi_{obs}$ and $\delta_\odot$. \m{3}
 
-	মনে করো, পর্যবেক্ষণটি সূর্যোদয়ের সময় করা হয়েছিল (অর্থাৎ $h=0^\circ$)। এখান থেকে (a) অংশের চূড়ান্ত রাশিটির একটি বিশেষ রূপ নির্ণয় করো, যা সূর্যোদয় সমীকরণ নামে পরিচিত:
-	\[
-	\cos HA=-\tan\phi_{obs}\tan\delta_\odot
-	\]
-	এরপর গোলকীয় কোসাইন সূত্র ব্যবহার করে সূর্যোদয়ের দিগংশ $A_0$-কে $\phi_{obs}$ এবং $\delta_\odot$-এর মাধ্যমে প্রকাশ করো।
+\tমনে করো, পর্যবেক্ষণটি সূর্যোদয়ের সময় করা হয়েছিল (অর্থাৎ $h=0^\circ$)। এখান থেকে (a) অংশের চূড়ান্ত রাশিটির একটি বিশেষ রূপ, সূর্যোদয় সমীকরণ, প্রতিপাদন করো। এরপর গোলকীয় কোসাইন সূত্র ব্যবহার করে সূর্যোদয়ের দিগংশ $A_0$-কে $\phi_{obs}$ এবং $\delta_\odot$-এর মাধ্যমে প্রকাশ করো।
 
-	\item The Sun's declination takes values $\delta_\odot=+\varepsilon$ and $\delta_\odot=-\varepsilon$ during the summer and winter solstices, respectively. Hence, derive an expression relating the angular difference between the two sunrise points, $\Delta A$, the obliquity $\varepsilon$, and the observer's latitude $\phi_{obs}$. Using the given $\Delta A=54^\circ$, determine the latitude $\phi_{obs}$ of the observatory. \m{4}
+\t\[
+\t\cos HA=-\tan\phi_{obs}\tan\delta_\odot
+\t\]
+
+\t\item The Sun's declination takes values $\delta_\odot=+\varepsilon$ and $\delta_\odot=-\varepsilon$ during the summer and winter solstices, respectively. Hence, derive an expression relating the angular difference between the two sunrise points, $\Delta A$, the obliquity $\varepsilon$, and the observer's latitude $\phi_{obs}$. Using the given $\Delta A=54^\circ$, determine the latitude $\phi_{obs}$ of the observatory. \m{4}
 
 	কর্কটক্রান্তি ও মকরক্রান্তির সময় সূর্যের বিষুবলম্বের মান যথাক্রমে $\delta_\odot=+\varepsilon$ এবং $\delta_\odot=-\varepsilon$। এখান থেকে দুই সূর্যোদয় বিন্দুর মধ্যকার কৌণিক পার্থক্য $\Delta A$, ক্রান্তিকোণ $\varepsilon$ এবং পর্যবেক্ষকের অক্ষাংশ $\phi_{obs}$-এর মধ্যে সম্পর্ক স্থাপনকারী রাশিটি প্রতিপাদন করো। প্রদত্ত $\Delta A=54^\circ$ ব্যবহার করে মানমন্দিরের অক্ষাংশ $\phi_{obs}$ নির্ণয় করো।
 
@@ -1569,24 +1565,15 @@ An ant is observing the night sky on its way home. A nearby mango tree is $10~\m
 	
 	যদি সব পাতা তাদের অনুভূমিক অবস্থান অপরিবর্তিত রেখে উল্লম্বভাবে মাটিতে পড়ে, তাহলে গাছটির নিচের মাটিতে গড়ে কয় স্তর পাতা একটির উপর আরেকটি জমা হবে, তা নির্ণয় কর।
 	
-	\item While observing the full Moon from directly beneath the tree, the ant notices that the Moon appears dimmer because some of its light is blocked by the leaves. Assume that the Moon is directly overhead and that the transmitted fraction of moonlight follows the Beer--Lambert law,
-	
-	\[
-	\frac{f}{f_0}=e^{-\tau},
-	\qquad \tau=nAh,
-	\]
-	
-	where $n$ is the number of leaves per unit volume, $A$ is the area of each leaf, and $h$ is the height of the canopy. If the unobstructed full Moon has an apparent magnitude of $m_0=-12.6$, calculate its apparent magnitude as observed by the ant. \m{4}
-	
-	পূর্ণিমার চাঁদ পর্যবেক্ষণ করার সময় গাছটির ঠিক নিচে অবস্থানকারী পিঁপড়াটি লক্ষ্য করল, পাতাগুলোর কারণে চাঁদের আলো কিছুটা ক্ষীণ হয়ে গেছে। ধরে নাও, চাঁদ ঠিক মাথার উপরে অবস্থান করছে এবং পাতার মধ্য দিয়ে অতিক্রান্ত আলোর পরিমাণ বিয়ার-ল্যাম্বার্টের সূত্র
-	
-	\[
-	\frac{f}{f_0}=e^{-\tau},
-	\qquad \tau=nAh
-	\]
-	
-	অনুসরণ করে। এখানে $n$ হলো একক আয়তনে পাতার সংখ্যা, $A$ প্রতিটি পাতার ক্ষেত্রফল এবং $h$ গাছটির মুকুটের উচ্চতা। বাধাহীন পূর্ণিমার চাঁদের আপাত ঔজ্জ্বল্য মান $m_0=-12.6$ হলে, পিঁপড়াটির কাছে চাঁদের আপাত ঔজ্জ্বল্য মান কত হবে?
-	
+	\item While observing the full Moon from directly beneath the tree, the ant notices that the Moon appears dimmer because some of its light is blocked by the leaves. Assume the Moon is directly overhead and the transmitted fraction of moonlight follows the Beer--Lambert law, where $n$ is the number of leaves per unit volume, $A$ is the area of each leaf, $h$ is the height of the canopy, and $\tau$ is the optical depth. If the unobstructed full Moon has an apparent magnitude of $m_0=-12.6$, calculate its apparent magnitude as observed by the ant. \m{4}
+
+\tপূর্ণিমার চাঁদ পর্যবেক্ষণের সময় গাছটির ঠিক নিচে অবস্থানকারী পিঁপড়াটি লক্ষ্য করল, পাতাগুলোর কারণে চাঁদের আলো কিছুটা ক্ষীণ হয়ে গেছে। ধরে নাও, চাঁদ ঠিক মাথার উপরে অবস্থান করছে এবং পাতার মধ্য দিয়ে অতিক্রান্ত আলোর পরিমাণ বিয়ার--ল্যাম্বার্টের সূত্র অনুসরণ করে। এখানে $n$ হলো একক আয়তনে পাতার সংখ্যা, $A$ প্রতিটি পাতার ক্ষেত্রফল, $h$ গাছটির মুকুটের উচ্চতা এবং $\tau$ হলো আলোকীয় গভীরতা (Optical Depth)। বাধাহীন পূর্ণিমার চাঁদের আপাত ঔজ্জ্বল্য মান $m_0=-12.6$ হলে, পিঁপড়াটির কাছে চাঁদের আপাত ঔজ্জ্বল্য মান কত হবে?
+
+\t\[
+\t\frac{f}{f_0}=e^{-\tau},
+\t\qquad \tau=nAh
+\t\]
+
 \end{enumerate}
 
 
@@ -2347,29 +2334,15 @@ All cloud centers lie in the same orbital plane. Treat the clouds as idealized u
 	
 	প্রদত্ত ভর ও চূড়ান্ত ঘনত্ব ব্যবহার করে সংকুচিত মেঘটির ব্যাসার্ধ নির্ণয় করো। এরপর দৈবভাবে নির্বাচিত একটি সংকুচিত মেঘ সম্পূর্ণভাবে Habitable Zone-এর মধ্যে অবস্থান করার সম্ভাবনা নির্ণয় করো। মেঘগুলোর পারস্পরিক প্রভাব উপেক্ষা করো।
 	
-	\item A gas cloud can be disrupted by the tidal gravitational force of its host star if it approaches sufficiently close to the star.
-	
-	Treat the cloud as a fluid body of density $\rho_i$, held together only by its own gravity. Its approximate Roche limit is
-	
-	\[
-	d_R=2.44R_\star
-	\left(\frac{\rho_\star}{\rho_i}\right)^{1/3},
-	\]
-	
-	where $R_\star$ and $\rho_\star$ are the stellar radius and mean density.
-	
-	For a Sun-like star, take $R_\star=6.96\times10^8~\mathrm{m}$ and $\rho_\star=1408~\mathrm{kg\,m^{-3}}$.
-	
-	Calculate the approximate minimum distance from the center of the star at which the initial gas cloud can remain gravitationally intact. Express the result in AU. Use $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$. \m{4}
-	
-	একটি গ্যাসের মেঘ তার কেন্দ্রীয় তারার খুব কাছে এলে তারার জোয়ারীয় মহাকর্ষীয় বলের (Tidal Force) কারণে মেঘটি বিচ্ছিন্ন হয়ে যেতে পারে।
-	
-	মেঘটিকে $\rho_i$ ঘনত্বের একটি তরলসদৃশ গোলক ধরে উপরের Roche Limit-এর সূত্র ব্যবহার করো।
-	
-	সূর্যের মতো তারার জন্য $R_\star=6.96\times10^8~\mathrm{m}$ এবং $\rho_\star=1408~\mathrm{kg\,m^{-3}}$।
-	
-	তারার কেন্দ্র থেকে আনুমানিক সর্বনিম্ন কত দূরত্বে থাকলে প্রাথমিক গ্যাসের মেঘটি মহাকর্ষীয়ভাবে অক্ষত থাকতে পারবে? উত্তর AU এককে প্রকাশ করো।
-	
+	\item A gas cloud can be disrupted by the tidal gravitational force of its host star if it approaches sufficiently close to the star. Treat the cloud as a fluid body of density $\rho_i$, held together only by its own gravity. The approximate Roche limit $d_R$ is given below, where $R_\star$ and $\rho_\star$ are the star's radius and mean density. For a Sun-like star, take $R_\star=6.96\times10^8~\mathrm{m}$ and $\rho_\star=1408~\mathrm{kg\,m^{-3}}$. Calculate the minimum distance from the center of the star at which the initial gas cloud can remain gravitationally intact. Express the result in AU, using $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$. \m{4}
+
+\tএকটি গ্যাসের মেঘ তার কেন্দ্রীয় তারার খুব কাছে এলে তারার জোয়ারীয় মহাকর্ষীয় বলের (Tidal Force) কারণে মেঘটি বিচ্ছিন্ন হয়ে যেতে পারে। মেঘটিকে $\rho_i$ ঘনত্বের একটি তরলসদৃশ গোলক ধরে নিচের রোশ সীমার (Roche Limit) সূত্র ব্যবহার করো। এখানে $R_\star$ এবং $\rho_\star$ হলো তারার ব্যাসার্ধ ও গড় ঘনত্ব। সূর্যের মতো তারার জন্য $R_\star=6.96\times10^8~\mathrm{m}$ এবং $\rho_\star=1408~\mathrm{kg\,m^{-3}}$। তারার কেন্দ্র থেকে আনুমানিক সর্বনিম্ন কত দূরত্বে থাকলে প্রাথমিক গ্যাসের মেঘটি মহাকর্ষীয়ভাবে অক্ষত থাকতে পারবে? উত্তর AU এককে প্রকাশ করো। $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$ ব্যবহার করো।
+
+\t\[
+\td_R=2.44R_\star
+\t\left(\frac{\rho_\star}{\rho_i}\right)^{1/3}
+\t\]
+
 \end{enumerate}
 
 
@@ -2536,17 +2509,13 @@ Suppose you are in a satellite around the Earth. Something bad happened and the 
 
 মনে কর তুমি পৃথিবীর চারপাশে একটা কৃত্রিম উপগ্রহে আছো। কিছু অশুভ ঘটলো যার কারণে পৃথিবী যথেষ্ট পরিমাণ ভর হারালো। ভর হারানোর পূর্বে পৃথিবীর ভর ছিল $5.972\times10^{24}~\mathrm{kg}$।
 
-You measured that your distance from the Earth's surface is $12000~\mathrm{km}$. You also know that the Earth's radius is $6400~\mathrm{km}$. You're revolving around the Earth inside that satellite in $24$ hours. You have an astronomy book where you found all of Kepler's laws along with the equation
-\[
-T^2=\frac{4\pi^2}{GM}a^3
-\]
-where $T$ denotes the period and $a$ denotes the distance. Suppose the Earth has lost $P\times10^{24}~\mathrm{kg}$ of mass. Find the value of $P$. \m{3}
+You measured that your distance from Earth's surface is $12000~\mathrm{km}$. Earth's radius is $6400~\mathrm{km}$, and the satellite completes an orbit in $24$ hours. Your astronomy book gives Kepler's third-law equation, where $T$ is the orbital period, $a$ is the distance from Earth's center, and $M$ is Earth's remaining mass. Suppose Earth has lost $P\times10^{24}~\mathrm{kg}$ of mass. Find $P$. \m{3}
 
-তুমি মেপে দেখলে যে তুমি পৃথিবীপৃষ্ঠ থেকে $12000~\mathrm{km}$ উপরে আছো। তুমি এটাও জানো যে পৃথিবীর ব্যাসার্ধ $6400~\mathrm{km}$। কৃত্রিম উপগ্রহের ভিতরে বসে পৃথিবীর চারপাশে একবার ঘুরে আসতে তোমার $24~\mathrm{h}$ লাগে। তোমার কাছে একটা জ্যোতির্বিজ্ঞানের বইয়ে তুমি কেপলারে সব সূত্র আর একটা সমীকরণ খুঁজে পেলে:
+তুমি মেপে দেখলে যে তুমি পৃথিবীপৃষ্ঠ থেকে $12000~\mathrm{km}$ উপরে আছো। পৃথিবীর ব্যাসার্ধ $6400~\mathrm{km}$ এবং কৃত্রিম উপগ্রহটি $24$ ঘণ্টায় পৃথিবীকে একবার প্রদক্ষিণ করে। তোমার জ্যোতির্বিজ্ঞানের বইয়ে কেপলারের তৃতীয় সূত্রের নিচের সমীকরণটি দেওয়া আছে, যেখানে $T$ হলো আবর্তনকাল, $a$ হলো পৃথিবীর কেন্দ্র থেকে দূরত্ব এবং $M$ হলো ভর হারানোর পর পৃথিবীর অবশিষ্ট ভর। ধরে নাও, পৃথিবী $P\times10^{24}~\mathrm{kg}$ ভর হারিয়েছে। $P$-এর মান নির্ণয় করো।
+
 \[
 T^2=\frac{4\pi^2}{GM}a^3
 \]
-যেখানে $T$ হল ঘূর্ণনকাল এবং $a$ হলো কেন্দ্র হতে দূরত্ব। মনে কর যে পৃথিবী $P\times10^{24}~\mathrm{kg}$ পরিমাণ ভর হারালো, $P$ এর মান কত?
 
 Use the following value: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$.
 

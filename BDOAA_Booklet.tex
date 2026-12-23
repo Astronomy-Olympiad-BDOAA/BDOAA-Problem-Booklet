@@ -195,7 +195,7 @@ footskip=8mm
   \fancyhf{}%
   \fancyhead[LE]{%
     \footnotesize
-    \textcolor{covermain}{\bfseries\thepage}%
+    {\color{bdoaaInk}\bfseries\thepage}%
     \hspace{1.25em}%
     {\color{bdoaaMuted}\itshape\nouppercase{\leftmark}}%
   }%
@@ -203,7 +203,7 @@ footskip=8mm
     \footnotesize
     {\color{bdoaaMuted}\itshape\nouppercase{\leftmark}}%
     \hspace{1.25em}%
-    \textcolor{covermain}{\bfseries\thepage}%
+    {\color{bdoaaInk}\bfseries\thepage}%
   }%
   \renewcommand{\headrulewidth}{0.25pt}%
   \renewcommand{\headrule}{%
@@ -227,11 +227,11 @@ footskip=8mm
 % Problem source colour
 \definecolor{problemsource}{HTML}{777777}
 
-% Keep the round/year label and title together when a page breaks.
-% The accents are deliberately tiny; do not box the complete question.
+% A compact editorial heading: one fine coral edge, no floating rule.
+% Keep the title, its round/year credit and the first text together.
 \newcommand{\pr}[3]{%
-  \par\Needspace{5\baselineskip}%
-  \addvspace{1.25em}%
+  \par\Needspace{4\baselineskip}%
+  \addvspace{0.95em}%
   \refstepcounter{bdoaaproblem}%
   \phantomsection%
   \addcontentsline{toc}{subsection}{%
@@ -239,25 +239,21 @@ footskip=8mm
     \thebdoaaproblem
   }%
   \noindent
-  \begin{minipage}[c]{0.68\linewidth}
+  {\color{covermain}\rule[-0.27em]{1.5pt}{1.45em}}%
+  \hspace{0.65em}%
+  \begin{minipage}[c]{0.62\linewidth}%
     \raggedright
-    \bfseries
-    {\color{covermain}\thebdoaaproblem}\enspace #1%
+    \bfseries\color{bdoaaInk}%
+    \thebdoaaproblem\enspace #1%
   \end{minipage}%
   \hfill
-  \begin{minipage}[c]{0.30\linewidth}
+  \begin{minipage}[c]{0.27\linewidth}%
     \raggedleft
-    \normalfont\footnotesize
-    \color{bdoaaMuted}%
+    \normalfont\footnotesize\color{bdoaaMuted}%
     \textsc{BDOAA/#2/#3}%
   \end{minipage}%
   \par\nobreak
-  \vspace{0.15em}%
-  \noindent
-  {\color{coveraccent}\rule{0.14\linewidth}{1.0pt}}%
-  {\color{bdoaaHairline}\rule{0.85\linewidth}{0.28pt}}%
-  \par\nobreak
-  \vspace{0.5em}%
+  \vspace{0.28em}%
 }
 
 % ==========================================

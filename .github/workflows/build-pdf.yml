@@ -1,0 +1,62 @@
+name: Build BDOAA booklet PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.tex'
+      - 'latexbanglapatch.sty'
+      - 'images/**'
+      - '.github/workflows/build-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out booklet source
+        uses: actions/checkout@v4
+
+      - name: Obtain Bengali fonts for XeLaTeX
+        shell: bash
+        run: |
+          mkdir -p .ci-fonts
+          curl --fail --location --silent --show-error --retry 3 \
+            https://raw.githubusercontent.com/potasiyam/Kalpurush/master/release/Kalpurush0.258ship.ttf \
+            -o .ci-fonts/Kalpurush.ttf
+          curl --fail --location --silent --show-error --retry 3 \
+            https://raw.githubusercontent.com/potasiyam/Siyam-Rupali/master/Siyamrupali_1_070ship.ttf \
+            -o .ci-fonts/SiyamRupali.ttf
+          test -s .ci-fonts/Kalpurush.ttf
+          test -s .ci-fonts/SiyamRupali.ttf
+
+      - name: Compile booklet with XeLaTeX
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: BDOAA_Booklet.tex
+          latexmk_use_xelatex: true
+          args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
+          extra_fonts: |
+            .ci-fonts/*.ttf
+
+      - name: Publish a downloadable build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BDOAA-Booklet-PDF
+          path: BDOAA_Booklet.pdf
+          if-no-files-found: error
+
+      - name: Update PDF on the main branch
+        if: github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f BDOAA_Booklet.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Build updated BDOAA booklet PDF [skip ci]"
+            git push
+          fi

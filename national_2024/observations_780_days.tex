@@ -1,0 +1,70 @@
+\pr{780 Days of Observation}{N}{2024}
+
+Adnan is an astrophotographer who has recorded the apparent positions of two planets relative to the Sun during a period of $780$ days, making an observation every $20$ days. The table lists the difference in right ascension, $\Delta\alpha=\alpha_{\mathrm{planet}}-\alpha_\odot$, measured in hours of right ascension. The differences for Planet 2 have been continuously unwrapped, rather than reduced to the conventional $0$--$24~\mathrm h$ range. Assume that the data are exact for the purpose of this problem.
+
+আদনান একজন জ্যোতির্চিত্রগ্রাহক। সে $780$ দিন ধরে প্রতি $20$ দিন অন্তর সূর্যের সাপেক্ষে দুটি গ্রহের আপাত অবস্থান পর্যবেক্ষণ করেছে। সারণিতে বিষুবাংশের পার্থক্য $\Delta\alpha=\alpha_{\mathrm{planet}}-\alpha_\odot$ ঘণ্টা এককে দেওয়া হয়েছে। দ্বিতীয় গ্রহের জন্য বিষুবাংশের পার্থক্য ধারাবাহিকভাবে দেখানো হয়েছে; প্রচলিত $0$--$24~\mathrm h$ পরিসরে সীমাবদ্ধ করা হয়নি। এই সমস্যার জন্য উপাত্তগুলোকে নির্ভুল ধরে নাও।
+
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{r r r @{\hspace{7pt}}|@{\hspace{7pt}} r r r}
+\hline
+Day & Planet 1 ($\mathrm h$) & Planet 2 ($\mathrm h$) &
+Day & Planet 1 ($\mathrm h$) & Planet 2 ($\mathrm h$) \\
+\hline
+0 & -1.35389 & 1.52806 & 400 & -2.65472 & -8.11694 \\
+20 & -0.95917 & 1.15556 & 420 & -3.00139 & -9.29250 \\
+40 & -0.57028 & 0.82472 & 440 & -2.94778 & -10.73170 \\
+60 & -0.23056 & 0.53278 & 460 & -2.78056 & -12.40722 \\
+80 & 0.00753 & 0.25861 & 480 & -2.62861 & -14.06644 \\
+100 & 0.39139 & -0.02417 & 500 & -2.50944 & -15.49467 \\
+120 & 0.73750 & -0.32167 & 520 & -2.36944 & -16.67611 \\
+140 & 1.15194 & -0.67444 & 540 & -2.13028 & -17.64889 \\
+160 & 1.55694 & -1.05694 & 560 & -1.75861 & -18.42644 \\
+180 & 1.87583 & -1.43944 & 580 & -1.31000 & -19.01389 \\
+200 & 2.09750 & -1.79556 & 600 & -0.87722 & -19.42944 \\
+220 & 2.27639 & -2.12194 & 620 & -0.50750 & -19.70922 \\
+240 & 2.47750 & -2.44222 & 640 & -0.18917 & -19.90856 \\
+260 & 2.74194 & -2.79361 & 660 & 0.11917 & -20.09754 \\
+280 & 3.05333 & -3.22000 & 680 & 0.45667 & -20.34467 \\
+300 & 3.29028 & -3.76000 & 700 & 0.82500 & -20.68967 \\
+320 & 3.21556 & -4.43694 & 720 & 1.16889 & -21.11689 \\
+340 & 2.50194 & -5.24556 & 740 & 1.43722 & -21.56500 \\
+360 & 0.76944 & -6.14472 & 760 & 1.64500 & -21.97611 \\
+380 & -1.43000 & -7.09917 & 780 & 1.85194 & -22.32811 \\
+\hline
+\end{tabular}
+\end{center}
+
+\begin{enumerate}[a.]
+\item Adiba recommends an untracked Dobsonian telescope for Adnan's long-exposure astrophotography. Explain the limitation of this setup and suggest a more suitable telescope mounting and tracking arrangement. \m{2}
+
+আদিবা দীর্ঘ এক্সপোজারে জ্যোতির্চিত্র ধারণের জন্য মোটরচালিত অনুসরণব্যবস্থাবিহীন ডবসোনীয় দূরবীন ব্যবহারের পরামর্শ দিল। এই ব্যবস্থার সীমাবদ্ধতা ব্যাখ্যা করো এবং আরও উপযুক্ত দূরবীন-মাউন্ট ও অনুসরণব্যবস্থার পরামর্শ দাও।
+
+\item Oyon argues that $\Delta\alpha$, expressed in hours, equals the number of hours for which a planet remains visible after sunset. Is this generally correct? Justify your answer. \m{3}
+
+অয়ন দাবি করল, ঘণ্টা এককে প্রকাশিত $\Delta\alpha$-ই সূর্যাস্তের পর গ্রহটি যত ঘণ্টা দৃশ্যমান থাকে, তার সমান। কথাটি কি সাধারণভাবে সত্য? যুক্তি দাও।
+
+\item Derive an expression for the synodic period $S$ of a planet (either inferior or superior) relative to Earth, in terms of the planet's sidereal orbital period $P$ and Earth's orbital period $P_\oplus$. Assume coplanar circular orbits for this derivation. \m{4}
+
+পৃথিবীর সাপেক্ষে কোনো অন্তঃস্থ বা বহিঃস্থ গ্রহের যুতিকাল $S$, গ্রহটির নাক্ষত্র আবর্তনকাল $P$ এবং পৃথিবীর আবর্তনকাল $P_\oplus$-এর সাহায্যে প্রকাশ করো। প্রতিপাদনের জন্য কক্ষপথগুলোকে একই তলে বৃত্তাকার ধরে নাও।
+
+\item Plot $\Delta\alpha$ against time separately for both planets, and estimate any synodic period that can be determined from the available data. Identify the observing dates at which the extrema of the tabulated $\Delta\alpha$ occur. Discuss whether an extremum in right-ascension difference necessarily corresponds to the planet's greatest angular elongation from the Sun. \m{6}
+
+দুটি গ্রহের জন্য আলাদাভাবে সময়ের সাপেক্ষে $\Delta\alpha$-এর লেখচিত্র আঁকো এবং প্রদত্ত উপাত্ত থেকে নির্ণয়যোগ্য যুতিকাল অনুমান করো। সারণিতে $\Delta\alpha$-এর চরম মান পাওয়া পর্যবেক্ষণের দিনগুলো চিহ্নিত করো। বিষুবাংশের পার্থক্যের চরম মান কি অবশ্যই সূর্য থেকে গ্রহের সর্বোচ্চ কৌণিক দ্রাঘন নির্দেশ করে, তা আলোচনা করো।
+
+\item Which planets of the Solar System could correspond to Planet 1 and Planet 2? Explain what can and cannot be inferred from these data alone. \m{2}
+
+সৌরজগতের কোন গ্রহগুলো প্রথম ও দ্বিতীয় গ্রহের সঙ্গে মিলতে পারে? শুধু এই উপাত্ত থেকে কী নির্ণয় করা যায় এবং কী যায় না, তা ব্যাখ্যা করো।
+\end{enumerate}
+
+\begin{center}
+\small\textit{Plotting space for Planet 1 and Planet 2.}
+
+\textit{প্রথম ও দ্বিতীয় গ্রহের লেখচিত্র আঁকার স্থান।}
+
+\begin{tikzpicture}[x=0.63cm,y=0.55cm]
+\draw[very thin,gray!40,step=0.5] (0,0) grid (16,9);
+\draw[gray!70,step=2] (0,0) grid (16,9);
+\end{tikzpicture}
+\end{center}

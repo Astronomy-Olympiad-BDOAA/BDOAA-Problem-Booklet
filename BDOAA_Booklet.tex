@@ -227,10 +227,10 @@ footskip=8mm
 
 % Problem counter:
 % 1.1, 1.2, ..., 2.1, 2.2, ...
-\newcounter{problem}[section]
+\newcounter{bdoaaproblem}[section]
 
-\renewcommand{\theproblem}{%
-	\thesection.\arabic{problem}%
+\renewcommand{\thebdoaaproblem}{%
+	\thesection.\arabic{bdoaaproblem}%
 }
 
 % Problem source colour
@@ -238,17 +238,17 @@ footskip=8mm
 
 \newcommand{\pr}[3]{%
 	\par\addvspace{1.2em}%
-	\refstepcounter{problem}%
+	\refstepcounter{bdoaaproblem}%
 	\phantomsection%
 	\addcontentsline{toc}{subsection}{%
 		\protect\numberline{}%
-		\theproblem
+		\thebdoaaproblem
 	}%
 	\noindent
 	\begin{minipage}[c]{0.65\linewidth}
 		\raggedright
 		\bfseries
-		\theproblem\enspace #1
+		\thebdoaaproblem\enspace #1
 	\end{minipage}%
 	\hfill
 	\begin{minipage}[c]{0.34\linewidth}

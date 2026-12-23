@@ -151,6 +151,16 @@ footskip=8mm
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.35em}
 
+% Balanced line breaking for narrow A5 bilingual pages.
+% Allow TeX extra flexibility before it produces overfull lines
+% or excessively stretched spaces. Keep full justification.
+\tolerance=1500
+\emergencystretch=1.5em
+\hyphenpenalty=400
+\exhyphenpenalty=200
+\clubpenalty=3000
+\widowpenalty=3000
+
 \setcounter{secnumdepth}{2}
 \setcounter{tocdepth}{2}
 

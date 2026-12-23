@@ -172,22 +172,23 @@ footskip=8mm
 % 8. INTERIOR STYLE — COVER REMAINS UNCHANGED
 % ==========================================
 
-% Match the existing cover's coral, gold and charcoal, but use them
-% as restrained accents. Paper and problem paragraphs stay white/black.
+% Restrained PoTD-inspired typography, adapted to the cover palette.
+% Coral identifies problem numbers; charcoal carries the titles and text;
+% warm gold appears only as an occasional supporting detail.
 \colorlet{bdoaaInk}{coverband}
 \colorlet{bdoaaMuted}{coverband!60!white}
-\colorlet{bdoaaHairline}{coverband!23!white}
+\colorlet{bdoaaHairline}{coverband!18!white}
 
-% Section headings are the five subject chapters, not the cover title.
+% Subject chapters: clean book typography with one short gold underline.
 \titleformat{\section}[block]
   {\normalfont\Large\bfseries\color{bdoaaInk}}
   {\textcolor{covermain}{\thesection}}
-  {0.65em}
+  {0.6em}
   {}
-  [\vspace{0.20em}{\color{coveraccent}\rule{0.17\linewidth}{1.15pt}}]
-\titlespacing*{\section}{0pt}{1.65\baselineskip}{0.95\baselineskip}
+  [\vspace{0.06em}{\color{coveraccent}\rule{0.105\linewidth}{0.85pt}}]
+\titlespacing*{\section}{0pt}{1.35\baselineskip}{0.8\baselineskip}
 
-% Running heads: subtle folio accent and a thin, quiet hairline.
+% Running heads are neutral; they should not compete with the questions.
 \renewcommand{\sectionmark}[1]{%
   \markboth{#1}{}%
 }
@@ -195,43 +196,47 @@ footskip=8mm
   \fancyhf{}%
   \fancyhead[LE]{%
     \footnotesize
-    \textcolor{covermain}{\bfseries\thepage}%
-    \hspace{1.25em}%
+    {\color{bdoaaInk}\bfseries\thepage}%
+    \hspace{1.15em}%
     {\color{bdoaaMuted}\itshape\nouppercase{\leftmark}}%
   }%
   \fancyhead[RO]{%
     \footnotesize
     {\color{bdoaaMuted}\itshape\nouppercase{\leftmark}}%
-    \hspace{1.25em}%
-    \textcolor{covermain}{\bfseries\thepage}%
+    \hspace{1.15em}%
+    {\color{bdoaaInk}\bfseries\thepage}%
   }%
-  \renewcommand{\headrulewidth}{0.25pt}%
-  \renewcommand{\headrule}{%
-    \hbox to\headwidth{\color{bdoaaHairline}\leaders\hrule height\headrulewidth\hfill}%
-  }%
+  \renewcommand{\headrulewidth}{0pt}%
   \renewcommand{\footrulewidth}{0pt}%
+}
+
+% PoTD-style optional callout, for occasional supplied data or notes.
+% No standard problem statement is boxed, preserving the uncluttered A5 text.
+\newtcolorbox{bdoaainfobox}{%
+  enhanced,breakable,
+  boxrule=0pt,frame hidden,
+  borderline west={0.8pt}{0pt}{covermain!65!black},
+  colback=coveraccent!7!white,
+  sharp corners,boxsep=0pt,
+  left=8pt,right=7pt,top=6pt,bottom=6pt,
+  before skip=5pt,after skip=5pt
 }
 
 % ==========================================
 % 9. PROBLEM HEADING AND NUMBERING
 % ==========================================
 
-% Problem counter:
-% 1.1, 1.2, ..., 2.1, 2.2, ...
+% Problem counter: 1.1, 1.2, ..., 2.1, 2.2, ...
 \newcounter{bdoaaproblem}[section]
-
 \renewcommand{\thebdoaaproblem}{%
-	\thesection.\arabic{bdoaaproblem}%
+  \thesection.\arabic{bdoaaproblem}%
 }
-
-% Problem source colour
 \definecolor{problemsource}{HTML}{777777}
 
-% Keep the round/year label and title together when a page breaks.
-% The accents are deliberately tiny; do not box the complete question.
+% PoTD-inspired compact editorial heading; no loose rule or vertical bar.
 \newcommand{\pr}[3]{%
-  \par\Needspace{5\baselineskip}%
-  \addvspace{1.25em}%
+  \par\Needspace{4\baselineskip}%
+  \addvspace{1.0em}%
   \refstepcounter{bdoaaproblem}%
   \phantomsection%
   \addcontentsline{toc}{subsection}{%
@@ -239,25 +244,20 @@ footskip=8mm
     \thebdoaaproblem
   }%
   \noindent
-  \begin{minipage}[c]{0.68\linewidth}
+  \begin{minipage}[c]{0.70\linewidth}%
     \raggedright
-    \bfseries
-    {\color{covermain}\thebdoaaproblem}\enspace #1%
+    \fontsize{10}{12}\selectfont\bfseries
+    {\color{covermain}\thebdoaaproblem}\enspace
+    {\color{bdoaaInk}#1}%
   \end{minipage}%
   \hfill
-  \begin{minipage}[c]{0.30\linewidth}
+  \begin{minipage}[c]{0.28\linewidth}%
     \raggedleft
-    \normalfont\footnotesize
-    \color{bdoaaMuted}%
+    \normalfont\footnotesize\color{bdoaaMuted}%
     \textsc{BDOAA/#2/#3}%
   \end{minipage}%
   \par\nobreak
-  \vspace{0.15em}%
-  \noindent
-  {\color{coveraccent}\rule{0.14\linewidth}{1.0pt}}%
-  {\color{bdoaaHairline}\rule{0.85\linewidth}{0.28pt}}%
-  \par\nobreak
-  \vspace{0.5em}%
+  \vspace{0.12em}%
 }
 
 % ==========================================
@@ -566,6 +566,8 @@ footskip=8mm
 
 % Keep title pages and contents at their established sizes; typeset
 % introductory prose and all questions at a readable A5 body size.
+% A slight leading increase follows PoTD; cover and TOC are unaffected.
+\linespread{1.03}\selectfont
 \small
 
 % Start normal page numbering

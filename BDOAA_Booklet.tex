@@ -173,10 +173,12 @@ footskip=8mm
 % ==========================================
 
 % Restrained PoTD-inspired typography, adapted to the cover palette.
-% Coral identifies problem numbers; charcoal carries the titles and text;
-% warm gold appears only as an occasional supporting detail.
+% Coral identifies source codes, not problem numbers. Problem titles
+% and running heads use dark navy; gold is a minimal chapter accent.
 \colorlet{bdoaaInk}{coverband}
-\colorlet{bdoaaMuted}{coverband!60!white}
+\definecolor{bdoaaNavy}{HTML}{18334F}
+\definecolor{bdoaaBurgundy}{HTML}{702A3B}
+\colorlet{bdoaaMuted}{bdoaaNavy}
 \colorlet{bdoaaHairline}{coverband!18!white}
 
 % Subject chapters: clean book typography with one short gold underline.
@@ -231,7 +233,7 @@ footskip=8mm
 \renewcommand{\thebdoaaproblem}{%
   \thesection.\arabic{bdoaaproblem}%
 }
-\definecolor{problemsource}{HTML}{777777}
+\colorlet{problemsource}{covermain}
 
 % PoTD-inspired compact editorial heading; no loose rule or vertical bar.
 \newcommand{\pr}[3]{%
@@ -247,13 +249,13 @@ footskip=8mm
   \begin{minipage}[c]{0.70\linewidth}%
     \raggedright
     \fontsize{10}{12}\selectfont\bfseries
-    {\color{covermain}\thebdoaaproblem}\enspace
-    {\color{bdoaaInk}#1}%
+    {\color{black}\thebdoaaproblem}\enspace
+    {\color{bdoaaInk}\textsf{#1}}%
   \end{minipage}%
   \hfill
   \begin{minipage}[c]{0.28\linewidth}%
     \raggedleft
-    \normalfont\footnotesize\color{bdoaaMuted}%
+    \normalfont\footnotesize\color{problemsource}%
     \textsc{BDOAA/#2/#3}%
   \end{minipage}%
   \par\nobreak

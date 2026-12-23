@@ -121,3 +121,19 @@ BDOAA owns the original Olympiad problems and related official material compiled
 Individual contributors are acknowledged for their editorial and technical work; that acknowledgement does not alter the copyright ownership of BDOAA's original problems. Any externally sourced photographs, figures, or other third-party content remain subject to the respective rights holders' terms.
 
 See [LICENSE.md](LICENSE.md) for the full repository rights notice.
+
+## 🖨️ Compile locally without Git pull conflicts
+
+The booklet uses **\`\\small\` (9 pt)** for its problem text. XeLaTeX build logs confirm that 9 pt is used for both Bengali and English paragraphs.
+
+Do **not** compile into the repository root: the finished \`BDOAA_Booklet.pdf\` is tracked because the README links to it. Instead, generate personal build files in the ignored \`build/\` directory:
+
+\`\`\`bash
+mkdir -p build
+xelatex -output-directory=build -interaction=nonstopmode -file-line-error BDOAA_Booklet.tex
+xelatex -output-directory=build -interaction=nonstopmode -file-line-error BDOAA_Booklet.tex
+\`\`\`
+
+Your locally compiled PDF will be \`build/BDOAA_Booklet.pdf\`. All intermediate files in \`build/\` are ignored by Git. GitHub Actions separately compiles and updates the official root-level PDF.
+
+If a previous local compilation modified **tracked** root-level build files, first inspect \`git status\`; if only the PDF and generated files are modified, restore those build outputs before pulling. Do not restore your edited TeX sources.

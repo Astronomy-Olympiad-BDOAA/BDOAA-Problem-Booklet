@@ -1,0 +1,15 @@
+# Local XeLaTeX builds (keeps git pull safe)
+build/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+*.run.xml
+*.bbl
+*.blg
+
+# Official BDOAA_Booklet.pdf remains tracked and is published by GitHub Actions.

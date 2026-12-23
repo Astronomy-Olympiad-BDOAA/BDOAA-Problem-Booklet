@@ -58,6 +58,7 @@ footskip=8mm
 \usepackage{tikz}
 \usepackage{adjustbox}
 \usepackage{tocloft}
+\usepackage{titlesec}
 % hyperref is loaded by the Bengali/polyglossia stack; configure it below.
 
 \tcbuselibrary{hooks,breakable,skins}
@@ -168,61 +169,48 @@ footskip=8mm
 \setcounter{tocdepth}{2}
 
 % ==========================================
-% 8. HEADER AND FOOTER
+% 8. INTERIOR STYLE — COVER REMAINS UNCHANGED
 % ==========================================
 
-% Automatically use the current section
-% as the chapter title in the running header.
-%
-% Since the document uses the article class,
-% sections function as chapters.
+% Match the existing cover's coral, gold and charcoal, but use them
+% as restrained accents. Paper and problem paragraphs stay white/black.
+\colorlet{bdoaaInk}{coverband}
+\colorlet{bdoaaMuted}{coverband!60!white}
+\colorlet{bdoaaHairline}{coverband!23!white}
 
+% Section headings are the five subject chapters, not the cover title.
+\titleformat{\section}[block]
+  {\normalfont\Large\bfseries\color{bdoaaInk}}
+  {\textcolor{covermain}{\thesection}}
+  {0.65em}
+  {}
+  [\vspace{0.20em}{\color{coveraccent}\rule{0.17\linewidth}{1.15pt}}]
+\titlespacing*{\section}{0pt}{1.65\baselineskip}{0.95\baselineskip}
+
+% Running heads: subtle folio accent and a thin, quiet hairline.
 \renewcommand{\sectionmark}[1]{%
-	\markboth{#1}{}%
+  \markboth{#1}{}%
 }
-
 \fancypagestyle{bdoaa}{%
-	
-	% Clear all header and footer fields
-	\fancyhf{}
-	
-	% --------------------------------------
-	% EVEN PAGES — LEFT-HAND PAGES
-	% Page number | Chapter name
-	% --------------------------------------
-	
-	\fancyhead[LE]{%
-		\small
-		\normalfont\bfseries\thepage
-		\hspace{1.5em}%
-		\normalfont\itshape\nouppercase{\leftmark}%
-	}
-	
-	% --------------------------------------
-	% ODD PAGES — RIGHT-HAND PAGES
-	% Chapter name | Page number
-	% --------------------------------------
-	
-	\fancyhead[RO]{%
-		\small
-		\normalfont\itshape\nouppercase{\leftmark}%
-		\hspace{1.5em}%
-		\normalfont\bfseries\thepage
-	}
-	
-	% --------------------------------------
-	% NO HEADER OR FOOTER RULES
-	% --------------------------------------
-	
-	\renewcommand{\headrulewidth}{0pt}
-	\renewcommand{\footrulewidth}{0pt}
+  \fancyhf{}%
+  \fancyhead[LE]{%
+    \footnotesize
+    \textcolor{covermain}{\bfseries\thepage}%
+    \hspace{1.25em}%
+    {\color{bdoaaMuted}\itshape\nouppercase{\leftmark}}%
+  }%
+  \fancyhead[RO]{%
+    \footnotesize
+    {\color{bdoaaMuted}\itshape\nouppercase{\leftmark}}%
+    \hspace{1.25em}%
+    \textcolor{covermain}{\bfseries\thepage}%
+  }%
+  \renewcommand{\headrulewidth}{0.25pt}%
+  \renewcommand{\headrule}{%
+    \hbox to\headwidth{\color{bdoaaHairline}\leaders\hrule height\headrulewidth\hfill}%
+  }%
+  \renewcommand{\footrulewidth}{0pt}%
 }
-
-
-
-
-
-
 
 % ==========================================
 % 9. PROBLEM HEADING AND NUMBERING
@@ -239,32 +227,37 @@ footskip=8mm
 % Problem source colour
 \definecolor{problemsource}{HTML}{777777}
 
+% Keep the round/year label and title together when a page breaks.
+% The accents are deliberately tiny; do not box the complete question.
 \newcommand{\pr}[3]{%
-	\par\addvspace{1.2em}%
-	\refstepcounter{bdoaaproblem}%
-	\phantomsection%
-	\addcontentsline{toc}{subsection}{%
-		\protect\numberline{}%
-		\thebdoaaproblem
-	}%
-	\noindent
-	\begin{minipage}[c]{0.65\linewidth}
-		\raggedright
-		\bfseries
-		\thebdoaaproblem\enspace #1
-	\end{minipage}%
-	\hfill
-	\begin{minipage}[c]{0.34\linewidth}
-		\raggedleft
-		\normalfont\small
-		\color{problemsource}%
-		\textsc{BDOAA/#2/#3}%
-	\end{minipage}%
-	\par\nobreak
-	\vspace{-1.3em}%
-	\noindent\rule{\linewidth}{0.4pt}%
-	\par\nobreak
-	\vspace{0.5em}%
+  \par\Needspace{5\baselineskip}%
+  \addvspace{1.25em}%
+  \refstepcounter{bdoaaproblem}%
+  \phantomsection%
+  \addcontentsline{toc}{subsection}{%
+    \protect\numberline{}%
+    \thebdoaaproblem
+  }%
+  \noindent
+  \begin{minipage}[c]{0.68\linewidth}
+    \raggedright
+    \bfseries
+    {\color{covermain}\thebdoaaproblem}\enspace #1%
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[c]{0.30\linewidth}
+    \raggedleft
+    \normalfont\footnotesize
+    \color{bdoaaMuted}%
+    \textsc{BDOAA/#2/#3}%
+  \end{minipage}%
+  \par\nobreak
+  \vspace{0.15em}%
+  \noindent
+  {\color{coveraccent}\rule{0.14\linewidth}{1.0pt}}%
+  {\color{bdoaaHairline}\rule{0.85\linewidth}{0.28pt}}%
+  \par\nobreak
+  \vspace{0.5em}%
 }
 
 % ==========================================

@@ -1,0 +1,79 @@
+\pr{Aji Joto Tara Tabo Akashe}{N}{2025}
+
+The night sky contains stars of many different masses. The initial mass function (IMF) describes the distribution of stellar masses at formation. Define $\Phi(M)=dN/dM$, so that $\Phi(M)\,dM$ gives the number of stars born with masses in a small interval $dM$ around $M$. For this exercise, adopt a single power-law IMF over the relevant mass range, $\Phi(M)=k_1 M^{-\alpha}$.
+
+রাতের আকাশে নানা ভরের তারা দেখা যায়। আদি ভর-ফাংশন (Initial Mass Function, IMF) তারার জন্মকালীন ভর-বণ্টন নির্দেশ করে। $\Phi(M)=dN/dM$ সংজ্ঞায়িত করো, যাতে $M$ ভরের আশপাশে $dM$ ক্ষুদ্র ব্যবধানে জন্ম নেওয়া তারার সংখ্যা $\Phi(M)\,dM$ হয়। এই সমস্যায় প্রাসঙ্গিক ভরের জন্য একটিমাত্র ঘাত-সূত্র $\Phi(M)=k_1 M^{-\alpha}$ ব্যবহার করো।
+
+\[
+N(M_1,M_2)=\int_{M_1}^{M_2}\Phi(M)\,dM.
+\]
+
+Salpeter's mass function (1955) suggests that, for equal linear mass-bin widths, the number of stars in a bin centred on $M/10$ is approximately $224$ times the number in a bin centred on $M$. Use this simplified ratio for the three discrete mass groups below; calculated group populations may be non-integer expectation values.
+
+সলপিটারের (১৯৫৫) ভর-ফাংশন অনুযায়ী, সমান সরলরৈখিক ভর-ব্যবধানের দুটি শ্রেণির মধ্যে $M/10$ ভরকেন্দ্রিক শ্রেণিতে তারার প্রত্যাশিত সংখ্যা $M$ ভরকেন্দ্রিক শ্রেণির প্রায় $224$ গুণ। নিচের তিনটি বিচ্ছিন্ন ভরগোষ্ঠীর জন্য এই সরলীকৃত অনুপাত ব্যবহার করো; প্রাপ্ত তারার প্রত্যাশিত সংখ্যা ভগ্নাংশও হতে পারে।
+
+\begin{enumerate}[a.]
+\item Determine the power-law exponent $\alpha$. \m{2}
+
+ঘাত-সূচক $\alpha$ নির্ণয় করো।
+
+\item Suppose a population of $1000$ newly formed stars consists only of stars of masses $10M_\odot$, $1M_\odot$ and $0.1M_\odot$. Using the stated consecutive-bin number ratio, determine the expected number of stars in each group and the fraction of the total stellar mass belonging to each group. \m{4}
+
+ধরে নাও, সদ্য জন্ম নেওয়া $1000$ তারার একটি গোষ্ঠীতে কেবল $10M_\odot$, $1M_\odot$ ও $0.1M_\odot$ ভরের তারা আছে। প্রদত্ত পরপর দুই ভরশ্রেণির সংখ্যার অনুপাত ব্যবহার করে প্রতিটি গোষ্ঠীতে তারার প্রত্যাশিত সংখ্যা এবং মোট নাক্ষত্রিক ভরের কত অংশ প্রতিটি গোষ্ঠীর অন্তর্গত, তা নির্ণয় করো।
+\end{enumerate}
+
+For a continuous IMF, define the number of stars per unit base-10 logarithmic mass interval by $\xi(\log_{10}M)=dN/d\log_{10}M=k_2M^{-\Gamma}$. Here $\xi$ differs from $\Phi$ because logarithmic and linear mass intervals have different widths.
+
+অবিচ্ছিন্ন IMF-এর জন্য দশভিত্তিক লগারিদমিক ভর-ব্যবধানে প্রতি একক ব্যবধানে তারার সংখ্যা $\xi(\log_{10}M)=dN/d\log_{10}M=k_2M^{-\Gamma}$ দ্বারা সংজ্ঞায়িত করো। সরলরৈখিক ও লগারিদমিক ভর-ব্যবধান আলাদা হওয়ায় $\xi$ ও $\Phi$ অভিন্ন নয়।
+
+\[
+\xi(\log_{10}M)
+=(\ln 10)\,M\Phi(M)
+=k_2M^{-\Gamma}.
+\]
+
+\begin{enumerate}[a.]
+\setcounter{enumi}{2}
+\item Determine $\Gamma$ and show how it is related to $\alpha$. \m{2}
+
+$\Gamma$ নির্ণয় করো এবং $\alpha$-এর সঙ্গে এর সম্পর্ক দেখাও।
+\end{enumerate}
+
+For a population forming stars at a constant rate during the Galaxy's age $T_0=10~\mathrm{Gyr}$, use the following simplified present-day mass function (PDMF), $\phi$, in units of star counts per logarithmic mass interval. Here $T_{\mathrm{MS}}$ denotes the main-sequence lifetime.
+
+ছায়াপথের বয়স $T_0=10~\mathrm{Gyr}$ ধরে এই সময়জুড়ে স্থির হারে তারা জন্মানোর ক্ষেত্রে বর্তমান ভর-ফাংশন (Present-Day Mass Function, PDMF) $\phi$-এর নিচের সরলীকৃত রূপ ব্যবহার করো। এখানে $T_{\mathrm{MS}}$ হলো প্রধান ধারায় তারার জীবনকাল।
+
+\[
+\phi(\log_{10}M)=
+\begin{cases}
+\xi(\log_{10}M)\,T_{\mathrm{MS}}/T_0,
+ & T_{\mathrm{MS}}<T_0,\\
+\xi(\log_{10}M),
+ & T_{\mathrm{MS}}\geq T_0.
+\end{cases}
+\]
+
+Use the main-sequence relation below, where $m=M/M_\odot$ and $\ell=L/L_\odot$ are dimensionless. Assume $T_{\mathrm{MS}}/T_\odot=m/\ell$, with $T_\odot=10~\mathrm{Gyr}$. Ignore post-main-sequence luminosity.
+
+নিচের প্রধান ধারার সম্পর্ক ব্যবহার করো, যেখানে $m=M/M_\odot$ এবং $\ell=L/L_\odot$ মাত্রাহীন। $T_{\mathrm{MS}}/T_\odot=m/\ell$ ও $T_\odot=10~\mathrm{Gyr}$ ধরো। প্রধান ধারা-পরবর্তী বিকিরণ উপেক্ষা করো।
+
+\[
+\ell=bm^\beta,\qquad
+(b,\beta)=
+\begin{cases}
+(0.23,\,2.3), & m<0.43,\\
+(1.0,\,4.0), & 0.43\le m<2,\\
+(1.5,\,3.5), & 2\le m<20.
+\end{cases}
+\]
+
+\begin{enumerate}[a.]
+\setcounter{enumi}{3}
+\item Calculate the main-sequence lifetimes of the three mass groups from part (b), in units of the solar main-sequence lifetime. \m{4}
+
+(b) অংশের তিনটি ভরগোষ্ঠীর প্রধান ধারার জীবনকাল সূর্যের প্রধান ধারার জীবনকালের এককে নির্ণয় করো।
+
+\item Estimate the total luminosity of the original $1000$-star population at formation and its expected present-day total main-sequence luminosity after $10~\mathrm{Gyr}$ using the PDMF survival fractions above. Which mass group dominates the luminosity at formation and at present? \m{10}
+
+প্রাথমিক $1000$ তারার গোষ্ঠীর জন্মকালে মোট দীপ্তি এবং উপরের PDMF-এ দেওয়া টিকে থাকার অনুপাত ব্যবহার করে $10~\mathrm{Gyr}$ পরে তাদের প্রত্যাশিত মোট প্রধান-ধারার দীপ্তি নির্ণয় করো। জন্মকালে এবং বর্তমানে কোন ভরগোষ্ঠীর অবদান সর্বাধিক?
+\end{enumerate}

@@ -5,21 +5,24 @@ Jaber is preparing to photograph Canes Venatici and uses the two pointer stars o
 জাবের শিকারী কুকুরমণ্ডলের (Canes Venatici) ছবি তোলার প্রস্তুতি নিচ্ছে। সে সপ্তর্ষিমণ্ডলের মেরাক ও দুবহে তারাদুটিকে কৌণিক দূরত্বের মাপকাঠি হিসেবে ব্যবহার করছে। তাদের কৌণিক ব্যবধান $5.4^\circ$। তার আঁকা চিত্রে প্রকৃত উত্তর দিগন্তের উপরে উত্তর খ-মেরুর উন্নতি এই ব্যবধানের $4.5$ গুণ। বায়ুমণ্ডলীয় প্রতিসরণ এবং ধ্রুবতারা ও উত্তর খ-মেরুর মধ্যকার ক্ষুদ্র কৌণিক ব্যবধান উপেক্ষা করো।
 
 \begin{center}
-\begin{tikzpicture}[scale=0.77,font=\scriptsize]
- \draw[line width=0.55pt] (0,0)--(9,0);
- \node[anchor=west] at (9,0){North horizon};
- \draw[->,line width=0.5pt] (3.2,0)--(3.2,5.2);
- \node[anchor=south] at (3.2,5.2){Vertical};
- \fill (3.2,3.7) circle (1.7pt);
- \node[anchor=west] at (3.35,3.7){North celestial pole (approximately Polaris)};
- \draw (3.2,0.75) arc[start angle=90,end angle=0,radius=0.75];
- \node at (3.68,0.95){$\phi$};
- \fill (6.4,3.4) circle (1.6pt);
- \fill (6.6,4.2) circle (1.6pt);
- \draw[covermain,line width=0.7pt] (6.4,3.4)--(6.6,4.2);
- \node[anchor=west] at (6.7,3.5){Merak};
- \node[anchor=west] at (6.8,4.2){Dubhe};
- \node[anchor=west] at (6.6,2.95){$5.4^\circ$};
+\begin{tikzpicture}[scale=0.80,font=\scriptsize,>=latex]
+ \coordinate (O) at (1.1,0);
+ \draw[line width=0.55pt] (0,0)--(9.6,0);
+ \node[below right] at (8.3,0){North horizon};
+ \draw[->,black!50] (O)--(1.1,5.0);
+ \node[anchor=south] at (1.1,5){Zenith};
+ \draw[->,line width=0.65pt] (O)--(7.7,2.95);
+ \fill (7.7,2.95) circle (1.6pt);
+ \node[above right] at (7.7,2.95){North celestial pole};
+ \draw[thin] (2.1,0) arc[start angle=0,end angle=24.1,radius=1.0];
+ \node at (2.6,0.36){$\phi$};
+ \fill (5.7,4.5) circle (1.5pt);
+ \fill (5.9,3.7) circle (1.5pt);
+ \draw[covermain,line width=0.65pt] (5.7,4.5)--(5.9,3.7);
+ \node[above] at (5.7,4.5){Dubhe};
+ \node[right] at (6.0,3.7){Merak};
+ \node[left,covermain] at (5.5,4.0){$5.4^\circ$};
+ \node[below] at (4.8,-0.55){Schematic, not to scale};
 \end{tikzpicture}
 \end{center}
 

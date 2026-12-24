@@ -1,0 +1,49 @@
+\pr{Measuring the Astronomical Unit with the Venus Transit}{N}{2023}
+
+After Kepler published his third law in 1619, relative planetary orbital distances could be determined. Measuring one absolute distance would therefore establish the physical length of the astronomical unit (AU). Edmund Halley proposed using the transit of Venus; observations in 1761 were among the early attempts.
+
+১৬১৯ সালে কেপলার তাঁর তৃতীয় সূত্র প্রকাশ করার পর সৌরজগতের গ্রহগুলোর কক্ষীয় দূরত্বের অনুপাত নির্ণয় করা সম্ভব হয়েছিল। তাই একটি দূরত্বের প্রকৃত মান পরিমাপ করলেই জ্যোতির্বিদ্যা এককের (AU) দৈর্ঘ্য নির্ণয় করা সম্ভব। এডমন্ড হ্যালি শুক্রের অতিক্রম ব্যবহার করার প্রস্তাব দেন; ১৭৬১ সালের পর্যবেক্ষণ ছিল প্রথম দিকের প্রচেষ্টাগুলোর একটি।
+
+Observers at different locations on Earth see Venus follow different chords across the solar disk. We use the 2004 transit observations from Cairo ($A$) and Durban ($B$). Neglect Earth's rotation and assume both transit paths are parallel and south of the solar disk center. Treat Venus as a point and the measured durations as chord-crossing times.
+
+পৃথিবীর ভিন্ন অবস্থানের পর্যবেক্ষকেরা সূর্যের চাকতির ওপর শুক্রকে ভিন্ন জ্যা বরাবর অতিক্রম করতে দেখেন। আমরা ২০০৪ সালে কায়রো ($A$) ও ডারবান ($B$) থেকে পর্যবেক্ষিত শুক্রের অতিক্রমের উপাত্ত ব্যবহার করব। পৃথিবীর ঘূর্ণন উপেক্ষা করো। অতিক্রমের পথ দুটি সমান্তরাল ও সূর্যের চাকতির কেন্দ্রের দক্ষিণে ধরে নাও। শুক্রকে বিন্দু হিসেবে বিবেচনা করো এবং প্রদত্ত সময়গুলো জ্যা অতিক্রমের সময় হিসেবে ধরো।
+
+\begin{center}
+\begin{tabular}{lcc}
+\hline
+Location & Start & End\\
+\hline
+Cairo ($A$) & 5:39:09 & 11:04:35\\
+Durban ($B$) & 5:35:52 & 11:10:07\\
+\hline
+\end{tabular}
+
+\begin{tikzpicture}[scale=.85,font=\footnotesize]
+\draw[bdoaaNavy] (0,0) circle (2);
+\draw[->] (-1.83,-.8)--(1.83,-.8);
+\draw[->] (-1.43,-1.4)--(1.43,-1.4);
+\node[left=3pt] at (-1.83,-.8) {$B$};
+\node[left=3pt] at (-1.43,-1.4) {$A$};
+\draw[dashed] (0,0)--(1.83,-.8) node[pos=.65,above=3pt] {$R$};
+\draw[<->] (0,-.8)--(0,-1.4) node[midway,right=4pt] {$\theta$};
+\fill (0,0) circle (1pt);
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[a.]
+\item Determine the transit durations $T_A$ and $T_B$. \m{1}
+
+কায়রো ও ডারবান থেকে দেখা অতিক্রমের সময়কাল যথাক্রমে $T_A$ ও $T_B$ নির্ণয় করো।
+
+\item Using the small-angle approximation, determine the angular separation $\theta$ of the two chords. The solar angular radius is $R=15.25'$ and Venus's apparent angular speed relative to the Sun is $0.0669''\,\mathrm{s^{-1}}$. \m{2}
+
+ক্ষুদ্র কোণের আসন্নতায় অতিক্রমের পথ দুটির কৌণিক দূরত্ব $\theta$ নির্ণয় করো। সূর্যের কৌণিক ব্যাসার্ধ $R=15.25'$ এবং সূর্যের সাপেক্ষে শুক্রের আপাত কৌণিক বেগ $0.0669''\,\mathrm{s^{-1}}$।
+
+\item Let $\varpi_V$ and $\varpi_S$ denote the angular shifts of Venus and the Sun respectively between the same two observing positions. Derive the relation between $\theta$, $\varpi_V$ and $\varpi_S$. \m{2}
+
+একই দুটি পর্যবেক্ষণস্থানের সাপেক্ষে শুক্র ও সূর্যের কৌণিক স্থানচ্যুতি যথাক্রমে $\varpi_V$ ও $\varpi_S$। $\theta$, $\varpi_V$ ও $\varpi_S$-এর মধ্যকার সম্পর্ক নির্ণয় করো।
+
+\item Assume the projected baseline perpendicular to the line of sight and to the transit paths is $d_{AB}=5840\,\mathrm{km}$. Using Kepler's third law and circular planetary orbits, estimate the AU for orbital periods $T_{\mathrm V}=224\,\mathrm{d}$ and $T_\oplus=365\,\mathrm{d}$. Approximate the planets as aligned with the Sun at inferior conjunction. \m{3}
+
+দৃষ্টিরেখা ও অতিক্রমের পথের লম্ব দিকে পর্যবেক্ষণস্থানের প্রক্ষেপিত দূরত্ব $d_{AB}=5840\,\mathrm{km}$ ধরে নাও। গ্রহগুলোর কক্ষপথ বৃত্তাকার এবং লঘুযুতির সময় সূর্য ও গ্রহ দুটি প্রায় একই সরলরেখায় অবস্থিত ধরে কেপলারের তৃতীয় সূত্র ব্যবহার করে জ্যোতির্বিদ্যা এককের দৈর্ঘ্য নির্ণয় করো। শুক্র ও পৃথিবীর কক্ষীয় পর্যায়কাল যথাক্রমে $T_{\mathrm V}=224\,\mathrm{d}$ ও $T_\oplus=365\,\mathrm{d}$।
+\end{enumerate}

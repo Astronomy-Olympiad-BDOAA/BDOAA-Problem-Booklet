@@ -1,0 +1,66 @@
+\pr{Dimensions of Black Holes}{N}{2023}
+
+We will use dimensional analysis to investigate a nonrotating, uncharged black hole. A black hole is a region of spacetime from which light cannot escape to infinity. Its boundary is called the event horizon. For this problem its radius means the radius of that horizon.
+
+আমরা মাত্রা বিশ্লেষণের মাধ্যমে একটি অঘূর্ণায়মান, আধানহীন কৃষ্ণগহ্বর সম্পর্কে জানার চেষ্টা করব। কৃষ্ণগহ্বর স্থানকালের এমন একটি অঞ্চল যেখান থেকে আলো অসীম দূরত্বে পৌঁছাতে পারে না। এই অঞ্চলের সীমানাকে ঘটনা দিগন্ত বলে। এই সমস্যায় কৃষ্ণগহ্বরের ব্যাসার্ধ বলতে ঘটনা দিগন্তের ব্যাসার্ধ বোঝাবে।
+
+As an example, Newton's gravitational law gives the dimensions of $G$:
+
+উদাহরণ হিসেবে নিউটনের মহাকর্ষ সূত্র থেকে $G$-এর মাত্রা পাওয়া যায়:
+\[
+G=\frac{Fr^2}{Mm},\qquad [G]=\frac{L^3}{MT^2}.
+\]
+
+\begin{enumerate}[a.]
+\item Using dimensional analysis, express the horizon radius in terms of mass $m$, gravitational constant $G$ and speed of light $c$, up to a dimensionless factor. \m{2}
+
+মাত্রা বিশ্লেষণের মাধ্যমে ভর $m$, মহাকর্ষ ধ্রুবক $G$ ও আলোর বেগ $c$-এর সাহায্যে একটি মাত্রাহীন গুণক ব্যতীত ঘটনা দিগন্তের ব্যাসার্ধ প্রকাশ করো।
+
+\item Taking the unknown dimensionless factor as unity, estimate the radius for $m=2\times10^{31}\,\mathrm{kg}$. \m{1}
+
+অজানা মাত্রাহীন গুণকটির মান এক ধরে $m=2\times10^{31}\,\mathrm{kg}$ ভরের কৃষ্ণগহ্বরের ব্যাসার্ধ নির্ণয় করো।
+
+\item The actual Schwarzschild radius for this mass is approximately $29.7\,\mathrm{km}$. Explain the difference from (b). \m{1}
+
+এই ভরের কৃষ্ণগহ্বরের প্রকৃত শোয়ার্জশিল্ড ব্যাসার্ধ প্রায় $29.7\,\mathrm{km}$। (b)-এর উত্তরের সঙ্গে পার্থক্যের কারণ ব্যাখ্যা করো।
+\end{enumerate}
+
+Stephen Hawking explained in \textit{Black Holes Ain't So Black} that a black hole emits radiation like a hot body, and that a less massive nonrotating, uncharged black hole has a higher temperature.
+
+স্টিফেন হকিং তাঁর \textit{Black Holes Ain't So Black} অধ্যায়ে ব্যাখ্যা করেছেন যে কৃষ্ণগহ্বর উত্তপ্ত বস্তুর মতো বিকিরণ করে এবং অঘূর্ণায়মান, আধানহীন কৃষ্ণগহ্বরের ভর যত কম, তার তাপমাত্রা তত বেশি।
+
+\begin{enumerate}[a.]
+\setcounter{enumi}{3}
+\item Which intrinsic property determines the Hawking temperature? Using dimensional analysis, express the temperature in terms of that property and $G$, $k_{\mathrm B}$, $\hbar$ and $c$. \m{3}
+
+কৃষ্ণগহ্বরের কোন স্বকীয় বৈশিষ্ট্য তার হকিং তাপমাত্রা নির্ধারণ করে? মাত্রা বিশ্লেষণের মাধ্যমে সেই বৈশিষ্ট্য এবং $G$, $k_{\mathrm B}$, $\hbar$ ও $c$-এর সাহায্যে তাপমাত্রা প্রকাশ করো।
+\end{enumerate}
+
+Gravitational fields deflect light, an effect tested during the 1919 solar eclipse. Consider a light ray passing a spherical mass $m$ with impact parameter $b$, the perpendicular distance from the mass to the incoming asymptote. The deflection angle $\theta$ is the angle between the incoming and outgoing propagation directions, measured in radians.
+
+মহাকর্ষীয় ক্ষেত্র আলোকরশ্মির দিক পরিবর্তন করে। ১৯১৯ সালের সূর্যগ্রহণের সময় এই প্রভাব পরীক্ষা করা হয়েছিল। $m$ ভরের একটি গোলীয় বস্তুর পাশ দিয়ে একটি আলোকরশ্মি যাচ্ছে। আগত অসীমাসন্ন রেখা থেকে বস্তুর কেন্দ্রের লম্ব দূরত্ব $b$। আগত ও নির্গত আলোকরশ্মির গতির দিকের মধ্যবর্তী বিচ্যুতি কোণ $\theta$, যা রেডিয়ানে প্রকাশিত।
+
+\begin{center}
+\begin{tikzpicture}[scale=.85,font=\footnotesize]
+\fill[bdoaaNavy] (0,0) circle (.28);
+\node[below=5pt] at (0,-.28) {$m$};
+\draw[dashed] (-3,1.2)--(3,1.2);
+\draw[->] (-3,1.2)--(-1.5,1.2);
+\draw[thick] (-1.5,1.2)..controls (0,1.2) and (1,.9)..(3,.1);
+\draw[->] (2,.5)--(3,.1);
+\draw[<->] (0,.31)--(0,1.2) node[midway,left=3pt] {$b$};
+\draw (2.2,1.2) arc (0:-22:.8);
+\node at (2.65,.95) {$\theta$};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[a.]
+\setcounter{enumi}{4}
+\item In the weak-field limit, use dimensional analysis to obtain the dependence of $\theta$ on $m$, $b$, $G$ and $c$, assuming a power-law expression. \m{4}
+
+দুর্বল মহাকর্ষীয় ক্ষেত্রের আসন্নতায় মাত্রা বিশ্লেষণের মাধ্যমে $m$, $b$, $G$ ও $c$-এর ওপর $\theta$-এর নির্ভরতা নির্ণয় করো। রাশিগুলোর ঘাতের গুণফল আকারে সম্পর্কটি ধরে নাও।
+
+\item General relativity gives a proportionality factor of $4$ for the leading weak-field term. For $m=10^6\,\mathrm{M}_\odot$, evaluate this expression at $b=2r_g$, $10r_g$ and $100r_g$, where $r_g=Gm/c^2$. Interpret the results and discuss whether the approximation is valid near the horizon. \m{3}
+
+সাধারণ আপেক্ষিকতা অনুসারে দুর্বল ক্ষেত্রের প্রধান পদটির সমানুপাতিক ধ্রুবক $4$। $m=10^6\,\mathrm{M}_\odot$ এবং $r_g=Gm/c^2$ হলে $b=2r_g$, $10r_g$ ও $100r_g$-এর জন্য রাশিটির মান নির্ণয় করো। ফলাফল ব্যাখ্যা করো এবং ঘটনা দিগন্তের কাছে এই আসন্নতা প্রযোজ্য কি না আলোচনা করো।
+\end{enumerate}

@@ -1,0 +1,42 @@
+\pr{Arman's Digital Observation}{N}{2021}
+
+Arman is examining the stars Mizar and Alcor in Ursa Major using Stellarium. They form a familiar naked-eye pair in the sky, although their apparent proximity alone does not establish a gravitationally bound binary. The schematic equatorial chart below also contains a third star, C. The labelled diagonal lines show right ascension; the declination lines are intentionally left without numerical labels.
+
+আরমান স্টেলারিয়াম ব্যবহার করে সপ্তর্ষিমণ্ডলের মিজার ও অ্যালকোর তারাদুটি পর্যবেক্ষণ করছে। আকাশে তারা একটি পরিচিত আপাত জোড়া তৈরি করে; তবে শুধু আকাশে কাছাকাছি দেখালেই তাদের মহাকর্ষীয়ভাবে আবদ্ধ জোড়াতারা বলা যায় না। নিচের বিষুবীয় স্থানাঙ্কচিত্রে C নামের আরেকটি তারাও রয়েছে। তির্যক রেখাগুলোতে বিষুবাংশের মান দেওয়া আছে, কিন্তু বিষুবলম্বের রেখাগুলোতে কোনো সংখ্যামান দেওয়া নেই।
+
+\begin{center}
+\begin{tikzpicture}[x=0.52cm,y=0.45cm,font=\scriptsize]
+  \clip (0,0) rectangle (14,7.6);
+  \fill[black!3] (0,0) rectangle (14,7.6);
+  \foreach \x/\a in {1/22,4/23,7/24,10/25,13/26}{
+    \draw[black!35,line width=0.3pt] (\x-3,0)--(\x+5,8);
+    \node[rotate=43,anchor=west,inner sep=1pt] at (\x+1.1,6.9)
+       {\tiny $13^{\mathrm h}\a^{\mathrm m}$};
+  }
+  \foreach \y in {-2,0.5,3,5.5,8}
+    \draw[black!25,line width=0.3pt] (0,\y+4)--(14,\y-3);
+  \fill[black] (4.2,4.0) circle (0.12) node[above left=2pt]{Mizar};
+  \fill[black] (6.1,1.65) circle (0.10) node[below right=2pt]{Alcor};
+  \fill[black] (6.55,3.1) circle (0.095) node[above right=1pt]{C};
+  \node[anchor=south west,fill=white,inner sep=1pt] at (0.2,0.15)
+     {\tiny Schematic; declination zero-point unspecified};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[a.]
+\item From the chart, estimate or compare the right ascensions of Mizar, Alcor and C, and describe their relative declinations. Explain why their absolute declinations cannot be uniquely determined from the information shown. \m{3}
+
+চিত্র থেকে মিজার, অ্যালকোর ও C তারাটির বিষুবাংশের আনুমানিক মান নির্ণয় অথবা তুলনা করো এবং তাদের আপেক্ষিক বিষুবলম্বের ক্রম বর্ণনা করো। চিত্রে দেওয়া তথ্য থেকে কেন তাদের পরম বিষুবলম্বের মান এককভাবে নির্ণয় করা যায় না, তা ব্যাখ্যা করো।
+
+\item Treat both stars as spherical blackbodies and use their \emph{bolometric} surface brightnesses. Let their spectra peak at wavelengths $\lambda_M$ and $\lambda_A$, and their surface-brightness magnitudes be $\mu_M$ and $\mu_A$. Assuming the same magnitude zero-point, derive the relation between $\mu_M-\mu_A$ and $\log_{10}(\lambda_M/\lambda_A)$. \m{2}
+
+উভয় তারাকে গোলীয় কৃষ্ণবস্তু ধরে তাদের সমগ্র তরঙ্গদৈর্ঘ্যজুড়ে পরিমাপ করা পৃষ্ঠ উজ্জ্বলতা বিবেচনা করো। মিজার ও অ্যালকোরের বিকিরণ বর্ণালির সর্বোচ্চ তীব্রতার তরঙ্গদৈর্ঘ্য যথাক্রমে $\lambda_M$ ও $\lambda_A$ এবং পৃষ্ঠ উজ্জ্বলতার মানমাত্রা $\mu_M$ ও $\mu_A$। একই মানমাত্রার শূন্যবিন্দু ধরে $\mu_M-\mu_A$ ও $\log_{10}(\lambda_M/\lambda_A)$-এর সম্পর্ক প্রতিপাদন করো।
+
+\item Mizar is a multiple-star system at a distance of approximately $83$ light-years. In a \emph{hypothetical model}, Arman defines a recession law $v_r=H_A d$, with $H_A=70~\mathrm{km\,s^{-1}\,pc^{-1}}$, and positive $v_r$ denoting motion away from the observer. Predict the radial velocity and whether this model implies a redshift or a blueshift. This law is not a measured property of Mizar. Use $1~\mathrm{pc}=3.26$ light-years. \m{2}
+
+মিজার একটি বহুতারা ব্যবস্থা, যার দূরত্ব প্রায় $83$ আলোকবর্ষ। একটি \emph{কাল্পনিক মডেলে} আরমান অপসরণবেগের সূত্র $v_r=H_A d$ গ্রহণ করেছে, যেখানে $H_A=70~\mathrm{km\,s^{-1}\,pc^{-1}}$ এবং ধনাত্মক $v_r$ পর্যবেক্ষক থেকে দূরে সরে যাওয়াকে নির্দেশ করে। এই মডেল অনুযায়ী দৃষ্টিরেখা বরাবর বেগ নির্ণয় করো এবং লোহিত সরণ না নীল সরণ ঘটবে তা বলো। সূত্রটি মিজারের কোনো পর্যবেক্ষিত বৈশিষ্ট্য নয়। $1~\mathrm{pc}=3.26$ আলোকবর্ষ ধরো।
+\end{enumerate}
+
+For a blackbody, the radiant flux per unit surface area is $\sigma T^4$, while Wien's displacement law gives $\lambda_{\max}T=b$. Surface-brightness magnitude obeys $\mu=-2.5\log_{10}\Sigma+C$, where $\Sigma$ is the bolometric flux per unit solid angle and $C$ is a common zero-point.
+
+কৃষ্ণবস্তুর প্রতি একক পৃষ্ঠতল থেকে বিকিরিত শক্তিপ্রবাহ $\sigma T^4$ এবং ভিনের সরণ সূত্র $\lambda_{\max}T=b$। পৃষ্ঠ উজ্জ্বলতার মানমাত্রা $\mu=-2.5\log_{10}\Sigma+C$, যেখানে $\Sigma$ প্রতি একক ঘনকোণে সমগ্র তরঙ্গদৈর্ঘ্যের শক্তিপ্রবাহ এবং $C$ একই শূন্যবিন্দু।

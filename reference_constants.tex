@@ -109,13 +109,13 @@ Solar irradiance at Earth & $S_\odot$ & $1366\,\mathrm{W\,m^{-2}}$ \\
 {\centering\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
 \hline
 \textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
-Earth mass & $M_\oplus$ & $5.972\times10^{24}\,\mathrm{kg}$ \\
-Earth radius & $R_\oplus$ & $6.370\times10^6\,\mathrm m$ \\
-Surface gravity & $g$ & $9.81\,\mathrm{m\,s^{-2}}$ \\
-Obliquity & $\varepsilon$ & $23.44^\circ$ \\
-Sidereal day & $T_{\mathrm{sid}}$ & $86164\,\mathrm s$ \\
-Tropical year & $T_{\mathrm{trop}}$ & $365.2422\,\mathrm d$ \\
-Sidereal year & $T_{\mathrm{yr}}$ & $365.2564\,\mathrm d$ \\
+Earth mass & $M_\Earth$ & $5.972\times10^{24}\,\mathrm{kg}$ \\
+Earth radius & $R_\Earth$ & $6.370\times10^6\,\mathrm m$ \\
+Surface gravity & $g_\Earth$ & $9.81\,\mathrm{m\,s^{-2}}$ \\
+Obliquity & $\varepsilon_\Earth$ & $23.44^\circ$ \\
+Sidereal day & $T_{\Earth,\mathrm{sid}}$ & $86164\,\mathrm s$ \\
+Tropical year & $T_{\Earth,\mathrm{trop}}$ & $365.2422\,\mathrm d$ \\
+Sidereal year & $T_{\Earth,\mathrm{yr}}$ & $365.2564\,\mathrm d$ \\
 Moon mass & $M_{\leftmoon}$ & $7.4377\times10^{22}\,\mathrm{kg}$ \\
 Moon radius & $R_{\leftmoon}$ & $1.7374\times10^6\,\mathrm m$ \\
 Mean Earth--Moon distance & $d_{\leftmoon}$ & $3.78\times10^8\,\mathrm m$ \\
@@ -141,14 +141,14 @@ Lunar geometric albedo & $A_{\mathrm g}$ & $0.12$ \\
 {\centering\begin{tabular}{@{}lrrr@{}}
 \hline
 Planet & Mass (kg) & Radius (m) & Albedo\\ \hline
-Mercury & $3.302\times10^{23}$ & $2.439\times10^6$ & 0.088\\
-Venus & $4.868\times10^{24}$ & $6.051\times10^6$ & 0.76\\
-Earth & $5.972\times10^{24}$ & $6.370\times10^6$ & 0.31\\
-Mars & $6.419\times10^{23}$ & $3.396\times10^6$ & 0.25\\
-Jupiter & $1.899\times10^{27}$ & $7.149\times10^7$ & 0.51\\
-Saturn & $5.685\times10^{26}$ & $6.027\times10^7$ & 0.34\\
-Uranus & $8.681\times10^{25}$ & $2.556\times10^7$ & 0.30\\
-Neptune & $1.024\times10^{26}$ & $2.476\times10^7$ & 0.29\\ \hline
+\makebox[1.5em][c]{$\Mercury$}\,Mercury & $3.302\times10^{23}$ & $2.439\times10^6$ & 0.088\\
+\makebox[1.5em][c]{$\Venus$}\,Venus & $4.868\times10^{24}$ & $6.051\times10^6$ & 0.76\\
+\makebox[1.5em][c]{$\Earth$}\,Earth & $5.972\times10^{24}$ & $6.370\times10^6$ & 0.31\\
+\makebox[1.5em][c]{$\Mars$}\,Mars & $6.419\times10^{23}$ & $3.396\times10^6$ & 0.25\\
+\makebox[1.5em][c]{$\Jupiter$}\,Jupiter & $1.899\times10^{27}$ & $7.149\times10^7$ & 0.51\\
+\makebox[1.5em][c]{$\Saturn$}\,Saturn & $5.685\times10^{26}$ & $6.027\times10^7$ & 0.34\\
+\makebox[1.5em][c]{$\Uranus$}\,Uranus & $8.681\times10^{25}$ & $2.556\times10^7$ & 0.30\\
+\makebox[1.5em][c]{$\Neptune$}\,Neptune & $1.024\times10^{26}$ & $2.476\times10^7$ & 0.29\\ \hline
 \end{tabular}\par}\smallskip
 {Radii follow the convention in the book's appendix; the albedo column reproduces its tabulated values.\par}
 \par
@@ -159,14 +159,14 @@ Neptune & $1.024\times10^{26}$ & $2.476\times10^7$ & 0.29\\ \hline
 {\centering\begin{tabular}{@{}lrrrr@{}}
 \hline
 Planet & $a$ (m) & $T$ & $e$ & $i$ ($^\circ$)\\ \hline
-Mercury & $5.791\times10^{10}$ & 87.97 d & 0.205 & 7.00\\
-Venus & $1.082\times10^{11}$ & 224.70 d & 0.0067 & 3.39\\
-Earth & $1.496\times10^{11}$ & 365.24 d & 0.0167 & 0.00\\
-Mars & $2.279\times10^{11}$ & 686.97 d & 0.0933 & 1.85\\
-Jupiter & $7.785\times10^{11}$ & 11.86 yr & 0.0488 & 1.30\\
-Saturn & $1.433\times10^{12}$ & 29.46 yr & 0.0557 & 2.49\\
-Uranus & $2.877\times10^{12}$ & 84.32 yr & 0.0444 & 0.77\\
-Neptune & $4.503\times10^{12}$ & 164.79 yr & 0.0112 & 1.77\\ \hline
+\makebox[1.5em][c]{$\Mercury$}\,Mercury & $5.791\times10^{10}$ & 87.97 d & 0.205 & 7.00\\
+\makebox[1.5em][c]{$\Venus$}\,Venus & $1.082\times10^{11}$ & 224.70 d & 0.0067 & 3.39\\
+\makebox[1.5em][c]{$\Earth$}\,Earth & $1.496\times10^{11}$ & 365.24 d & 0.0167 & 0.00\\
+\makebox[1.5em][c]{$\Mars$}\,Mars & $2.279\times10^{11}$ & 686.97 d & 0.0933 & 1.85\\
+\makebox[1.5em][c]{$\Jupiter$}\,Jupiter & $7.785\times10^{11}$ & 11.86 yr & 0.0488 & 1.30\\
+\makebox[1.5em][c]{$\Saturn$}\,Saturn & $1.433\times10^{12}$ & 29.46 yr & 0.0557 & 2.49\\
+\makebox[1.5em][c]{$\Uranus$}\,Uranus & $2.877\times10^{12}$ & 84.32 yr & 0.0444 & 0.77\\
+\makebox[1.5em][c]{$\Neptune$}\,Neptune & $4.503\times10^{12}$ & 164.79 yr & 0.0112 & 1.77\\ \hline
 \end{tabular}\par}\smallskip
 {Here $a$ is the semimajor axis and $i$ is inclination to the ecliptic.\par}
 \par

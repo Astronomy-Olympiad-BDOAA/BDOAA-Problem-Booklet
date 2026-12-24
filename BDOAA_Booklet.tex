@@ -267,11 +267,11 @@ footskip=8mm
 % ==========================================
 
 % Marks aligned in a fixed right-hand gutter, without page-number parsing.
-% The zero-width box extends into the existing 14 mm or 17 mm margin.
+% The zero-width box extends into the existing 13 mm or 17 mm body margin.
 \newcommand{\m}[1]{%
   \unskip\nobreak\hfill\kern0pt%
-  \makebox[0pt][l]{\hspace{2mm}%
-    \makebox[9mm][r]{\normalfont\footnotesize\color{bdoaaBurgundy}(#1pt)}}%
+  \makebox[0pt][l]{\hspace{1mm}%
+    \makebox[6mm][r]{\normalfont\footnotesize\color{bdoaaBurgundy}(#1pt)}}%
 }
 
 % ==========================================
@@ -560,6 +560,8 @@ footskip=8mm
 
 \tableofcontents
 \clearpage
+% Body only: slightly narrower outer margin; preserve cover and contents.
+\newgeometry{top=18mm,bottom=17mm,inner=17mm,outer=13mm,headheight=30pt,headsep=7mm,footskip=8mm}
 
 % ==========================================
 % INTRODUCTION

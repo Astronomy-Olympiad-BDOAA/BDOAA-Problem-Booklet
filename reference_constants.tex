@@ -11,21 +11,28 @@
 % If a problem explicitly provides a number, that problem's number prevails.
 \pagenumbering{roman}
 \pagestyle{bdoaa}
-\section*{Table of Constants and Reference Data}
+{\Large\bfseries Table of Constants and Reference Data\par}
 \phantomsection
 \addcontentsline{toc}{section}{Table of Constants and Reference Data}
 \markboth{Constants and Reference Data}{}
 \thispagestyle{bdoaa}
 \begingroup
-\small
+\raggedbottom
+\setlength{\parskip}{0pt}
+\footnotesize
+\newenvironment{referenceblock}[1]{%
+  \par\noindent\begin{minipage}{\linewidth}
+  {\small\color{bdoaaNavy}\bfseries\sffamily #1\par}\vspace{3pt}%
+  \ignorespaces
+}{\par\end{minipage}\par}
+\newcommand{\refpagefont}[3]{\fontsize{#1}{#2}\selectfont\renewcommand{\arraystretch}{#3}}
+\smallskip
 \setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.18}
-Use these values unless a problem supplies its own. Where sources differ, the book appendix cited below takes precedence. Supplementary values are approximate.
 
-\Needspace{5\baselineskip}
-{\color{bdoaaNavy}\bfseries\sffamily Fundamental physical constants}\par
-\begin{center}
-\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
+Use these values unless a problem supplies its own. Where sources differ, the book appendix cited below takes precedence. Supplementary values are approximate.\par\medskip
+\refpagefont{8.5}{10.5}{1.02}
+\begin{referenceblock}{Fundamental physical constants}
+{\centering\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
 \hline
 \textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
 Speed of light & $c$ & $2.998\times10^8\,\mathrm{m\,s^{-1}}$ \\
@@ -47,14 +54,11 @@ Neutron mass & $m_n$ & $1.675\times10^{-27}\,\mathrm{kg}$ \\
 Atomic mass unit & $\mathrm u$ & $1.66054\times10^{-27}\,\mathrm{kg}$ \\
 Avogadro constant & $N_{\mathrm A}$ & $6.02214\times10^{23}\,\mathrm{mol^{-1}}$ \\
 \hline
-\end{tabular}
-\end{center}
-
-\clearpage
-\Needspace{5\baselineskip}
-{\color{bdoaaNavy}\bfseries\sffamily Units and conversions}\par
-\begin{center}
-\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
+\end{tabular}\par}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Units and conversions}
+{\centering\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
 \hline
 \textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
 Astronomical unit & $\mathrm{AU}$ & $1.4960\times10^{11}\,\mathrm m$ \\
@@ -74,14 +78,12 @@ Milliarcsecond & $\mathrm{mas}$ & $10^{-3}\,\mathrm{arcsec}$ \\
 Kilowatt-hour & $\mathrm{kWh}$ & $3.6\times10^6\,\mathrm J$ \\
 Gravitational constant (astro.) & $G$ & $4.3\times10^{-3}\,\mathrm{pc\,(km/s)^2\,M_\odot^{-1}}$ \\
 \hline
-\end{tabular}
-\end{center}
-
+\end{tabular}\par}
+\end{referenceblock}
 \clearpage
-\Needspace{5\baselineskip}
-{\color{bdoaaNavy}\bfseries\sffamily Sun}\par
-\begin{center}
-\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
+\refpagefont{9}{11}{1.18}
+\begin{referenceblock}{Sun}
+{\centering\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
 \hline
 \textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
 Mass & $M_\odot$ & $1.9891\times10^{30}\,\mathrm{kg}$ \\
@@ -94,13 +96,11 @@ Mean angular diameter & $\theta_\odot$ & $32'$ \\
 Effective temperature & $T_{\mathrm{eff},\odot}$ & $5778\,\mathrm K$ \\
 Solar irradiance at Earth & $S_\odot$ & $1366\,\mathrm{W\,m^{-2}}$ \\
 \hline
-\end{tabular}
-\end{center}
-
-\Needspace{5\baselineskip}
-{\color{bdoaaNavy}\bfseries\sffamily Earth and Moon}\par
-\begin{center}
-\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
+\end{tabular}\par}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Earth and Moon}
+{\centering\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
 \hline
 \textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
 Earth mass & $M_\oplus$ & $5.972\times10^{24}\,\mathrm{kg}$ \\
@@ -125,33 +125,12 @@ Lunar orbital eccentricity & $e$ & $0.0549$ \\
 Lunar Bond albedo & $A_{\mathrm B}$ & $0.14$ \\
 Lunar geometric albedo & $A_{\mathrm g}$ & $0.12$ \\
 \hline
-\end{tabular}
-\end{center}
-
+\end{tabular}\par}
+\end{referenceblock}
 \clearpage
-\Needspace{5\baselineskip}
-{\color{bdoaaNavy}\bfseries\sffamily Stellar, Galactic and cosmological data}\par
-\begin{center}
-\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
-\hline
-\textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
-Hubble constant & $H_0$ & $67.80\pm0.77\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ \\
-Sun to Galactic centre & $d_{\mathrm{GC}}$ & $8\,\mathrm{kpc}$ \\
-Alpha Centauri A/B distance & $d$ & $4.37\,\mathrm{ly}$ \\
-CMB temperature & $T_{\mathrm{CMB}}$ & $2.725\,\mathrm K$ \\
-Hydrogen ionization energy & $E_{\mathrm H}$ & $13.6\,\mathrm{eV}$ \\
-Hydrogen 21-cm frequency & $\nu_{21}$ & $1420.406\,\mathrm{MHz}$ \\
-AB magnitude zero point & $F_{\nu,0}$ & $3631\,\mathrm{Jy}$ \\
-Chandrasekhar mass (approx.) & $M_{\mathrm{Ch}}$ & $1.4\,\mathrm M_\odot$ \\
-Schwarzschild radius ($1$ solar mass) & $r_{\mathrm{s},\odot}$ & $2.952\,\mathrm{km}$ \\
-\hline
-\end{tabular}
-\end{center}
-
-\clearpage
-{\color{bdoaaNavy}\bfseries\sffamily Planetary physical data}\par
-\begin{center}
-\begin{tabular}{@{}lrrr@{}}
+\refpagefont{9}{11}{1.06}
+\begin{referenceblock}{Planetary physical data}
+{\centering\begin{tabular}{@{}lrrr@{}}
 \hline
 Planet & Mass (kg) & Radius (m) & Albedo\\ \hline
 Mercury & $3.302\times10^{23}$ & $2.439\times10^6$ & 0.088\\
@@ -162,13 +141,12 @@ Jupiter & $1.899\times10^{27}$ & $7.149\times10^7$ & 0.51\\
 Saturn & $5.685\times10^{26}$ & $6.027\times10^7$ & 0.34\\
 Uranus & $8.681\times10^{25}$ & $2.556\times10^7$ & 0.30\\
 Neptune & $1.024\times10^{26}$ & $2.476\times10^7$ & 0.29\\ \hline
-\end{tabular}
-\end{center}
+\end{tabular}\par}\smallskip
 Radii follow the convention in the book’s appendix; the albedo column reproduces its tabulated values.
-
-{\color{bdoaaNavy}\bfseries\sffamily Planetary orbital data}\par
-\begin{center}
-\begin{tabular}{@{}lrrrr@{}}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Planetary orbital data}
+{\centering\begin{tabular}{@{}lrrrr@{}}
 \hline
 Planet & $a$ (m) & $T$ & $e$ & $i$ ($^\circ$)\\ \hline
 Mercury & $5.791\times10^{10}$ & 87.97 d & 0.205 & 7.00\\
@@ -179,13 +157,12 @@ Jupiter & $7.785\times10^{11}$ & 11.86 yr & 0.0488 & 1.30\\
 Saturn & $1.433\times10^{12}$ & 29.46 yr & 0.0557 & 2.49\\
 Uranus & $2.877\times10^{12}$ & 84.32 yr & 0.0444 & 0.77\\
 Neptune & $4.503\times10^{12}$ & 164.79 yr & 0.0112 & 1.77\\ \hline
-\end{tabular}
-\end{center}
+\end{tabular}\par}\smallskip
 Here $a$ is the semimajor axis and $i$ is inclination to the ecliptic.
-
-{\color{bdoaaNavy}\bfseries\sffamily Hydrogen spectral lines}\par
-\begin{center}
-\begin{tabular}{@{}lrrl@{}}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Hydrogen spectral lines}
+{\centering\begin{tabular}{@{}lrrl@{}}
 \hline
 Line & Transition & Wavelength (nm) & Medium\\ \hline
 Ly$\alpha$ & $2\to1$ & 121.567 & Vacuum\\
@@ -202,13 +179,29 @@ Balmer limit & $\infty\to2$ & 364.6 & Air\\
 Pa$\alpha$ & $4\to3$ & 1875.10 & Air\\
 Pa$\beta$ & $5\to3$ & 1281.81 & Air\\
 Pa$\gamma$ & $6\to3$ & 1093.81 & Air\\ \hline
-\end{tabular}
-\end{center}
-
+\end{tabular}\par}
+\end{referenceblock}
 \clearpage
-{\color{bdoaaNavy}\bfseries\sffamily Order-of-magnitude scales}\par
-\begin{center}
-\begin{tabular}{@{}p{0.53\linewidth}r@{}}
+\refpagefont{9}{11}{1.06}
+\begin{referenceblock}{Stellar, Galactic and cosmological data}
+{\centering\begin{tabular}{@{}p{0.43\linewidth}cl@{}}
+\hline
+\textbf{Quantity}&\textbf{Symbol}&\textbf{Value}\\ \hline
+Hubble constant & $H_0$ & $67.80\pm0.77\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ \\
+Sun to Galactic centre & $d_{\mathrm{GC}}$ & $8\,\mathrm{kpc}$ \\
+Alpha Centauri A/B distance & $d$ & $4.37\,\mathrm{ly}$ \\
+CMB temperature & $T_{\mathrm{CMB}}$ & $2.725\,\mathrm K$ \\
+Hydrogen ionization energy & $E_{\mathrm H}$ & $13.6\,\mathrm{eV}$ \\
+Hydrogen 21-cm frequency & $\nu_{21}$ & $1420.406\,\mathrm{MHz}$ \\
+AB magnitude zero point & $F_{\nu,0}$ & $3631\,\mathrm{Jy}$ \\
+Chandrasekhar mass (approx.) & $M_{\mathrm{Ch}}$ & $1.4\,\mathrm M_\odot$ \\
+Schwarzschild radius ($1$ solar mass) & $r_{\mathrm{s},\odot}$ & $2.952\,\mathrm{km}$ \\
+\hline
+\end{tabular}\par}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Order-of-magnitude scales}
+{\centering\begin{tabular}{@{}p{0.53\linewidth}r@{}}
 \hline
 Typical object or system & Size (cm)\\ \hline
 Planck length & $10^{-33}$\\
@@ -225,13 +218,12 @@ Globular cluster & $10^{21}$\\
 Galaxy & $10^{23}$\\
 Galaxy cluster & $10^{25}$\\
 Observable-universe scale & $10^{28}$\\ \hline
-\end{tabular}
-\end{center}
+\end{tabular}\par}\smallskip
 These are broad order-of-magnitude comparisons, not precise size measurements.
-
-{\color{bdoaaNavy}\bfseries\sffamily Representative timescales}\par
-\begin{center}
-\begin{tabular}{@{}p{0.53\linewidth}r@{}}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Representative timescales}
+{\centering\begin{tabular}{@{}p{0.53\linewidth}r@{}}
 \hline
 Phenomenon & Time (s)\\ \hline
 Planck time & $10^{-43}$\\
@@ -242,12 +234,12 @@ Human perception & $10^0$\\
 Large-mammal lifespan & $10^9$\\
 Massive-star lifetime & $10^{13}$\\
 Cosmic age & $10^{17}$--$10^{18}$\\ \hline
-\end{tabular}
-\end{center}
+\end{tabular}\par}
+\end{referenceblock}
 \clearpage
-{\color{bdoaaNavy}\bfseries\sffamily Common astronomical notation}\par
-\begin{center}
-\begin{tabular}{@{}lp{0.72\linewidth}@{}}
+\refpagefont{9}{11}{1.12}
+\begin{referenceblock}{Common astronomical notation}
+{\centering\begin{tabular}{@{}lp{0.72\linewidth}@{}}
 \hline
 Symbol & Typical usage\\ \hline
 $\alpha$ & Right ascension\\
@@ -271,13 +263,12 @@ $\Psi$ & Phase angle\\
 $\omega$ & Angular frequency; periapsis argument\\
 $\Omega$ & Solid angle; longitude of ascending node\\
 $\Lambda$ & Cosmological constant\\ \hline
-\end{tabular}
-\end{center}
+\end{tabular}\par}\smallskip
 Symbols are context-dependent; retain a problem's explicit definition.
-
-{\color{bdoaaNavy}\bfseries\sffamily Celestial coordinate systems}\par
-\begin{center}
-\begin{tabular}{@{}p{0.37\linewidth}p{0.53\linewidth}@{}}
+\end{referenceblock}
+\vspace{9pt}
+\begin{referenceblock}{Celestial coordinate systems}
+{\centering\begin{tabular}{@{}p{0.37\linewidth}p{0.53\linewidth}@{}}
 \hline
 System & Coordinates\\ \hline
 Equatorial & $(\alpha,\delta)$: right ascension and declination\\
@@ -285,10 +276,10 @@ Hour-angle & $(H,\delta)$: hour angle and declination\\
 Horizontal & $(A,a)$: azimuth and altitude\\
 Ecliptic & $(\lambda,\beta)$: longitude and latitude\\
 Galactic & $(l,b)$: longitude and latitude\\ \hline
-\end{tabular}
-\end{center}
+\end{tabular}\par}\smallskip
 $\alpha$ and $H$ span 24 h; latitude-like angles span $-90^\circ$ to $+90^\circ$.
 
-\par\footnotesize Primary source: F.~R.~H. Shwadhin, \href{https://rajit13.github.io/research.html#astrobook}{\bengalifontsf জ্যোতির্বিজ্ঞানের যতকিছু — অলিম্পিয়াড ও অন্যান্য}, appendix. Cross-checked against I.~A.~Zelko's \textit{IOAA Problems by Topic}, 2007--2026. Additional values support BDOAA problem requirements.
-\endgroup
+\par\medskip\footnotesize Primary source: F.~R.~H. Shwadhin, \href{https://rajit13.github.io/research.html#astrobook}{\bengalifontsf জ্যোতির্বিজ্ঞানের যতকিছু — অলিম্পিয়াড ও অন্যান্য}, appendix. Cross-checked against I.~A.~Zelko's \textit{IOAA Problems by Topic}, 2007--2026. Additional values support BDOAA problem requirements.
+\end{referenceblock}
 \clearpage
+\endgroup

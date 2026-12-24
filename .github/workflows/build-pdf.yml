@@ -10,6 +10,10 @@ on:
       - '.github/workflows/build-pdf.yml'
   workflow_dispatch:
 
+concurrency:
+  group: bdoaa-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -58,5 +62,9 @@ jobs:
           git add -f BDOAA_Booklet.pdf
           if ! git diff --cached --quiet; then
             git commit -m "Build updated BDOAA booklet PDF [skip ci]"
-            git push
+            # Rebase if a newer commit (e.g. another publication) reached main.
+            # The newest run is protected by workflow concurrency above.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi

@@ -1,44 +1,50 @@
 \pr{Retrograde Motion}{N}{2022}
 
-Consider Earth and an outer planet moving counterclockwise in circular coplanar heliocentric orbits. Their orbital radii are $a_E$ and $a_P$, and their sidereal angular frequencies are $\omega_E$ and $\omega_P$. Neglect light travel time and planetary perturbations. Use Kepler's third law, $a_E=1~\mathrm{AU}$, $T_E=365.25~\mathrm d$, and orbital radii of Mars, Jupiter and Saturn of $1.524$, $5.203$ and $9.537~\mathrm{AU}$, respectively.
+Consider Earth and an outer planet moving counterclockwise in circular coplanar heliocentric orbits. Their orbital radii are $a_Z$ and $a_P$, and their sidereal angular frequencies are $\omega_Z$ and $\omega_P$. Neglect light travel time and planetary perturbations. Use Kepler's third law, $a_Z=1~\mathrm{AU}$, $T_Z=365.25~\mathrm d$, and orbital radii of Mars, Jupiter and Saturn of $1.524$, $5.203$ and $9.537~\mathrm{AU}$, respectively.
 
-পৃথিবী ও একটি বহিঃস্থ গ্রহ সূর্যকেন্দ্রিক একই তলে অবস্থিত বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীত দিকে আবর্তন করে। তাদের কক্ষপথের ব্যাসার্ধ $a_E$ ও $a_P$ এবং নাক্ষত্র কৌণিক কম্পাঙ্ক $\omega_E$ ও $\omega_P$। আলোর যাত্রাকাল ও গ্রহীয় বিক্ষোভ উপেক্ষা করো। কেপলারের তৃতীয় সূত্র এবং উপরে প্রদত্ত কক্ষপথের ব্যাসার্ধ ও পৃথিবীর পর্যায়কাল ব্যবহার করো।
+পৃথিবী ও একটি বহিঃস্থ গ্রহ সূর্যকেন্দ্রিক একই তলে অবস্থিত বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীত দিকে আবর্তন করে। তাদের কক্ষপথের ব্যাসার্ধ $a_Z$ ও $a_P$ এবং নাক্ষত্র কৌণিক কম্পাঙ্ক $\omega_Z$ ও $\omega_P$। আলোর যাত্রাকাল ও গ্রহীয় বিক্ষোভ উপেক্ষা করো। কেপলারের তৃতীয় সূত্র এবং উপরে প্রদত্ত কক্ষপথের ব্যাসার্ধ ও পৃথিবীর পর্যায়কাল ব্যবহার করো।
 
-In a heliocentric frame rotating with Earth, put Earth at $(a_E,0)$ and the planet at $(a_P\cos\varphi,a_P\sin\varphi)$, where $\varphi$ is the signed heliocentric longitude difference. Let $r$ be the Earth--planet distance and $\psi$ the angle between the planet's prograde tangent and the positive transverse direction perpendicular to the Earth--planet sightline.
+In a heliocentric frame rotating with Earth, put Earth at $(a_Z,0)$ and the planet at $(a_P\cos\varphi,a_P\sin\varphi)$, where $\varphi$ is the signed heliocentric longitude difference. In the diagram, $S$, $Z$ and $M$ denote the Sun, Earth and Mars; the axes are rotated for illustration. Let $r$ be the Earth--planet distance and $\psi$ the angle between the planet's prograde tangent and the positive transverse direction perpendicular to the Earth--planet sightline.
 
-পৃথিবীর সঙ্গে ঘূর্ণায়মান সূর্যকেন্দ্রিক প্রসঙ্গ কাঠামোয় পৃথিবীর অবস্থান $(a_E,0)$ এবং গ্রহের অবস্থান $(a_P\cos\varphi,a_P\sin\varphi)$, যেখানে $\varphi$ চিহ্নযুক্ত সূর্যকেন্দ্রিক দ্রাঘিমার পার্থক্য। পৃথিবী--গ্রহের দূরত্ব $r$ এবং গ্রহের সম্মুখগতির স্পর্শক ও পৃথিবী--গ্রহ দৃষ্টিরেখার লম্ব ধনাত্মক দিকের মধ্যবর্তী কোণ $\psi$।
+পৃথিবীর সঙ্গে ঘূর্ণায়মান সূর্যকেন্দ্রিক প্রসঙ্গ কাঠামোয় পৃথিবীর অবস্থান $(a_Z,0)$ এবং গ্রহের অবস্থান $(a_P\cos\varphi,a_P\sin\varphi)$, যেখানে $\varphi$ চিহ্নযুক্ত সূর্যকেন্দ্রিক দ্রাঘিমার পার্থক্য। চিত্রে $S$, $Z$ ও $M$ যথাক্রমে সূর্য, পৃথিবী ও মঙ্গল নির্দেশ করে; চিত্রের সুবিধার্থে অক্ষ ঘোরানো হয়েছে। পৃথিবী--গ্রহের দূরত্ব $r$ এবং গ্রহের সম্মুখগতির স্পর্শক ও পৃথিবী--গ্রহ দৃষ্টিরেখার লম্ব ধনাত্মক দিকের মধ্যবর্তী কোণ $\psi$।
 
 \begin{center}
-\begin{tikzpicture}[scale=0.85,>=latex,font=\footnotesize]
+\begin{tikzpicture}[scale=0.85,font=\footnotesize]
 \coordinate (S) at (0,0);
-\coordinate (E) at (1.7,0);
-\coordinate (P) at (42:3.3);
-\draw[bdoaaNavy!55,thin] (S) circle (1.7);
-\draw[bdoaaNavy!55,thin] (S) circle (3.3);
-\draw[bdoaaNavy] (S)--(E) node[midway,below] {$a_E$};
-\draw[bdoaaNavy] (S)--(P) node[midway,above left] {$a_P$};
-\draw[bdoaaBurgundy,thick] (E)--(P) node[midway,right] {$r$};
-\draw (0.7,0) arc (0:42:0.7);
-\node at (21:1.0) {$\varphi$};
-\draw[->,bdoaaNavy] (P)--++(132:1.05) node[above] {Tangent};
-\fill[coveraccent] (S) circle (3pt) node[below left] {Sun};
-\fill[bdoaaNavy] (E) circle (2pt) node[below right] {Earth};
-\fill[bdoaaBurgundy] (P) circle (2pt) node[right] {Planet};
+\coordinate (Z) at (90:1.55);
+\coordinate (M) at (136:3.4);
+\draw[bdoaaNavy,thin] (S) circle (1.55);
+\draw[bdoaaNavy,thin] (S) circle (3.4);
+\draw[dashed] (S)--(Z) node[midway,right] {$a_Z$};
+\draw[dashed] (S)--(M) node[midway,above left] {$a_M$};
+\draw[dashed] (M)--(Z) node[midway,above] {$r$};
+\draw (90:0.57) arc (90:136:0.57);
+\node at (113:0.79) {$\varphi$};
+\pgfmathsetmacro{\losangle}{atan2(3.4*sin(136)-1.55,3.4*cos(136))}
+\pgfmathsetmacro{\normalangle}{\losangle-90}
+\draw[densely dotted] (M) ++(46:-2.1)--++(46:4.2);
+\draw[densely dotted] (M) ++(\normalangle:-2.1)--++(\normalangle:4.2);
+\draw (M) ++(46:0.77) arc (46:\normalangle:0.77);
+\node at ($(M)+({(46+\normalangle)/2}:1.02)$) {$\psi$};
+\filldraw[fill=yellow!75,draw=bdoaaNavy] (S) circle (0.30);
+\node[below right] at (S) {$S$};
+\fill[blue] (Z) circle (2.5pt) node[above right] {$Z$};
+\fill[orange] (M) circle (2.5pt) node[left] {$M$};
 \end{tikzpicture}
 \end{center}
 
 \begin{enumerate}[a.]
-\item Derive the stationary-point condition for an outer planet using the inertial relative position and velocity, and hence express the duration of retrograde motion in one synodic period in terms of $a_P$, $a_E$ and $T_E$. Evaluate it for Jupiter and Saturn. \m{3}
+\item Derive the stationary-point condition for an outer planet using the inertial relative position and velocity, and hence express the duration of retrograde motion in one synodic period in terms of $a_P$, $a_Z$ and $T_Z$. Evaluate it for Jupiter and Saturn. \m{3}
 
-জড় প্রসঙ্গ কাঠামোয় আপেক্ষিক অবস্থান ও বেগ ব্যবহার করে বহিঃস্থ গ্রহের স্থিরবিন্দুর শর্ত প্রতিপাদন করো। এরপর এক সংযুতি পর্যায়কালে প্রতীপগতির স্থায়িত্ব $a_P$, $a_E$ ও $T_E$-এর সাহায্যে প্রকাশ করো এবং বৃহস্পতি ও শনির জন্য নির্ণয় করো।
+জড় প্রসঙ্গ কাঠামোয় আপেক্ষিক অবস্থান ও বেগ ব্যবহার করে বহিঃস্থ গ্রহের স্থিরবিন্দুর শর্ত প্রতিপাদন করো। এরপর এক সংযুতি পর্যায়কালে প্রতীপগতির স্থায়িত্ব $a_P$, $a_Z$ ও $T_Z$-এর সাহায্যে প্রকাশ করো এবং বৃহস্পতি ও শনির জন্য নির্ণয় করো।
 
 \item For Mars (subscript $M$), find its signed angular frequency $\omega'_M$ in the rotating frame. \m{3}
 
 ঘূর্ণায়মান প্রসঙ্গ কাঠামোয় মঙ্গলের (নিম্নসূচক $M$) চিহ্নযুক্ত কৌণিক কম্পাঙ্ক $\omega'_M$ নির্ণয় করো।
 
-\item Find $r$ in terms of $a_M$, $a_E$ and $\cos\varphi$. \m{3}
+\item Find $r$ in terms of $a_M$, $a_Z$ and $\cos\varphi$. \m{3}
 
-$a_M$, $a_E$ ও $\cos\varphi$-এর সাহায্যে $r$ নির্ণয় করো।
+$a_M$, $a_Z$ ও $\cos\varphi$-এর সাহায্যে $r$ নির্ণয় করো।
 
 \item Find $\cos\psi$ in terms of the same quantities. \m{3}
 

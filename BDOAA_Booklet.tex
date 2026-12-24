@@ -27,6 +27,7 @@ banglattfont=Siyam Rupali
 
 \usepackage[shortlabels]{enumitem}
 \usepackage{needspace}
+\usepackage{marginnote}
 
 \usepackage[
 paperwidth=148mm,
@@ -266,12 +267,15 @@ footskip=8mm
 % 10. PROBLEM MARKS
 % ==========================================
 
-% Usage: \m{4} produces (4pt)
-% Right-aligned within the text area.
-
+% Usage: \m{4} produces (4pt) in the outer page margin.
+% Non-floating notes keep marks aligned with the English question.
+\setlength{\marginparwidth}{9mm}
+\setlength{\marginparsep}{2mm}
+\renewcommand*{\marginfont}{\normalfont\footnotesize\color{bdoaaBurgundy}}
+\renewcommand*{\raggedleftmarginnote}{\raggedleft}
+\renewcommand*{\raggedrightmarginnote}{\raggedright}
 \newcommand{\m}[1]{%
-	\unskip\nobreak\hfill
-	\mbox{\normalfont(#1pt)}%
+  \unskip\marginnote{\mbox{(#1pt)}}%
 }
 
 
@@ -1470,19 +1474,31 @@ M13-এর দূরত্ব $6.8~\mathrm{kpc}$। আন্তঃনাক্�
 
 Ishraque plans to place a large telescope outside Earth's atmosphere to observe distant galaxies and exoplanets with greater accuracy. He wants to observe an exoplanet located $19.44~\mathrm{pc}$ from Earth, orbiting its host star at a distance of $9.2~\mathrm{AU}$. Assume that the planet follows a circular, face-on orbit. The telescope operates at an infrared wavelength of $\lambda=1650~\mathrm{nm}$.
 
+ইশরাক দূরবর্তী ছায়াপথ ও বহিঃসৌর গ্রহ আরও নির্ভুলভাবে পর্যবেক্ষণের জন্য পৃথিবীর বায়ুমণ্ডলের বাইরে একটি বড় দূরবীন স্থাপন করতে চায়। পৃথিবী থেকে $19.44~\mathrm{pc}$ দূরে অবস্থিত একটি বহিঃসৌর গ্রহকে সে পর্যবেক্ষণ করতে চায়, যা তার মাতৃতারা থেকে $9.2~\mathrm{AU}$ দূরে আবর্তন করে। ধরে নাও, গ্রহটির কক্ষপথ বৃত্তাকার এবং কক্ষতল দৃষ্টিরেখার উপর লম্ব। দূরবীনটি $\lambda=1650~\mathrm{nm}$ অবলোহিত তরঙ্গদৈর্ঘ্যে কাজ করে।
+
 Meanwhile, Fahim proposes placing a large, opaque circular solar shield between the Earth and the Sun to reduce the direct sunlight reaching Earth. Assume that the shield is maintained perpendicular to the Sun--Earth line and that its position can be actively controlled.
+
+অন্যদিকে ফাহিম পৃথিবীতে সরাসরি আপতিত সূর্যালোকের পরিমাণ কমাতে পৃথিবী ও সূর্যের মাঝে একটি বড়, অস্বচ্ছ বৃত্তাকার সৌর আড়াল স্থাপনের প্রস্তাব দেয়। ধরে নাও, আড়ালটি সূর্য--পৃথিবী সংযোগরেখার উপর লম্ব রাখা হয় এবং এর অবস্থান সক্রিয়ভাবে নিয়ন্ত্রণ করা যায়।
 
 \begin{enumerate}[a.]
 	
 	\item Should Fahim use a converging lens, a diverging lens, or an opaque shield to directly block sunlight? Explain your choice. \m{2}
+
+	সূর্যালোক সরাসরি আটকাতে ফাহিমের কনভার্জিং লেন্স, ডাইভার্জিং লেন্স, নাকি অস্বচ্ছ আড়াল ব্যবহার করা উচিত? তোমার উত্তরের যথার্থতা ব্যাখ্যা করো।
 	
 	\item Near which point in the Sun--Earth system should Fahim position the shield so that it can remain approximately aligned with the Sun and Earth? Explain why active station-keeping would be necessary. \m{2}
+
+	সূর্য ও পৃথিবীর সঙ্গে প্রায় একই সরলরেখায় অবস্থান বজায় রাখতে সূর্য--পৃথিবী ব্যবস্থার কোন বিন্দুর কাছে ফাহিমের আড়ালটি স্থাপন করা উচিত? কেন সক্রিয় অবস্থান নিয়ন্ত্রণ প্রয়োজন হবে, তা ব্যাখ্যা করো।
 	
 	\item Assume that the shield is positioned $1.5\times10^6~\mathrm{km}$ from Earth towards the Sun. Calculate the minimum diameter of the shield required to completely cover the apparent solar disk as seen from the Earth's center.
 	
 	Take the solar radius to be $R_\odot=6.96\times10^5~\mathrm{km}$ and the Earth--Sun distance to be $1~\mathrm{AU}=1.496\times10^8~\mathrm{km}$. Neglect the Earth's finite radius. \m{3}
+
+	ধরে নাও, আড়ালটি পৃথিবী থেকে সূর্যের দিকে $1.5\times10^6~\mathrm{km}$ দূরে স্থাপন করা হয়েছে। পৃথিবীর কেন্দ্র থেকে দেখা সূর্যের সম্পূর্ণ আপাত চাকতি ঢেকে দিতে আড়ালটির ন্যূনতম ব্যাস নির্ণয় করো। সূর্যের ব্যাসার্ধ $R_\odot=6.96\times10^5~\mathrm{km}$ এবং পৃথিবী--সূর্যের দূরত্ব $1~\mathrm{AU}=1.496\times10^8~\mathrm{km}$ ধরো। পৃথিবীর সসীম ব্যাসার্ধ উপেক্ষা করো।
 	
 	\item Assuming diffraction-limited performance, calculate the minimum aperture diameter of Ishraque's telescope required to resolve the exoplanet and its host star at their maximum angular separation. Use the Rayleigh criterion, $\theta_{\min}=1.22\lambda/D$. Neglect the effects of stellar glare and instrumental noise. \m{4}
+
+	দূরবীনটির বিভেদন ক্ষমতা অপবর্তন দ্বারা সীমিত ধরে, গ্রহ ও তার মাতৃতারাকে তাদের সর্বাধিক কৌণিক ব্যবধানে পৃথকভাবে পর্যবেক্ষণ করতে ইশরাকের দূরবীনের মুখের ন্যূনতম ব্যাস নির্ণয় করো। র‍্যালের শর্ত $\theta_{\min}=1.22\lambda/D$ ব্যবহার করো। তারার তীব্র আলো ও যন্ত্রজনিত নয়েজের প্রভাব উপেক্ষা করো।
 	
 \end{enumerate}
 

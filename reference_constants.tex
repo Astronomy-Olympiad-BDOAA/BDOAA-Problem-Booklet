@@ -1,5 +1,8 @@
-% Reference values: Rajit13/AstronomyBook, Appendix.tex.
-% Additional values are conventional rounded reference data.
+% Primary numerical source:
+% Rajit13/AstronomyBook, Chapters/Appendix.tex, commit e6f68307d9e7b3683cc813d63a04127e17949266.
+% Bibliographic source: https://github.com/Rajit13/AstronomyBook/blob/e6f68307d9e7b3683cc813d63a04127e17949266/Chapters/Appendix.tex
+% Additional entries are conventional rounded data, or specifically identified from BDOAA problems.
+% If a problem explicitly provides a number, that problem's number prevails.
 \pagenumbering{roman}
 \pagestyle{bdoaa}
 \section*{Table of Constants and Reference Data}
@@ -11,7 +14,7 @@
 \small
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.18}
-Use these reference values unless a problem explicitly supplies a different value. Values are rounded for Olympiad calculations.
+Use these values unless a problem supplies its own. Original Astrobook numbers are retained where reproduced; added quantities are approximate reference values.
 
 \Needspace{5\baselineskip}
 {\color{bdoaaNavy}\bfseries\sffamily Fundamental physical constants}\par
@@ -111,6 +114,7 @@ Anomalistic month & $T_{\mathrm{anom}}$ & $27.5546\,\mathrm d$ \\
 Full Moon magnitude & $m_{\leftmoon}$ & $-12.74$ \\
 Mean lunar angular diameter & $\theta_{\leftmoon}$ & $31'$ \\
 Lunar orbital inclination & $i$ & $5^\circ14'$ \\
+Lunar equator inclination & $i_{\mathrm{eq}}$ & $6.687^\circ$ \\
 Lunar orbital eccentricity & $e$ & $0.0549$ \\
 Lunar Bond albedo & $A_{\mathrm B}$ & $0.14$ \\
 Lunar geometric albedo & $A_{\mathrm g}$ & $0.12$ \\
@@ -180,13 +184,104 @@ Line & Transition & Wavelength (nm) & Medium\\ \hline
 Ly$\alpha$ & $2\to1$ & 121.567 & Vacuum\\
 Ly$\beta$ & $3\to1$ & 102.572 & Vacuum\\
 Ly$\gamma$ & $4\to1$ & 97.254 & Vacuum\\
+Ly limit & $\infty\to1$ & 91.18 & Vacuum\\
 H$\alpha$ & $3\to2$ & 656.281 & Air\\
 H$\beta$ & $4\to2$ & 486.134 & Air\\
 H$\gamma$ & $5\to2$ & 434.048 & Air\\
 H$\delta$ & $6\to2$ & 410.175 & Air\\
-Pa$\alpha$ & $4\to3$ & 1875.10 & Air\\ \hline
+H$\epsilon$ & $7\to2$ & 397.007 & Air\\
+H$8$ & $8\to2$ & 388.905 & Air\\
+Balmer limit & $\infty\to2$ & 364.6 & Air\\
+Pa$\alpha$ & $4\to3$ & 1875.10 & Air\\
+Pa$\beta$ & $5\to3$ & 1281.81 & Air\\
+Pa$\gamma$ & $6\to3$ & 1093.81 & Air\\ \hline
 \end{tabular}
 \end{center}
-\par\footnotesize Primary reference: \textit{Astrobook}, Appendix (AstronomyBook repository). Additional conventional values are supplied where needed.
+
+\clearpage
+{\color{bdoaaNavy}\bfseries\sffamily Order-of-magnitude scales}\par
+\begin{center}
+\begin{tabular}{@{}p{0.53\linewidth}r@{}}
+\hline
+Typical object or system & Size (cm)\\ \hline
+Planck length & $10^{-33}$\\
+Proton / neutron & $10^{-13}$\\
+Atomic radius & $10^{-8}$\\
+Large molecule & $10^{-4}$\\
+Asteroid / neutron star & $10^{5}$\\
+Planet & $10^{9}$\\
+Sun-like star & $10^{11}$\\
+Red giant & $10^{14}$\\
+Solar system & $10^{15}$\\
+Light-year scale & $10^{18}$\\
+Globular cluster & $10^{21}$\\
+Galaxy & $10^{23}$\\
+Galaxy cluster & $10^{25}$\\
+Observable-universe scale & $10^{28}$\\ \hline
+\end{tabular}
+\end{center}
+These are broad order-of-magnitude comparisons, not precise size measurements.
+
+{\color{bdoaaNavy}\bfseries\sffamily Representative timescales}\par
+\begin{center}
+\begin{tabular}{@{}p{0.53\linewidth}r@{}}
+\hline
+Phenomenon & Time (s)\\ \hline
+Planck time & $10^{-43}$\\
+Nuclear gamma-ray period & $10^{-21}$\\
+Atomic electron orbital timescale & $10^{-15}$\\
+Audible period (approx.) & $10^{-3}$\\
+Human perception & $10^0$\\
+Large-mammal lifespan & $10^9$\\
+Massive-star lifetime & $10^{13}$\\
+Cosmic age & $10^{17}$--$10^{18}$\\ \hline
+\end{tabular}
+\end{center}
+\clearpage
+{\color{bdoaaNavy}\bfseries\sffamily Common astronomical notation}\par
+\begin{center}
+\begin{tabular}{@{}lp{0.72\linewidth}@{}}
+\hline
+Symbol & Typical usage\\ \hline
+$\alpha$ & Right ascension\\
+$\beta$ & Ecliptic latitude; $v/c$ in relativity\\
+$\gamma$ & Adiabatic index; Lorentz factor\\
+$\delta$ & Declination; small change\\
+$\varepsilon$ & Obliquity; emissivity\\
+$\eta$ & Efficiency\\
+$\theta$ & Angular size or separation\\
+$\kappa$ & Opacity\\
+$\lambda$ & Wavelength; ecliptic longitude\\
+$\mu$ & Proper motion; distance modulus; surface magnitude\\
+$\nu$ & Frequency\\
+$\varpi$ & Parallax\\
+$\rho$ & Density; angular separation\\
+$\sigma$ & Stefan--Boltzmann constant; dispersion\\
+$\tau$ & Optical depth; timescale\\
+$\phi$ & Latitude; phase; azimuthal coordinate\\
+$\varphi$ & Planetary elongation\\
+$\Psi$ & Phase angle\\
+$\omega$ & Angular frequency; periapsis argument\\
+$\Omega$ & Solid angle; longitude of ascending node\\
+$\Lambda$ & Cosmological constant\\ \hline
+\end{tabular}
+\end{center}
+Symbols are context-dependent; retain a problem's explicit definition.
+
+{\color{bdoaaNavy}\bfseries\sffamily Celestial coordinate systems}\par
+\begin{center}
+\begin{tabular}{@{}p{0.37\linewidth}p{0.53\linewidth}@{}}
+\hline
+System & Coordinates\\ \hline
+Equatorial & $(\alpha,\delta)$: right ascension and declination\\
+Hour-angle & $(H,\delta)$: hour angle and declination\\
+Horizontal & $(A,a)$: azimuth and altitude\\
+Ecliptic & $(\lambda,\beta)$: longitude and latitude\\
+Galactic & $(l,b)$: longitude and latitude\\ \hline
+\end{tabular}
+\end{center}
+$\alpha$ and $H$ span 24 h; latitude-like angles span $-90^\circ$ to $+90^\circ$.
+
+\par\footnotesize Primary source: \textit{Astrobook}, \texttt{Chapters/Appendix.tex} (revision e6f68307). Additional values retained from the BDOAA problem requirements.
 \endgroup
 \clearpage

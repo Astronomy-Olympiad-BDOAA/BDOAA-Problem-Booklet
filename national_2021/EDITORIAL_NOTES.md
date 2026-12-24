@@ -1,0 +1,26 @@
+# BDOAA 2021 National — editorial review
+
+Source: \`BDOAA_2021_National.zip\`, LaTeX file \`setb\`. The source contains **five problems** (7, 7, 10, 10 and 19 marks; 53 marks in total). The booklet preserves these total marks and source year, adds English/Bengali statements, and uses the standard \`\pr{...}{N}{2021}\` and \`\m{...}\` format.
+
+The uploaded ZIP images were inspected. All four source figures contain issues or dependencies on the original page layout, so the integrated questions use self-contained schematic TikZ diagrams rather than pretending the original images determine information they do not contain. **These redrawings are not reproductions of the original figures**. Editors should review them against the source before treating the adapted question wording as the historical original.
+
+## Substantive issues to review
+
+1. **Arman's Digital Observation (7 marks).** The supplied chart shows right-ascension labels but no numeric declination reference; its absolute declinations cannot be determined without a scale. The claim that Mizar and Alcor form a physical binary on the basis of visual proximity is not warranted. The surface-magnitude derivation is only valid as a simple function of peak wavelength if bolometric blackbody surface brightness and a common zero-point are assumed, giving \(\mu_M-\mu_A=10\log_{10}(\lambda_M/\lambda_A)\). "Arman's parameter" has units of km s^{-1} pc^{-1}, a vastly different scale from Hubble's constant expressed in Mpc^{-1}; no measured radial velocity of Mizar is supplied. The included law is explicitly hypothetical, giving \(v_r\approx 1.78\times10^3\) km/s, and is **not** an observation of Mizar. The original image was replaced by a schematic with explicit limits on what can be inferred.
+
+2. **Analysis of a Constellation Image (7 marks).** The original photographed constellation and the stated Merak--Dubhe angular ruler do not uniquely determine observer latitude or the clock time without additional calibrated geometry, local sidereal time, and time convention. The adapted problem supplies a pole-altitude ruler, LST, sidereal-day length, a defined solar-time model and an explicit equinox day count. These are **new numerical assumptions**, rather than measurements recovered from the original image. Any historically faithful reproduction will require a separate calibrated interpretation of the uploaded \`jaber.jpg\`.
+
+3. **Conicalbeeminator (10 marks).** The original cone diagram suggests a 30-degree slope but does not define it unambiguously; the revised problem specifies that the angle is measured between the cone surface and the base plane. The latitude-like parameter \(\phi\) is explicitly defined. Under the assumed fast-rotating, independently radiating-ribbon thermal model, the projected-to-radiating area ratio is \(\sin\beta/\pi\), independent of latitude. Thus \[
+T=\left[\frac{(1-A_b)L\sin\beta}{4\pi^2\varepsilon\sigma d^2}\right]^{1/4}\approx 182.4\,\mathrm K
+\]
+at every nondegenerate ribbon. There is **no unique coldest latitude**, contrary to what the original story implies. The source figure was replaced by a new geometric schematic.
+
+4. **Jack in a Well (10 marks).** The source says Jack is at the bottom of the well but gives his eye height "above ground"; this was corrected to height above the *bottom*. The source does not specify geographic latitude despite requiring the annual visible sky fraction, so the adapted problem explicitly sets latitude to the terrestrial equator. The instantaneous visible fraction is \((1-\cos\theta)/2\), where \(\theta=\arctan[r/(H-h)]\), while the celestial band visible over a sidereal day (and hence a year under the assumed fixed celestial sphere) has fraction \(\sin\theta\). With the specified model, the Sun is visible at some time on roughly 47 days per year. Jill's latitude is approximately \(55.77^\circ\) N.
+
+5. **An Introduction to Data Analysis (19 marks).** The original oscillation graph and its calibration were not robustly labelled; the revised graph is **an idealized replacement** with labelled peaks at 1.0 and 6.4 days, giving \(P=5.4\) days. The source calls the calibrated quantity "luminosity" even though the table gives *absolute visual magnitudes* \(M_V\), so the exercise now fits \(M_V=a\log_{10}(P/\mathrm d)+b\). Equal-weight linear least squares on the 30 original entries gives approximately \(a=-2.847,\ b=-1.275\), leading to \(M_V\approx-3.36\) and a Cepheid distance of \(\approx95.1\) pc (\(\approx310\) ly), versus the parallax distance of 20.0 pc (\(\approx65.2\) ly). The two are substantially inconsistent. Explicit measurement/intrinsic-scatter assumptions were supplied to make the error-comparison part quantifiable. The original figure \`deltacephei_lightcurve.jpg\` was not included.
+
+## Standard booklet integration
+
+The five questions are separate \`national_2021/*.tex\` files, inserted at the ends of their relevant chapters rather than forming an extra chapter. Source figures and statements remain in the user's original ZIP; the integrated adaptations are editorial revisions. Covers and other problem texts are not changed.
+
+**Editorial status:** Science/wording adapted; several numerical assumptions and all principal illustrations warrant author confirmation before final print.

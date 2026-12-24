@@ -1,0 +1,45 @@
+\pr{Analysis of a Constellation Image}{N}{2021}
+
+Jaber is preparing to photograph Canes Venatici and uses the two pointer stars of Ursa Major, Merak and Dubhe, as an angular ruler. Their separation is $5.4^\circ$. In his sketch the altitude of the north celestial pole above the true northern horizon is $4.5$ times this separation. Ignore atmospheric refraction and the small angular offset of Polaris from the north celestial pole.
+
+জাবের শিকারী কুকুরমণ্ডলের (Canes Venatici) ছবি তোলার প্রস্তুতি নিচ্ছে। সে সপ্তর্ষিমণ্ডলের মেরাক ও দুবহে তারাদুটিকে কৌণিক দূরত্বের মাপকাঠি হিসেবে ব্যবহার করছে। তাদের কৌণিক ব্যবধান $5.4^\circ$। তার আঁকা চিত্রে প্রকৃত উত্তর দিগন্তের উপরে উত্তর খ-মেরুর উন্নতি এই ব্যবধানের $4.5$ গুণ। বায়ুমণ্ডলীয় প্রতিসরণ এবং ধ্রুবতারা ও উত্তর খ-মেরুর মধ্যকার ক্ষুদ্র কৌণিক ব্যবধান উপেক্ষা করো।
+
+\begin{center}
+\begin{tikzpicture}[scale=0.80,font=\scriptsize,>=latex]
+ \coordinate (O) at (1.1,0);
+ \draw[line width=0.55pt] (0,0)--(9.6,0);
+ \node[below right] at (8.3,0){North horizon};
+ \draw[->,black!50] (O)--(1.1,5.0);
+ \node[anchor=south] at (1.1,5){Zenith};
+ \draw[->,line width=0.65pt] (O)--(7.7,2.95);
+ \fill (7.7,2.95) circle (1.6pt);
+ \node[above right] at (7.7,2.95){North celestial pole};
+ \draw[thin] (2.1,0) arc[start angle=0,end angle=24.1,radius=1.0];
+ \node at (2.6,0.36){$\phi$};
+ \fill (5.7,4.5) circle (1.5pt);
+ \fill (5.9,3.7) circle (1.5pt);
+ \draw[covermain,line width=0.65pt] (5.7,4.5)--(5.9,3.7);
+ \node[above] at (5.7,4.5){Dubhe};
+ \node[right] at (6.0,3.7){Merak};
+ \node[left,covermain] at (5.5,4.0){$5.4^\circ$};
+ \node[below] at (4.8,-0.55){Schematic, not to scale};
+\end{tikzpicture}
+\end{center}
+
+Jaber notes that Cor Caroli has right ascension $\alpha_C=12^{\mathrm h}56^{\mathrm m}01.67^{\mathrm s}$. At the instant of observation, the local sidereal time is $11^{\mathrm h}45^{\mathrm m}00^{\mathrm s}$. Assume that one sidereal day lasts $23~\mathrm h~56~\mathrm m~04~\mathrm s$ of mean solar time.
+
+জাবের লক্ষ করে, কর ক্যারোলি তারার বিষুবাংশ $\alpha_C=12^{\mathrm h}56^{\mathrm m}01.67^{\mathrm s}$। পর্যবেক্ষণের মুহূর্তে স্থানীয় নাক্ষত্র কাল $11^{\mathrm h}45^{\mathrm m}00^{\mathrm s}$। এক নাক্ষত্র দিনের গড় সৌর সময়কাল $23~\mathrm h~56~\mathrm m~04~\mathrm s$ ধরো।
+
+\begin{enumerate}[a.]
+\item Determine the observer's geographical latitude and explain the astronomical principle used. \m{2}
+
+পর্যবেক্ষণস্থলের ভৌগোলিক অক্ষাংশ নির্ণয় করো এবং ব্যবহৃত জ্যোতির্বৈজ্ঞানিক নীতিটি ব্যাখ্যা করো।
+
+\item Determine how much \emph{mean solar time} remains until Cor Caroli next reaches upper culmination. Find the local sidereal time at that instant. \m{3}
+
+কর ক্যারোলি পরবর্তীবার ঊর্ধ্ব-মধ্যরেখা অতিক্রম করতে \emph{গড় সৌর সময়ে} আর কতক্ষণ লাগবে তা নির্ণয় করো। সেই মুহূর্তের স্থানীয় নাক্ষত্র কালও নির্ণয় করো।
+
+\item On 20 May 2021, let $d=60$ days be the adopted elapsed time since a model vernal equinox on 21 March. Approximate the Sun's right ascension by $\alpha_\odot=24^{\mathrm h}d/365.25$. In the simplified model where the local apparent solar time is $12~\mathrm h$ when the Sun crosses the upper meridian, determine the local apparent solar time of the photograph. Ignore the equation of time. \m{2}
+
+২০২১ সালের ২০ মে, ২১ মার্চের একটি মডেল বাসন্ত বিষুব থেকে অতিক্রান্ত সময় $d=60$ দিন ধরো। সূর্যের বিষুবাংশ $\alpha_\odot=24^{\mathrm h}d/365.25$ দ্বারা আসন্নভাবে নির্ণয় করো। সরলীকৃত মডেলে সূর্য ঊর্ধ্ব-মধ্যরেখা অতিক্রম করলে স্থানীয় আপাত সৌর সময় $12~\mathrm h$ হয়। সময় সমীকরণের প্রভাব উপেক্ষা করে ছবিটি তোলার স্থানীয় আপাত সৌর সময় নির্ণয় করো।
+\end{enumerate}

@@ -267,10 +267,10 @@ footskip=8mm
 % ==========================================
 
 % Marks aligned in a fixed right-hand gutter, without page-number parsing.
-% The zero-width box extends into the existing 13 mm or 17 mm body margin.
+% The zero-width box extends into the existing 12 mm or 17 mm body margin.
 \newcommand{\m}[1]{%
-  \unskip\nobreak\hfill\kern0pt%
-  \makebox[0pt][l]{\hspace{1mm}%
+  \unskip\nobreak\hspace{4mm}\hfill\kern0pt%
+  \makebox[0pt][l]{\hspace{-3mm}%
     \makebox[6mm][r]{\normalfont\footnotesize\color{bdoaaBurgundy}(#1pt)}}%
 }
 
@@ -561,7 +561,7 @@ footskip=8mm
 \tableofcontents
 \clearpage
 % Body only: slightly narrower outer margin; preserve cover and contents.
-\newgeometry{top=18mm,bottom=17mm,inner=17mm,outer=13mm,headheight=30pt,headsep=7mm,footskip=8mm}
+\newgeometry{top=18mm,bottom=17mm,inner=17mm,outer=12mm,headheight=30pt,headsep=7mm,footskip=8mm}
 
 % ==========================================
 % INTRODUCTION
@@ -909,7 +909,22 @@ Long ago, a person named Eratosthenes calculated the radius of the Earth using s
 \hfill
 \begin{minipage}[c]{0.40\linewidth}
 	\centering
-	\includegraphics[width=\linewidth]{bdoaa18_r_moonphase}
+	\resizebox{\linewidth}{!}{%
+    \begin{tikzpicture}[x=0.65cm,y=0.043cm,font=\footnotesize]
+      \draw[bdoaaNavy!22,line width=0.25pt] (1,0) grid[xstep=1,ystep=10] (8,100);
+      \draw[bdoaaNavy,line width=0.55pt] (1,0) rectangle (8,100);
+      \foreach \x in {1,...,8}
+        \node[below,text=bdoaaNavy] at (\x,0) {\x};
+      \foreach \y in {0,10,...,100}
+        \node[left,text=bdoaaNavy] at (1,\y) {\y};
+      \draw[bdoaaBurgundy,line width=0.85pt]
+        (1,0)--(2,25)--(3,50)--(4,75)--(5,100)--(6,75)--(7,50)--(8,25);
+      \foreach \x/\y in {1/0,2/25,3/50,4/75,5/100,6/75,7/50,8/25}
+        \fill[bdoaaBurgundy] (\x,\y) circle[radius=1.6pt];
+      \node[below,text=bdoaaNavy] at (4.5,-9) {Numbered lunar phases};
+      \node[rotate=90,text=bdoaaNavy] at (-0.25,50) {Visible illuminated fraction (\%)};
+    \end{tikzpicture}%
+  }
 \end{minipage}
 
 \vspace{0.5em}

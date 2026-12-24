@@ -27,7 +27,6 @@ banglattfont=Siyam Rupali
 
 \usepackage[shortlabels]{enumitem}
 \usepackage{needspace}
-\usepackage{marginnote}
 
 \usepackage[
 paperwidth=148mm,
@@ -267,17 +266,13 @@ footskip=8mm
 % 10. PROBLEM MARKS
 % ==========================================
 
-% Usage: \m{4} produces (4pt) in the outer page margin.
-% Non-floating notes keep marks aligned with the English question.
-\setlength{\marginparwidth}{9mm}
-\setlength{\marginparsep}{2mm}
-\renewcommand*{\marginfont}{\normalfont\footnotesize\color{bdoaaBurgundy}}
-\renewcommand*{\raggedleftmarginnote}{\raggedleft}
-\renewcommand*{\raggedrightmarginnote}{\raggedright}
+% Marks aligned in a fixed right-hand gutter, without page-number parsing.
+% The zero-width box extends into the existing 14 mm or 17 mm margin.
 \newcommand{\m}[1]{%
-  \unskip\marginnote{\mbox{(#1pt)}}%
+  \unskip\nobreak\hfill\kern0pt%
+  \makebox[0pt][l]{\hspace{2mm}%
+    \makebox[9mm][r]{\normalfont\footnotesize\color{bdoaaBurgundy}(#1pt)}}%
 }
-
 
 % ==========================================
 % DOCUMENT BEGINS

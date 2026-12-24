@@ -1,0 +1,53 @@
+\pr{Conicalbeeminator}{N}{2021}
+
+Dr.\ Doofenshmirtz has constructed a satellite consisting of two identical solid right circular cones joined at their circular bases. Each base has radius $R=R_\oplus$, and each cone has height $H=R\tan30^\circ$. The satellite moves on a circular orbit of radius $d=1~\mathrm{AU}$ around a star with luminosity $L=L_\odot$. Its symmetry axis is perpendicular to the orbital plane and it rotates rapidly about that axis.
+
+ডক্টর ডুফেনশ্মার্টজ দুটি অভিন্ন নিরেট সমবৃত্তীয় শঙ্কুর ভূমি পরস্পরের সঙ্গে যুক্ত করে একটি কৃত্রিম উপগ্রহ তৈরি করেছেন। প্রতিটি শঙ্কুর ভূমির ব্যাসার্ধ $R=R_\oplus$ এবং উচ্চতা $H=R\tan30^\circ$। উপগ্রহটি $L=L_\odot$ দীপ্তিবিশিষ্ট একটি তারাকে কেন্দ্র করে $d=1~\mathrm{AU}$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে আবর্তন করে। উপগ্রহটির প্রতিসাম্য অক্ষ কক্ষপথের তলের উপর লম্ব এবং এটি ওই অক্ষের চারদিকে দ্রুত ঘূর্ণন করে।
+
+\begin{center}
+\begin{tikzpicture}[scale=0.82,>=latex]
+ \coordinate (L) at (0,0); \coordinate (C) at (3.4,0);
+ \coordinate (T) at (3.4,2.0); \coordinate (B) at (3.4,-2.0);
+ \coordinate (R) at (6.6,0);
+ \fill[coveraccent!14] (L)--(T)--(R)--(B)--cycle;
+ \draw[thick] (L)--(T)--(R)--(B)--cycle;
+ \draw[densely dashed] (L)--(R);
+ \draw[thin] (C)--(T);
+ \draw[thin] (C)--(R);
+ \draw (4.45,0) arc[start angle=0,end angle=32,radius=1.05];
+ \node at (4.75,0.45){$30^\circ$};
+ \node[below] at (5.2,-0.10){$R$};
+ \node[left] at (3.35,1.05){$H$};
+ \node[above] at (3.4,2.05){apex};
+ \foreach \y in {-1.1,-0.35,0.4,1.15}
+  {\draw[->,covermain,thin] (-1,\y)--(0.35,\y);}
+ \node[above,covermain] at (-0.5,1.55){stellar rays};
+ \node[below] at (3.4,-2.16){Schematic cross-section (not to scale)};
+\end{tikzpicture}
+\end{center}
+
+The outer conical surfaces have uniform Bond albedo $A_b=0.71$ and thermal infrared emissivity $\varepsilon=1$. Assume that sunlight arrives as parallel rays in the orbital plane, the star's irradiation is steady, and every narrow circular ribbon perpendicular to the spin axis has a uniform temperature because of the rapid rotation. Different ribbons do not exchange heat; each is in local radiative equilibrium. Neglect thermal conduction between ribbons, self-heating, eclipse and the negligible area of the two tips.
+
+শঙ্কুদুটির বাইরের পৃষ্ঠের বন্ড প্রতিফলন অনুপাত (Bond albedo) $A_b=0.71$ এবং তাপীয় অবলোহিত নিঃসরণ ক্ষমতা $\varepsilon=1$। ধরে নাও, তারার আলো কক্ষপথের তলের সমান্তরালভাবে আসে, বিকিরণ অপরিবর্তিত থাকে এবং দ্রুত ঘূর্ণনের কারণে প্রতিটি সরু বৃত্তাকার পট্টির তাপমাত্রা সমান হয়। ভিন্ন পট্টির মধ্যে তাপ আদান-প্রদান হয় না; প্রতিটি পট্টি স্বতন্ত্রভাবে বিকিরণীয় সাম্যাবস্থায় রয়েছে। পট্টিগুলোর মধ্যে তাপ পরিবহন, পারস্পরিক বিকিরণ, গ্রহণ এবং দুই শঙ্কুর শীর্ষবিন্দুর নগণ্য ক্ষেত্রফল উপেক্ষা করো।
+
+Let $s=\sqrt{R^2+H^2}$ be the slant height of either cone. Define the signed surface-latitude parameter $\phi$ so that the slant distance from the joined equator toward the corresponding apex is $u=2s|\phi|/\pi$, with $-\pi/2\leq\phi\leq\pi/2$. Thus a ribbon at $\phi$ has radius $\rho(\phi)=R(1-2|\phi|/\pi)$; $\phi$ is a geometric surface parameter, not the latitude of a spherical body.
+
+প্রতিটি শঙ্কুর তির্যক উচ্চতা $s=\sqrt{R^2+H^2}$। পৃষ্ঠের উপর $\phi$ নামে একটি চিহ্নযুক্ত অক্ষাংশ-সদৃশ চলক সংজ্ঞায়িত করো, যাতে সংযোগস্থলের বিষুবীয় বৃত্ত থেকে সংশ্লিষ্ট শীর্ষবিন্দুর দিকে পৃষ্ঠ বরাবর দূরত্ব $u=2s|\phi|/\pi$, যেখানে $-\pi/2\leq\phi\leq\pi/2$। অতএব $\phi$-তে পট্টির ব্যাসার্ধ $\rho(\phi)=R(1-2|\phi|/\pi)$। এখানে $\phi$ একটি জ্যামিতিক পৃষ্ঠ-চলক, গোলীয় বস্তুর ভৌগোলিক অক্ষাংশ নয়।
+
+\begin{enumerate}[a.]
+\item Write the stellar flux at orbital distance $d$, and obtain a symbolic expression for the equilibrium temperature of a ribbon in terms of $d$, $L$, $A_b$, $\varepsilon$ and the cone's slope angle $\beta=30^\circ$. Do not substitute numbers yet. \m{2}
+
+কক্ষপথের দূরত্ব $d$-তে তারার শক্তিপ্রবাহ লিখে $d$, $L$, $A_b$, $\varepsilon$ এবং শঙ্কুর ঢাল-কোণ $\beta=30^\circ$-এর সাহায্যে একটি পট্টির সাম্যাবস্থার তাপমাত্রার প্রতীকী রাশি নির্ণয় করো। এখনই কোনো সংখ্যামান বসাবে না।
+
+\item Derive the surface area $\mathrm dA$ of a narrow circular ribbon of width $\mathrm d\phi$, and its \emph{rotation-averaged} effective projected area $\mathrm dA_{\mathrm{proj}}$ perpendicular to the incoming stellar rays. \m{3}
+
+$\mathrm d\phi$ প্রস্থের একটি সরু বৃত্তাকার পট্টির পৃষ্ঠতল ক্ষেত্রফল $\mathrm dA$ এবং আগত তারার আলোর উপর লম্ব তলে পট্টিটির \emph{এক পূর্ণ ঘূর্ণনে গড়} কার্যকর প্রক্ষেপিত ক্ষেত্রফল $\mathrm dA_{\mathrm{proj}}$ প্রতিপাদন করো।
+
+\item By balancing absorbed and emitted radiation for each ribbon, derive $T(\phi)$. State whether this idealized model has a uniquely coldest latitude. \m{3}
+
+প্রতিটি পট্টির শোষিত ও নিঃসৃত বিকিরণের সাম্য থেকে $T(\phi)$ প্রতিপাদন করো। এই আদর্শ মডেলে কোনো একটি অক্ষাংশে এককভাবে সর্বনিম্ন তাপমাত্রা পাওয়া যায় কি না, তা বলো।
+
+\item Evaluate the temperature numerically and sketch $T$ versus $\phi$ over $-\pi/2<\phi<\pi/2$. Use $L_\odot=3.826\times10^{26}~\mathrm W$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm m$, and $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$. \m{2}
+
+$L_\odot=3.826\times10^{26}~\mathrm W$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm m$ এবং $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$ ব্যবহার করে তাপমাত্রার সংখ্যামান নির্ণয় করো। $-\pi/2<\phi<\pi/2$ পরিসরে $\phi$-এর সাপেক্ষে $T$-এর লেখচিত্র আঁকো।
+\end{enumerate}

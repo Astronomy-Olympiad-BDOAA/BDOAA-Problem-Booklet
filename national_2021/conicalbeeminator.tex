@@ -5,24 +5,25 @@ Dr.\ Doofenshmirtz has constructed a satellite consisting of two identical solid
 ডক্টর ডুফেনশ্মার্টজ দুটি অভিন্ন নিরেট সমবৃত্তীয় শঙ্কুর ভূমি পরস্পরের সঙ্গে যুক্ত করে একটি কৃত্রিম উপগ্রহ তৈরি করেছেন। প্রতিটি শঙ্কুর ভূমির ব্যাসার্ধ $R=R_\oplus$ এবং উচ্চতা $H=R\tan30^\circ$। উপগ্রহটি $L=L_\odot$ দীপ্তিবিশিষ্ট একটি তারাকে কেন্দ্র করে $d=1~\mathrm{AU}$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে আবর্তন করে। উপগ্রহটির প্রতিসাম্য অক্ষ কক্ষপথের তলের উপর লম্ব এবং এটি ওই অক্ষের চারদিকে দ্রুত ঘূর্ণন করে।
 
 \begin{center}
-\begin{tikzpicture}[scale=0.82,>=latex]
- \coordinate (L) at (0,0); \coordinate (C) at (3.4,0);
- \coordinate (T) at (3.4,2.0); \coordinate (B) at (3.4,-2.0);
- \coordinate (R) at (6.6,0);
- \fill[coveraccent!14] (L)--(T)--(R)--(B)--cycle;
- \draw[thick] (L)--(T)--(R)--(B)--cycle;
- \draw[densely dashed] (L)--(R);
- \draw[thin] (C)--(T);
- \draw[thin] (C)--(R);
- \draw (4.45,0) arc[start angle=0,end angle=32,radius=1.05];
- \node at (4.75,0.45){$30^\circ$};
- \node[below] at (5.2,-0.10){$R$};
- \node[left] at (3.35,1.05){$H$};
- \node[above] at (3.4,2.05){apex};
- \foreach \y in {-1.1,-0.35,0.4,1.15}
-  {\draw[->,covermain,thin] (-1,\y)--(0.35,\y);}
- \node[above,covermain] at (-0.5,1.55){stellar rays};
- \node[below] at (3.4,-2.16){Schematic cross-section (not to scale)};
+\begin{tikzpicture}[scale=0.72,>=latex,font=\scriptsize]
+ \coordinate (A) at (0,0);
+ \coordinate (U) at (3.1,1.8);
+ \coordinate (D) at (3.1,-1.8);
+ \coordinate (B) at (6.2,0);
+ \fill[coveraccent!12] (A)--(U)--(B)--(D)--cycle;
+ \draw[thin] (A)--(U)--(B)--(D)--cycle;
+ \draw[densely dashed,thin] (A)--(B);
+ \draw[densely dashed,thin] (U)--(D);
+ \draw[<->] (3.35,0)--(3.35,1.8);
+ \node[anchor=west] at (3.35,1.0){$R$};
+ \draw[<->] (3.1,-2.15)--(6.2,-2.15);
+ \node[below] at (4.65,-2.15){$H$};
+ \draw (5.42,0) arc[start angle=180,end angle=150,radius=0.78];
+ \node at (5.14,0.32){$\beta$};
+ \foreach \y in {-0.9,-0.25,0.40,1.05}
+  {\draw[->,covermain,thin] (-1.25,\y)--(-0.05,\y);}
+ \node[above,covermain] at (-0.65,1.42){Stellar rays};
+ \node[below] at (3.1,-2.55){Axial section (not to scale)};
 \end{tikzpicture}
 \end{center}
 

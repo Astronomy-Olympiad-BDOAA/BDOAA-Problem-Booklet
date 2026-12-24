@@ -15,21 +15,21 @@ In a heliocentric frame rotating with Earth, put Earth at $(a_Z,0)$ and the plan
 \coordinate (M) at (136:3.4);
 \draw[bdoaaNavy,thin] (S) circle (1.55);
 \draw[bdoaaNavy,thin] (S) circle (3.4);
-\draw[dashed] (S)--(Z) node[midway,right] {$a_Z$};
-\draw[dashed] (S)--(M) node[midway,above left] {$a_M$};
-\draw[dashed] (M)--(Z) node[midway,above] {$r$};
+\draw[dashed] (S)--(Z) node[pos=0.56,right=4pt,inner sep=1pt] {$a_Z$};
+\draw[dashed] (S)--(M) node[pos=0.54,above left=3pt,inner sep=1pt] {$a_M$};
+\draw[dashed] (M)--(Z) node[midway,above=4pt,inner sep=1pt] {$r$};
 \draw (90:0.57) arc (90:136:0.57);
-\node at (113:0.79) {$\varphi$};
+\node[inner sep=1pt] at (113:0.91) {$\varphi$};
 \pgfmathsetmacro{\losangle}{atan2(3.4*sin(136)-1.55,3.4*cos(136))}
 \pgfmathsetmacro{\normalangle}{\losangle-90}
 \draw[densely dotted] (M) ++(46:-2.1)--++(46:4.2);
 \draw[densely dotted] (M) ++(\normalangle:-2.1)--++(\normalangle:4.2);
 \draw (M) ++(46:0.77) arc (46:\normalangle:0.77);
-\node at ($(M)+({(46+\normalangle)/2}:1.02)$) {$\psi$};
+\node[inner sep=1pt,fill=white] at ($(M)+({(46+\normalangle)/2}:1.24)$) {$\psi$};
 \filldraw[fill=yellow!75,draw=bdoaaNavy] (S) circle (0.30);
-\node[below right] at (S) {$S$};
-\fill[blue] (Z) circle (2.5pt) node[above right] {$Z$};
-\fill[orange] (M) circle (2.5pt) node[left] {$M$};
+\node[anchor=north west,inner sep=0pt] at (0.23,-0.36) {$S$};
+\fill[blue] (Z) circle (2.5pt) node[above right=5pt,inner sep=1pt] {$Z$};
+\fill[orange] (M) circle (2.5pt) node[left=6pt,inner sep=1pt,fill=white] {$M$};
 \end{tikzpicture}
 \end{center}
 

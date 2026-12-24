@@ -558,8 +558,13 @@ footskip=8mm
 % TABLE OF CONTENTS
 % ==========================================
 
+\begingroup
+\linespread{0.94}\small
+\setlength{\cftbeforesubsecskip}{0pt}
+\setlength{\cftparskip}{0pt}
 \tableofcontents
 \clearpage
+\endgroup
 \input{reference_constants.tex}
 
 % Body only: slightly narrower outer margin; preserve cover and contents.

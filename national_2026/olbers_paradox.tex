@@ -1,115 +1,70 @@
-\pr{Olbers' Paradox}{N}{2026}
+\pr{Olbers' Paradox}{N}{2026} One evening, Sreaya was reading about a paradox from 1823, when Heinrich Olbers asked a simple question: Why is the night sky dark? But Sreaya wondered, why should this even be a question? Curious, she decided to explore it using some simple calculations. Let us find the source of this paradox.
 
-One evening, Sreaya was reading about a paradox from 1823, when Heinrich Olbers asked a simple question: Why is the night sky dark? But Sreaya wondered, why should this even be a question? Curious, she decided to explore it using some simple calculations. Let us find the source of this paradox.
+এক বিকেলে শ্রেয়া ১৮২৩ সালের এক হেঁয়ালি নিয়ে পড়ছিল যেখানে হাইনরিখ ওলবার্স একটি আপাত সহজ প্রশ্ন উপস্থাপন করেন: \emph{`রাতের আকাশ কেন অন্ধকার?'}  কৌতূহলী হয়ে শ্রেয়া জিজ্ঞেস করল- এটি আদৌ প্রশ্নের বিষয় কেন?  চলো এই হেঁয়ালির উৎস খুঁজে বের করি।
 
-এক বিকেলে শ্রেয়া ১৮২৩ সালের এক হেঁয়ালি নিয়ে পড়ছিল যেখানে হাইনরিখ ওলবার্স একটি আপাত সহজ প্রশ্ন উপস্থাপন করেন: \emph{`রাতের আকাশ কেন অন্ধকার?'}  কৌতূহলী হয়ে শ্রেয়া জিজ্ঞেস
+In the small-angle approximation, we define the \textbf{angular area} (solid angle) of an object in the sky as $\Omega = \mathcal{A}/r^{2}$, where $\mathcal{A}$ is the cross-sectional area of the object and $r$ is the distance to it.
 
-করল- এটি আদৌ প্রশ্নের বিষয় কেন?  চলো এই হেঁয়ালির উৎস খুঁজে বের করি। 
+ক্ষুদ্র কোণের আসন্নতায় আমরা কোনো বস্তুর \textbf{কৌণিক ক্ষেত্রফল} (ঘনকোণ) সংজ্ঞায়িত করি $\Omega = \mathcal{A}/r^{2}$ হিসেবে, যেখানে $\mathcal{A}$ হলো বস্তুর প্রস্থচ্ছেদ ক্ষেত্রফল এবং $r$ হলো এটির দূরত্ব।
 
-In the small-angle approximation, we define the \textbf{angular area} (solid angle) of an object in
-the sky as $\Omega = \mathcal{A}/r^{2}$, where $\mathcal{A}$ is the
-cross-sectional area of the object and $r$ is the distance to it.
-
-	ক্ষুদ্র কোণের আসন্নতায় আমরা কোনো বস্তুর \textbf{কৌণিক ক্ষেত্রফল} (ঘনকোণ) সংজ্ঞায়িত
-
-	করি $\Omega = \mathcal{A}/r^{2}$ হিসেবে, যেখানে $\mathcal{A}$
-
-	হলো বস্তুর প্রস্থচ্ছেদ ক্ষেত্রফল এবং $r$ হলো এটির দূরত্ব।%
 \begin{enumerate}[a.]
-	\item Calculate the angular area of the Sun as seen from
-	the Earth.\m{1}
 
-	পৃথিবী থেকে দেখা সূর্যের কৌণিক ক্ষেত্রফল (ঘনকোণ) নির্ণয় করো।
-	
-	% ── (b) ──────────────────────────────────────
-	We also define the \textbf{surface brightness} of an object as
-	$\Sigma = f/\Omega$, where $f$ is the flux received from it.
+\item Calculate the angular area of the Sun as seen from the Earth. \m{1}
 
-		আমরা কোনো বস্তুর \textbf{পৃষ্ঠ উজ্জ্বলতা} সংজ্ঞায়িত করি
-		$\Sigma = f/\Omega$ হিসেবে, যেখানে $f$ হলো সেই বস্তু থেকে প্রাপ্ত
+পৃথিবী থেকে দেখা সূর্যের কৌণিক ক্ষেত্রফল (ঘনকোণ) নির্ণয় করো।
 
-		ফ্লাক্স।%
-	
-	\item Calculate the flux received and the surface brightness of the
-	Sun at Earth.\m{2}
+\end{enumerate}
 
-		পৃথিবীতে প্রাপ্ত সূর্যের ফ্লাক্স এবং পৃষ্ঠ উজ্জ্বলতা নির্ণয়
+We also define the \textbf{surface brightness} of an object as $\Sigma = f/\Omega$, where $f$ is the flux received from it.
 
-		করো।%
+আমরা কোনো বস্তুর \textbf{পৃষ্ঠ উজ্জ্বলতা} সংজ্ঞায়িত করি $\Sigma = f/\Omega$ হিসেবে, যেখানে $f$ হলো সেই বস্তু থেকে প্রাপ্ত ফ্লাক্স।
 
-	
-	% ── (c) ──────────────────────────────────────
-	Consider a static, infinite, eternal Euclidean universe uniformly
-	filled with Sun-like stars.  Each star has radius
-	$R_{\star} = 7.0\times10^{8}\,\mathrm{m}$,
-	luminosity $L_{\star} = 3.83\times10^{26}\,\mathrm{W}$, and a constant
-	stellar number density $n = 2\times10^{8}\,\mathrm{Mpc}^{-3}$.
+\begin{enumerate}[a.]
+	\setcounter{enumi}{1}
 
-		ধরো মহাবিশ্ব স্থির, অসীম, চিরন্তন এবং সমানভাবে সূর্যের মতো
+\item Calculate the flux received and the surface brightness of the Sun at Earth. \m{2}
 
-		তারায় পূর্ণ।  প্রতিটি তারার ব্যাসার্ধ
-		$R_{\star}=7.0\times10^{8}\,\mathrm{m}$,
+পৃথিবীতে প্রাপ্ত সূর্যের ফ্লাক্স এবং পৃষ্ঠ উজ্জ্বলতা নির্ণয় করো।
 
-		দীপ্তি $L_{\star}=3.83\times10^{26}\,\mathrm{W}$, এবং তারার সংখ্যা
+\end{enumerate}
 
-		ঘনত্ব $n=2\times10^{8}\,\mathrm{Mpc^{-3}}$।%
-	
-	\item Consider a spherical shell of radius $r$ and thickness
-	$\Delta r = 1\,\mathrm{Mpc}$ centred on Earth.  Calculate the number
-	of stars in this shell at $r = 1000\,\mathrm{Mpc}$.\m{1}
+Consider a static, infinite, eternal Euclidean universe uniformly filled with Sun-like stars.  Each star has radius $R_{\star} = 7.0\times10^{8}\,\mathrm{m}$, luminosity $L_{\star} = 3.83\times10^{26}\,\mathrm{W}$, and a constant stellar number density $n = 2\times10^{8}\,\mathrm{Mpc}^{-3}$.
 
-		পৃথিবীকে কেন্দ্র করে $r=1000\,\mathrm{Mpc}$ ব্যাসার্ধ ও
-		$\Delta r=1\,\mathrm{Mpc}$ পুরুত্বের একটি গোলীয় শেলে তারার
+ধরো মহাবিশ্ব স্থির, অসীম, চিরন্তন এবং সমানভাবে সূর্যের মতো তারায় পূর্ণ।  প্রতিটি তারার ব্যাসার্ধ
 
-		সংখ্যা নির্ণয় করো।%
-	
-	% ── (d) ──────────────────────────────────────
-	\item Calculate the flux received at Earth from all stars in this
-	shell, showing that it is independent of $r$.  What would be the
-	total flux received at Earth in an infinite
-	universe?\m{3}
+$R_{\star}=7.0\times10^{8}\,\mathrm{m}$,
 
-		এই শেলের সকল তারা থেকে পৃথিবীতে প্রাপ্ত ফ্লাক্স নির্ণয় করো এবং
+দীপ্তি $L_{\star}=3.83\times10^{26}\,\mathrm{W}$, এবং তারার সংখ্যা ঘনত্ব $n=2\times10^{8}\,\mathrm{Mpc^{-3}}$।
 
-		দেখাও যে তা $r$-এর উপর নির্ভর করে না।  একটি অসীম মহাবিশ্বে
+\begin{enumerate}[a.]
+	\setcounter{enumi}{2}
 
-		পৃথিবীতে মোট প্রাপ্ত ফ্লাক্স কত হবে?%
+\item Consider a spherical shell of radius $r$ and thickness $\Delta r = 1\,\mathrm{Mpc}$ centred on Earth.  Calculate the number of stars in this shell at $r = 1000\,\mathrm{Mpc}$. \m{1}
 
-	
-	% ── (e) ──────────────────────────────────────
-	\item For what distance $r_{\mathrm{Olb}}$ in Mpc (i.e.\ how many shells)
-	would the sum of stellar solid angles equal $4\pi$, neglecting overlap?  Calculate the
-	surface brightness of the sky if the size of the universe were
-	$r_{\mathrm{Olb}}$.\m{4}
+পৃথিবীকে কেন্দ্র করে $r=1000\,\mathrm{Mpc}$ ব্যাসার্ধ ও $\Delta r=1\,\mathrm{Mpc}$ পুরুত্বের একটি গোলীয় শেলে তারার সংখ্যা নির্ণয় করো।
 
-		কোন দূরত্ব $r_{\mathrm{Olb}}$-তে (অর্থাৎ কতটি শেলে) তারাদের ঘনকোণের যোগফল $4\pi$ হবে (পারস্পরিক আড়াল উপেক্ষা করে)?  মহাবিশ্বের আকার $r_{\mathrm{Olb}}$ হলে আকাশের
+\item Calculate the flux received at Earth from all stars in this shell, showing that it is independent of $r$.  What would be the total flux received at Earth in an infinite universe? \m{3}
 
-		পৃষ্ঠ উজ্জ্বলতা কত হবে?%
+এই শেলের সকল তারা থেকে পৃথিবীতে প্রাপ্ত ফ্লাক্স নির্ণয় করো এবং দেখাও যে তা $r$-এর উপর নির্ভর করে না।  একটি অসীম মহাবিশ্বে পৃথিবীতে মোট প্রাপ্ত ফ্লাক্স কত হবে?
 
-	
-	% ── Bridging paragraph ───────────────────────
-	At this characteristic distance the no-overlap approximation breaks down. In an infinite universe of opaque stars, almost every sightline eventually meets a stellar surface. The finite age of the observable universe and cosmic expansion are relevant to the resolution.
-	
-	\medskip
-	
-	The \textbf{Hubble--Lema\^itre law} states that a galaxy at
-	distance $d$ recedes from us at speed $v = H_0\,d$, where $H_0$ is
-	the Hubble constant.  The \textbf{Hubble radius} $d_H$ marks the characteristic distance at which the linear recession speed reaches the speed of light; use it as a simplified distance scale.
+\item For what distance $r_{\mathrm{Olb}}$ in Mpc (i.e.\ how many shells) would the sum of stellar solid angles equal $4\pi$, neglecting overlap?  Calculate the surface brightness of the sky if the size of the universe were $r_{\mathrm{Olb}}$. \m{4}
 
-		এই বৈশিষ্ট্যসূচক দূরত্বে পারস্পরিক আড়াল উপেক্ষা করার আসন্নতা আর প্রযোজ্য নয়। অস্বচ্ছ তারায় পূর্ণ অসীম মহাবিশ্বে প্রায় প্রতিটি দৃষ্টিরেখা কোনো তারার পৃষ্ঠে পৌঁছাবে। পর্যবেক্ষণযোগ্য মহাবিশ্বের সসীম বয়স ও মহাজাগতিক প্রসারণ এই হেঁয়ালির সমাধানে গুরুত্বপূর্ণ।
-		
-		\textbf{হাবল--লেমেত্র সূত্র} বলে যে $d$ দূরত্বের কোনো ছায়াপথ
+কোন দূরত্ব $r_{\mathrm{Olb}}$-তে (অর্থাৎ কতটি শেলে) তারাদের ঘনকোণের যোগফল $4\pi$ হবে (পারস্পরিক আড়াল উপেক্ষা করে)?  মহাবিশ্বের আকার $r_{\mathrm{Olb}}$ হলে আকাশের পৃষ্ঠ উজ্জ্বলতা কত হবে?
 
-		আমাদের কাছ থেকে $v=H_0 d$ বেগে দূরে সরে যাচ্ছে, যেখানে $H_0$
+\end{enumerate}
 
-		হলো হাবল ধ্রুবক।  \textbf{হাবল ব্যাসার্ধ} $d_H$ হলো সেই সীমানা
+At this characteristic distance the no-overlap approximation breaks down. In an infinite universe of opaque stars, almost every sightline eventually meets a stellar surface. The finite age of the observable universe and cosmic expansion are relevant to the resolution.
 
-		যার বাইরে এই বেগ আলোর বেগ ছাড়িয়ে যায়; এটিকে এখানে একটি সরলীকৃত মহাজাগতিক দূরত্বের স্কেল হিসেবে ব্যবহার করো।%
-	
-	% ── (f) ──────────────────────────────────────
-	\item Take $H_0=70~\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $c=3.0\times10^5~\mathrm{km\,s^{-1}}$. Ignoring cosmological redshift, compute the average surface
-	brightness of the sky for a universe of size $d_H$.\m{3}
+এই বৈশিষ্ট্যসূচক দূরত্বে পারস্পরিক আড়াল উপেক্ষা করার আসন্নতা আর প্রযোজ্য নয়। অস্বচ্ছ তারায় পূর্ণ অসীম মহাবিশ্বে প্রায় প্রতিটি দৃষ্টিরেখা কোনো তারার পৃষ্ঠে পৌঁছাবে। পর্যবেক্ষণযোগ্য মহাবিশ্বের সসীম বয়স ও মহাজাগতিক প্রসারণ এই হেঁয়ালির সমাধানে গুরুত্বপূর্ণ।
 
-		$H_0=70~\mathrm{km\,s^{-1}\,Mpc^{-1}}$ এবং $c=3.0\times10^5~\mathrm{km\,s^{-1}}$ ধরে, মহাজাগতিক লোহিতসরণ উপেক্ষা করে, $d_H$ আকারের মহাবিশ্বের জন্য আকাশের গড় পৃষ্ঠ উজ্জ্বলতা নির্ণয় করো।
+The \textbf{Hubble--Lema\^itre law} states that a galaxy at distance $d$ recedes from us at speed $v = H_0\,d$, where $H_0$ is the Hubble constant.  The \textbf{Hubble radius} $d_H$ marks the characteristic distance at which the linear recession speed reaches the speed of light; use it as a simplified distance scale.
+
+\textbf{হাবল--লেমেত্র সূত্র} বলে যে $d$ দূরত্বের কোনো ছায়াপথ আমাদের কাছ থেকে $v=H_0 d$ বেগে দূরে সরে যাচ্ছে, যেখানে $H_0$ হলো হাবল ধ্রুবক।  \textbf{হাবল ব্যাসার্ধ} $d_H$ হলো সেই সীমানা যার বাইরে এই বেগ আলোর বেগ ছাড়িয়ে যায়; এটিকে এখানে একটি সরলীকৃত মহাজাগতিক দূরত্বের স্কেল হিসেবে ব্যবহার করো।
+
+\begin{enumerate}[a.]
+	\setcounter{enumi}{5}
+
+\item Take $H_0=70~\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $c=3.0\times10^5~\mathrm{km\,s^{-1}}$. Ignoring cosmological redshift, compute the average surface brightness of the sky for a universe of size $d_H$. \m{3}
+
+$H_0=70~\mathrm{km\,s^{-1}\,Mpc^{-1}}$ এবং $c=3.0\times10^5~\mathrm{km\,s^{-1}}$ ধরে, মহাজাগতিক লোহিতসরণ উপেক্ষা করে, $d_H$ আকারের মহাবিশ্বের জন্য আকাশের গড় পৃষ্ঠ উজ্জ্বলতা নির্ণয় করো।
 
 \end{enumerate}

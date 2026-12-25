@@ -1820,30 +1820,42 @@ An ant is observing the night sky on its way home. A nearby mango tree is $10~\m
 
 \pr{Sun As a Cube}{R}{2022}
 \noindent\begin{minipage}[c]{63mm}\raggedright
-Inspired by Minecraft, an astronomer imagines a cubical Sun with the same luminosity as our Sun.\par
-মাইনক্রাফট দেখে একজন জ্যোতির্বিজ্ঞানী কল্পনা করলেন, সূর্য যদি একই দীপ্তি নিয়ে ঘনক আকৃতির হতো, তাহলে কী হতো?
+Imagine a Minecraft-style cubical Sun with unchanged luminosity. All faces radiate uniformly. Shading only distinguishes the faces.\par
+মাইনক্রাফটের মতো সূর্যকে একটি ঘনক ভাবো। সূর্যের দীপ্তি অপরিবর্তিত। সব তল সমভাবে বিকিরণ করে। চিত্রে তলগুলো আলাদা করে দেখাতে ভিন্ন রং ব্যবহার করা হয়েছে।
 \end{minipage}\hfill%
 \begin{minipage}[c]{52mm}\centering
-\begin{tikzpicture}[scale=0.74,x=1mm,y=1mm,font=\scriptsize,draw=bdoaaNavy]
-  % Orthographic projections of the same 10 mm cube.
-  \draw[fill=bdoaaNavy!8] (-5,-5) rectangle (5,5);
-  \draw[fill=bdoaaNavy!8] (18.929,-5) rectangle (26,5);
-  \draw[fill=bdoaaNavy!32] (26,-5) rectangle (33.071,5);
-  \begin{scope}[xshift=52mm]
-    \foreach \a/\tone in {30/8,150/21,270/38}
-      \draw[fill=bdoaaNavy!\tone] (0,0)--(\a:8.165)--(\a+60:8.165)--(\a+120:8.165)--cycle;
-  \end{scope}
-  \foreach \pos/\viewname in {0/Face,26/Edge,52/Corner}
-    \node at (\pos,-10.5) {\viewname};
+\begin{tikzpicture}[x=1mm,y=1mm,line join=round,draw=bdoaaNavy!75,line width=.24pt]
+  % Equal-scale orthographic views. Each triple gives azimuth, elevation and roll.
+  % Shading distinguishes the faces only; the radiance is uniform.
+  \foreach \col/\row/\az/\el/\roll in {
+    0/1/16/33/0, 1/1/4/6/0, 2/1/30/25/-8, 3/1/39/22/23,
+    0/0/12/11/39, 1/0/0/0/45, 2/0/45/0/45, 3/0/45/35.264/30}{
+    \begin{scope}[shift={(\col*12.7,\row*12.5)},rotate=\roll]
+      \coordinate (U) at ({3.4*cos(\az)},{-3.4*sin(\az)*sin(\el)});
+      \coordinate (V) at ({3.4*sin(\az)},{3.4*cos(\az)*sin(\el)});
+      \coordinate (W) at (0,{3.4*cos(\el)});
+      \coordinate (A) at ($(U)-(V)+(W)$);
+      \coordinate (B) at ($(A)-2*(U)$);
+      \coordinate (C) at ($(A)+2*(V)$);
+      \coordinate (D) at ($(A)-2*(W)$);
+      \draw[fill=bdoaaNavy!23] (A)--(B)--($(B)-2*(W)$)--(D)--cycle;
+      \ifnum\az>0
+        \draw[fill=bdoaaNavy!43] (A)--(C)--($(C)-2*(W)$)--(D)--cycle;
+      \fi
+      \ifdim\el pt>0pt
+        \draw[fill=bdoaaNavy!6] (A)--(B)--($(B)+2*(V)$)--(C)--cycle;
+      \fi
+    \end{scope}
+  }
 \end{tikzpicture}
 \end{minipage}\par
 
 \begin{enumerate}[a.]
-	\item If the Sun was a cube, what would be its surface temperature? \m{5}\par
-	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সূর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
-	\item In what interval, does its magnitude lie as seen from the Earth? \m{4}\par
-	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
-	
+  \item What is the surface temperature of the cubical Sun? \m{5}\par
+  ঘনক আকৃতির সূর্যের পৃষ্ঠের তাপমাত্রা কত?
+  \item As the cube turns, over what range does its apparent magnitude vary as seen from Earth? \m{4}\par
+  ঘনকটি ঘুরলে পৃথিবী থেকে দেখা সূর্যের আপাত ঔজ্জ্বল্য মান কোন সীমার মধ্যে পরিবর্তিত হবে?
+
 \begin{bdoaainfobox}
 \textbf{Hint:} The volume of the cubical Sun is unchanged.
 

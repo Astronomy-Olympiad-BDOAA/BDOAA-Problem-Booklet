@@ -1,8 +1,28 @@
 \pr{Rotation Rate of a Pulsar}{N}{2023}
 
+\noindent\begin{minipage}[c]{80mm}\raggedright
 A pulsar is a rotating neutron star whose radiation is observed as periodic pulses. How fast can a neutron star rotate before it begins to lose matter at its equator? Assume Newtonian gravity and a spherical star of uniform density.
 
 পালসার হলো একটি ঘূর্ণায়মান নিউট্রন তারা, যার বিকিরণ পর্যায়বৃত্ত স্পন্দন হিসেবে পর্যবেক্ষিত হয়। বিষুবীয় অঞ্চল থেকে পদার্থ বিচ্ছিন্ন হওয়ার আগে একটি নিউট্রন তারা কত দ্রুত ঘুরতে পারে? নিউটনীয় মহাকর্ষ এবং অভিন্ন ঘনত্বের গোলাকার তারা ধরে নাও।
+\end{minipage}\hfill%
+\begin{minipage}[c]{35mm}\centering
+\begin{tikzpicture}[scale=0.87,x=1mm,y=1mm,font=\scriptsize,>=stealth,inner sep=1pt]
+  \foreach \a in {0,180}{
+    \begin{scope}[rotate=\a]
+      \fill[bdoaaNavy!13] (0,0)--(36:16) arc (36:58:16)--cycle;
+      \draw[bdoaaNavy!75] (36:16)--(0,0)--(58:16);
+      \draw[densely dashed] (0,0)--(47:17);
+    \end{scope}
+  }
+  \draw[->,bdoaaNavy] (0,-14)--(0,15) node[above] {$\Omega$};
+  \draw[->] (-4,9) arc (180:505:4 and 1.35);
+  \draw[fill=bdoaaNavy!19] (0,0) circle (5mm);
+  \draw[bdoaaNavy,thin] (-5,0) arc (180:360:5 and 1.4);
+  \draw[densely dashed] (227:5)--(47:5);
+  \draw[->,bdoaaNavy,semithick] (39:5)--(39:21) node[right] {$\Earth$};
+  \node[right] at (47:17) {$\mu$};
+\end{tikzpicture}
+\end{minipage}\par
 
 \begin{enumerate}[a.]
 \item Find the minimum rotation period $P_{\mathrm{min}}$ in terms of mass $M$ and radius $R$. \m{2}

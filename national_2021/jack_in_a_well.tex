@@ -1,8 +1,29 @@
+\par\Needspace{55mm}
 \pr{Jack in a Well}{N}{2021}
 
+\noindent\begin{minipage}[c]{84mm}\raggedright
 On the March equinox, Jack is standing at the bottom of a deep, dry cylindrical well, at latitude $\varphi=0^\circ$ (the terrestrial equator). Its depth is $H=15~\mathrm m$ and its circular opening has radius $r=1.00~\mathrm m$. Jack observes from the centre of the well with his eyes $h=1.75~\mathrm m$ above the bottom. The top edge of the well is level with the surrounding horizontal ground. Neglect atmospheric refraction, obstacles and the effect of the finite size of his eyes.
 
 মার্চের বিষুবের দিনে জ্যাক পৃথিবীর বিষুবরেখায় অবস্থিত একটি গভীর, শুকনো ও বৃত্তাকার প্রস্থচ্ছেদবিশিষ্ট কূপের তলায় দাঁড়িয়ে আছে। কূপটির গভীরতা $H=15~\mathrm m$ এবং মুখের ব্যাসার্ধ $r=1.00~\mathrm m$। কূপের কেন্দ্রস্থলে দাঁড়িয়ে তার চোখ তলদেশ থেকে $h=1.75~\mathrm m$ উঁচুতে রয়েছে। কূপের মুখের কিনারা চারপাশের সমতল ভূমির সমান উচ্চতায় অবস্থিত। বায়ুমণ্ডলীয় প্রতিসরণ, অন্য কোনো প্রতিবন্ধক এবং চোখের সসীম আকারের প্রভাব উপেক্ষা করো।
+\end{minipage}\hfill%
+\begin{minipage}[c]{31mm}\centering
+\begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize,inner sep=1pt,>=stealth]
+  \fill[black!12] (-13,30)--(-7,30)--(-7,0)--(7,0)--(7,30)--(13,30)
+    --(13,-1.5)--(-13,-1.5)--cycle;
+  \draw[semithick] (-13,30)--(-7,30)--(-7,0)--(7,0)--(7,30)--(13,30);
+  \fill[bdoaaNavy!8] (0,5)--(-8.4,35)--(8.4,35)--cycle;
+  \draw[bdoaaNavy] (-8.4,35)--(0,5)--(8.4,35);
+  \draw[densely dashed] (0,5)--(0,36);
+  \draw (0,17) arc (90:74.36:12);
+  \node at (2.05,20) {$\theta$};
+  \fill (0,5) circle (.55mm);
+  \draw[thin] (-7,30)--(-14,30) (-7,0)--(-14,0) (0,5)--(5,5);
+  \draw[<->] (-11,0)--node[fill=black!12] {$H$} (-11,30);
+  \draw[<->] (4,0)--node[left] {$h$} (4,5);
+  \draw[<->] (0,30)--node[above] {$r$} (7,30);
+  \node[below] at (0,-2) {Not to scale};
+\end{tikzpicture}
+\end{minipage}\par
 
 Let $\theta$ denote the angular radius of the circular patch of sky visible through the well, measured from the local zenith. Express every requested sky fraction relative to the \emph{entire celestial sphere}, not just the hemisphere above an unobstructed horizon.
 

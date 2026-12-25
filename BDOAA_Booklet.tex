@@ -564,7 +564,22 @@ footskip=8mm
 \linespread{0.94}\small
 \setlength{\cftbeforesubsecskip}{0pt}
 \setlength{\cftparskip}{0pt}
-\tableofcontents
+\setlength{\columnsep}{7mm}
+\setlength{\multicolsep}{5pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsecnumwidth}{0pt}
+\setlength{\cftsecnumwidth}{1.35em}
+\renewcommand{\cftsecfont}{\footnotesize\bfseries\color{bdoaaNavy}}
+\renewcommand{\cftsecpagefont}{\footnotesize\bfseries\color{bdoaaNavy}}
+\renewcommand{\cftsubsecdotsep}{3}
+\noindent{\Large\bfseries\color{bdoaaNavy}\contentsname\par}
+\noindent{\color{coveraccent}\rule{\linewidth}{0.8pt}}\par
+\begin{multicols*}{2}
+\raggedcolumns
+\makeatletter
+\@starttoc{toc}
+\makeatother
+\end{multicols*}
 \clearpage
 \endgroup
 \input{reference_constants.tex}
@@ -1131,6 +1146,7 @@ You're the Royal Astronomer in an alternate universe where Caesar ignored his ad
 \par\endgroup
 \clearpage
 
+\addtocontents{toc}{\protect\columnbreak}
 \section{Positional Astronomy}
 
 \pr{Abir's Observation}{R}{2018}
@@ -1407,7 +1423,6 @@ Assuming that the obliquity of the ecliptic is $\varepsilon_\Earth=23.5^\circ$, 
 \input{national_2021/jack_in_a_well.tex}
 
 
-\clearpage
 \pr{Visibility of Bangabandhu Satellite-1}{R}{2018}
 
 On 12 May, Bangladesh launched its first geostationary satellite, Bangabandhu Satellite-1. From a geostationary satellite, only a certain portion of Earth's surface is visible at any given time. Similarly, observers on Earth can see the satellite only from locations within a certain range of latitudes.
@@ -1518,6 +1533,23 @@ M13-এর দূরত্ব $6.8~\mathrm{kpc}$। আন্তঃনাক্�
 \end{enumerate}
 
 
+\pr{Sun As a Cube}{R}{2022}
+Like everything in Minecraft game, an Astronomer started thinking what will happen if our Sun would have been a square of similar luminosity.\par
+একটি জ্যোতির্বিজ্ঞানী ভাবা শুরু করল, কি হত যদি মাইনক্রাফট গেমের মত আমাদের সূর্য আসলে বর্গাকার একটি একই দীপ্তির তারা হত?
+\begin{enumerate}[a.]
+	\item If the Sun was a cube, what would be its surface temperature? \m{5}\par
+	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সুর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
+	\item In what interval, does its magnitude lie as seen from the Earth? \m{4}\par
+	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
+	
+\begin{bdoaainfobox}
+\textbf{Hint:} The volume of the cubical Sun is unchanged.
+
+	\textbf{ইঙ্গিত:} ঘনক আকৃতির সূর্যের আয়তন আগের মতোই থাকবে।
+\end{bdoaainfobox}
+\end{enumerate}
+
+
 \pr{Large Telescope!}{R}{2018}
 
 Ishraque plans to place a large telescope outside Earth's atmosphere to observe distant galaxies and exoplanets with greater accuracy. He wants to observe an exoplanet located $19.44~\mathrm{pc}$ from Earth, orbiting its host star at a distance of $9.2~\mathrm{AU}$. Assume that the planet follows a circular, face-on orbit. The telescope operates at an infrared wavelength of $\lambda=1650~\mathrm{nm}$.
@@ -1551,23 +1583,6 @@ Meanwhile, Fahim proposes placing a large, opaque circular solar shield between 
 	\theta_{\min}=1.22\frac{\lambda}{D}.
 	\]
 	
-\end{enumerate}
-
-
-\pr{Sun As a Cube}{R}{2022}
-Like everything in Minecraft game, an Astronomer started thinking what will happen if our Sun would have been a square of similar luminosity.\par
-একটি জ্যোতির্বিজ্ঞানী ভাবা শুরু করল, কি হত যদি মাইনক্রাফট গেমের মত আমাদের সূর্য আসলে বর্গাকার একটি একই দীপ্তির তারা হত?
-\begin{enumerate}[a.]
-	\item If the Sun was a cube, what would be its surface temperature?\par
-	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সুর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
-	\item In what interval, does its magnitude lie as seen from the Earth?\par
-	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
-	
-\begin{bdoaainfobox}
-\textbf{Hint:} The volume of the cubical Sun is unchanged.
-
-	\textbf{ইঙ্গিত:} ঘনক আকৃতির সূর্যের আয়তন আগের মতোই থাকবে।
-\end{bdoaainfobox}
 \end{enumerate}
 
 
@@ -1759,6 +1774,7 @@ Now suppose Dschubba is moving directly towards Earth at a constant speed. Its o
 
 \clearpage
 
+\addtocontents{toc}{\protect\columnbreak}
 \section{Stellar Astrophysics}
 
 \pr{Seeing Photons}{R}{2025}
@@ -2209,6 +2225,7 @@ Hafsa has discovered an exoplanet orbiting star Alpha in a binary system. Star A
 
 \clearpage
 
+\addtocontents{toc}{\protect\columnbreak}
 \section{Celestial Mechanics}
 
 \pr{Elliptical Orbits}{R}{2024}
@@ -2347,6 +2364,27 @@ P_{\mathrm{syn}}=nP_1.
 \]
 
 
+\pr{High Altitude Projectile}{R}{2023}
+An object is launched at an angle from Earth's surface with speed $v_0$. Its maximum altitude is $3\,\mathrm{R}_\Earth$. Here $M_\Earth$ and $R_\Earth$ are Earth's mass and radius.
+
+পৃথিবীপৃষ্ঠ থেকে একটি বস্তুকে একটি নির্দিষ্ট কোণে $v_0$ দ্রুতি দিয়ে নিক্ষেপ করা হলো। পৃথিবীপৃষ্ঠ থেকে বস্তুটির সর্বোচ্চ উচ্চতা $3\,\mathrm{R}_\Earth$। এখানে $M_\Earth$ ও $R_\Earth$ যথাক্রমে পৃথিবীর ভর ও ব্যাসার্ধ।
+\[
+v_0=\sqrt{\frac{4GM_\Earth}{3R_\Earth}}.
+\]
+
+\begin{enumerate}[a.]
+	\item What is the shape of the path of that object? \m{2}\par
+	বস্তুটির পথের আকৃতি কেমন হবে?
+	
+	\item What is the velocity of the object at highest altitude? \m{2}\par
+	সর্বোচ্চ উচ্চতায় বস্তুটির বেগ কতো হবে?
+	
+	\item Find out the angle at which it was thrown. \m{3}\par
+	বস্তুটিকে কত কোণে নিক্ষেপ করা হয়েছিলো?  
+	
+\end{enumerate}
+
+
 \pr{Asteroid Belt}{R}{2022}
 
 A main-belt asteroid of mass $M_A=10^{18}~\mathrm{g}$ and radius $R_A=6\times10^5~\mathrm{cm}$ initially follows a circular orbit of radius $3~\mathrm{AU}$ around the Sun. A collision changes its orbit to an ellipse contained within the original circle. Its new perihelion distance is $1~\mathrm{AU}$.
@@ -2365,27 +2403,6 @@ A main-belt asteroid of mass $M_A=10^{18}~\mathrm{g}$ and radius $R_A=6\times10^
   \item Suppose we observe the collision that changes the asteroid's orbit and learn that it is heading towards Earth. How much warning do we have, in years?
 
   ধরো, যে সংঘর্ষে গ্রহাণুটির কক্ষপথ বদলে গেল, তা পর্যবেক্ষণ করেই আমরা জানতে পারলাম যে গ্রহাণুটি পৃথিবীর দিকে ধেয়ে আসছে। পৃথিবীতে আঘাত হানার আগে আমরা কত বছর সময় পাব?
-\end{enumerate}
-
-
-\pr{High Altitude Projectile}{R}{2023}
-An object is launched at an angle from Earth's surface with speed $v_0$. Its maximum altitude is $3\,\mathrm{R}_\Earth$. Here $M_\Earth$ and $R_\Earth$ are Earth's mass and radius.
-
-পৃথিবীপৃষ্ঠ থেকে একটি বস্তুকে একটি নির্দিষ্ট কোণে $v_0$ দ্রুতি দিয়ে নিক্ষেপ করা হলো। পৃথিবীপৃষ্ঠ থেকে বস্তুটির সর্বোচ্চ উচ্চতা $3\,\mathrm{R}_\Earth$। এখানে $M_\Earth$ ও $R_\Earth$ যথাক্রমে পৃথিবীর ভর ও ব্যাসার্ধ।
-\[
-v_0=\sqrt{\frac{4GM_\Earth}{3R_\Earth}}.
-\]
-
-\begin{enumerate}[a.]
-	\item What is the shape of the path of that object?\par
-	বস্তুটির পথের আকৃতি কেমন হবে?
-	
-	\item What is the velocity of the object at highest altitude?\par
-	সর্বোচ্চ উচ্চতায় বস্তুটির বেগ কতো হবে?
-	
-	\item Find out the angle at which it was thrown.\par
-	বস্তুটিকে কত কোণে নিক্ষেপ করা হয়েছিলো?  
-	
 \end{enumerate}
 
 
@@ -2450,6 +2467,16 @@ Even though we commonly say ``The Moon orbits the Earth,'' in reality, both thes
 
 \end{enumerate}
 
+
+\pr{Geological Blackhole}{R}{2025}
+
+Suppose Earth is replaced by a black hole of mass $M_{\mathrm{BH}}=3\,\mathrm{M}_\odot$. Determine its orbital period $T$ around the Sun in years. Use the following values. \m{3}
+
+ধরো, পৃথিবীর জায়গায় $M_{\mathrm{BH}}=3\,\mathrm{M}_\odot$ ভরের একটি কৃষ্ণগহ্বর বসানো হলো। সূর্যের চারদিকে এর আবর্তনকাল $T$ কত বছর হবে? নিচের মানগুলো ব্যবহার করো।
+\[
+1\,\mathrm{M}_\odot=2\times10^{30}~\mathrm{kg},\qquad
+G=6.673\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}.
+\]
 
 \input{national_2022/interstellar_comet.tex}
 
@@ -2628,16 +2655,6 @@ Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$
 
 \end{enumerate}
 
-
-\pr{Geological Blackhole}{R}{2025}
-
-Suppose Earth is replaced by a black hole of mass $M_{\mathrm{BH}}=3\,\mathrm{M}_\odot$. Determine its orbital period $T$ around the Sun in years. Use the following values.
-
-ধরো, পৃথিবীর জায়গায় $M_{\mathrm{BH}}=3\,\mathrm{M}_\odot$ ভরের একটি কৃষ্ণগহ্বর বসানো হলো। সূর্যের চারদিকে এর আবর্তনকাল $T$ কত বছর হবে? নিচের মানগুলো ব্যবহার করো।
-\[
-1\,\mathrm{M}_\odot=2\times10^{30}~\mathrm{kg},\qquad
-G=6.673\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}.
-\]
 
 \pr{Shrinking Space}{R}{2025}
 

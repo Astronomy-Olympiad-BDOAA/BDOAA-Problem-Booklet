@@ -1,0 +1,45 @@
+% BDOAA 2020 National Senior, problem 3. Optical and drag assumptions made explicit.
+\pr{Sun Rays and Solar Bodies}{N}{2020}
+
+Two identical thin, flat asteroids initially move in circular orbits of radius $r=1.0~\mathrm{AU}$ around the Sun. Each has mass $m=10^{10}~\mathrm{kg}$ and area $S=1~\mathrm{km^2}$ per face. Like the two sides of Iapetus, their faces differ in brightness. The dark face has solar albedo $A_b=0.05$ and the bright face has $A_b=0.50$. Both faces have unit thermal emissivity. One asteroid keeps its dark face towards the Sun and the other its bright face, both perpendicular to the incident rays.
+
+দুটি অভিন্ন, পাতলা ও চ্যাপ্টা গ্রহাণু প্রথমে সূর্যকে কেন্দ্র করে $r=1.0~\mathrm{AU}$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে ঘুরছে। প্রতিটির ভর $m=10^{10}~\mathrm{kg}$ এবং প্রতিটি পিঠের ক্ষেত্রফল $S=1~\mathrm{km^2}$। আইয়াপেটাসের দুই পিঠের মতো এদেরও এক পিঠ অনুজ্জ্বল, অন্যটি উজ্জ্বল। সূর্যালোকের জন্য অনুজ্জ্বল পিঠের আলবিডো $A_b=0.05$ এবং উজ্জ্বল পিঠের আলবিডো $A_b=0.50$। দুই পিঠেরই তাপীয় বিকিরণক্ষমতা $1$। একটি গ্রহাণুর অনুজ্জ্বল পিঠ ও অন্যটির উজ্জ্বল পিঠ সবসময় সূর্যের দিকে থাকে। সূর্যরশ্মি ওই পিঠে লম্বভাবে পড়ে।
+
+{\centering
+\begin{tikzpicture}[x=1mm,y=1mm,>=stealth,font=\small]
+  \path[draw=black!75,fill=black!42,line width=.45pt]
+    (0,14)--(3,14) arc[start angle=90,end angle=-90,x radius=5mm,y radius=14mm]
+    --(0,-14)--cycle;
+  \draw[fill=black!16,draw=black!75,line width=.45pt] (0,0) ellipse (5mm and 14mm);
+  \node at (0,0) {$S$};
+  \foreach \h in {-9,0,9}{\draw[->,line width=.95pt] (-30,\h)--(-10,\h);}
+  \node[left] at (-30,0) {$f=\dfrac{L_\odot}{4\pi r^2}$};
+\end{tikzpicture}\par}
+
+\begin{enumerate}[a.]
+\item Find the equilibrium temperature of each asteroid. Assume uniform temperature throughout each body and neglect its thin edge. \m{2}
+
+প্রতিটি গ্রহাণুর সাম্য তাপমাত্রা নির্ণয় করো। প্রতিটি গ্রহাণুর সর্বত্র তাপমাত্রা সমান ধরো এবং সরু কিনারার শোষণ ও বিকিরণ উপেক্ষা করো।
+
+\item Derive the magnitude of the radial radiation force $F_{\mathrm{rad}}$ on an asteroid. Assume mirror-like reflection of the fraction $A_b$ of incident sunlight and absorption of the rest. \m{3}
+
+একটি গ্রহাণুর ওপর বিকিরণের কারণে ক্রিয়াশীল ব্যাসার্ধ বরাবর বল $F_{\mathrm{rad}}$-এর মানের রাশি নির্ণয় করো। ধরে নাও, আপতিত সূর্যালোকের $A_b$ অংশ দর্পণের মতো প্রতিফলিত হয় এবং বাকি অংশ শোষিত হয়।
+
+\item Each asteroid rotates synchronously. Estimate the time in years for each orbital radius to decrease by the Earth--Moon distance $\Delta r=3.844\times10^{10}~\mathrm{cm}$. Assume a nearly circular orbit and $\Delta r\ll r$. \m{4}
+
+প্রতিটি গ্রহাণুর ঘূর্ণনকাল ও পরিক্রমণকাল সমান। প্রতিটির কক্ষপথের ব্যাসার্ধ পৃথিবী ও চাঁদের মধ্যবর্তী দূরত্ব $\Delta r=3.844\times10^{10}~\mathrm{cm}$ পরিমাণ কমতে কত বছর লাগবে তা অনুমান করো। কক্ষপথ প্রায় বৃত্তাকার এবং $\Delta r\ll r$ ধরো।
+
+\begin{bdoaainfobox}
+For (c), use the tangential drag below, where $v$ is orbital speed. Ignore the small effect of radial radiation pressure on $v$.
+
+(c) অংশে নিচের স্পর্শকীয় বাধাবল ব্যবহার করো। এখানে $v$ কক্ষীয় দ্রুতি। $v$-এর ওপর ব্যাসার্ধ বরাবর বিকিরণচাপের সামান্য প্রভাব উপেক্ষা করো।
+\[
+F_t=-(1-A_b)\frac{fSv}{c^2}.
+\]
+\end{bdoaainfobox}
+
+\item An airless planet orbits a Sun-like star of luminosity $L_\odot$ synchronously at $1~\mathrm{AU}$ in a circular orbit. Its albedo $A$ is uniform and its thermal emissivity is unity. Neglect heat conduction. Find the dayside equilibrium temperature as a function of the angle $\theta$ from the substellar point. \m{5}
+
+বায়ুমণ্ডলহীন একটি গ্রহ $L_\odot$ দীপ্তির একটি তারাকে $1~\mathrm{AU}$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে প্রদক্ষিণ করে। গ্রহটির একই পিঠ সবসময় তারার দিকে থাকে। এর আলবিডো সর্বত্র $A$ এবং তাপীয় বিকিরণক্ষমতা $1$। তাপ পরিবহন উপেক্ষা করো। যে বিন্দুতে তারাটি ঠিক মাথার ওপরে থাকে, সেখান থেকে কৌণিক দূরত্ব $\theta$ হলে আলোকিত পিঠের সাম্য তাপমাত্রা $\theta$-এর ফাংশন হিসেবে নির্ণয় করো।
+\end{enumerate}
+\bdoaaresult{a) $327\,\mathrm K$, $278\,\mathrm K$ (dark, bright); b) $F_{\mathrm{rad}}=(1+A_b)fS/c$; c) $t\simeq mc^2\Delta r/[2(1-A_b)fSr]$, $2.83\times10^7$, $5.38\times10^7\,\mathrm{yr}$; d) $T(\theta)=[(1-A)f\cos\theta/\sigma]^{1/4}$, $0\le\theta\le\pi/2$.}

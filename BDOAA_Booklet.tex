@@ -271,6 +271,21 @@ footskip=8mm
 
 % Marks aligned in a fixed right-hand gutter, without page-number parsing.
 % The zero-width box extends into the existing 12 mm or 17 mm body margin.
+% Chapter 1: short results only. Keep each answer strip with the preceding text.
+\definecolor{resultGreen}{HTML}{10513D}
+\definecolor{resultGrey}{HTML}{F0F1F1}
+\newcommand{\bdoaaresult}[1]{%
+  \par\nobreak
+  \begingroup
+    \setlength{\fboxsep}{3pt}%
+    \setlength{\parskip}{2pt}%
+    \noindent\colorbox{resultGrey}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \scriptsize\color{resultGreen}\raggedright\strut #1\strut}}%
+    \par
+  \endgroup
+}
+
 \newcommand{\m}[1]{%
   \unskip\nobreak\hspace{4mm}\hfill\kern0pt%
   \makebox[0pt][l]{\hspace{-3mm}%
@@ -672,47 +687,48 @@ May this collection inspire new questions, deeper understanding, and the next ge
 
 \section{Geometry of Astronomy \& Time }
 
+\raggedbottom
 \pr{Can you tell the time?}{R}{2024}
 
 The latitude and longitude of Dhaka are $23.8041^\circ$~N, $90.4152^\circ$~E, and the latitude and longitude of Sydney are $33.8688^\circ$~S, $151.2093^\circ$~E. What is the time difference, to the nearest hour, between Dhaka and Sydney? For example, if you calculate the time difference $\Delta t\leq2.5$ hours, your answer will be $2$; if $\Delta t>2.5$, your answer will be $3$. \m{3}
 
 ঢাকার অক্ষাংশ এবং দ্রাঘিমা যথাক্রমে $23.8041^\circ$~N, $90.4152^\circ$~E এবং সিডনির অক্ষাংশ এবং দ্রাঘিমা যথাক্রমে $33.8688^\circ$~S, $151.2093^\circ$~E। নিকটতম পূর্ণ ঘণ্টায় ঢাকা এবং সিডনির সময়ের পার্থক্য কত? উদাহরণস্বরূপ, যদি তুমি সময়ের পার্থক্য পাও $\Delta t\leq2.5$ ঘণ্টা, তাহলে তোমার উত্তর হবে $2$; আর যদি $\Delta t>2.5$ ঘণ্টা হয়, তাহলে তোমার উত্তর হবে $3$।
-
+\bdoaaresult{$\Delta t=4\,\mathrm{h}$ (Sydney ahead).}
 
 \pr{How Far is Jupiter?}{R}{2025}
 
 In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? Show your equation and calculation. Give your answer in AU. \m{1+1+1}
 
 জ্যোতির্বিজ্ঞানে, কৌণিক আকার বলতে কোনো বস্তুর ব্যাস যে পরিমাণ কোণ জুড়ে থাকে - তাকে বোঝায়। রাতের আকাশে বৃহস্পতি গ্রহ প্রায় $\theta_\Jupiter=40''$ কোণ জুড়ে থাকে। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে, আমাদের থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, প্রদত্ত মানগুলো বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বিদ্যা এককে (AU) প্রকাশ করো।
+\bdoaaresult{$d_\Jupiter\simeq4.6\,\mathrm{AU}$.}
 
+\pr{Elliptical Mirror}{R}{2025}
+
+A circular mirror in space has an inclination of $60^\circ$. If you observe its apparent semi-minor axis to be $10~\mathrm{m}$, what is the actual diameter of the mirror (in meters)? \m{3}
+
+মহাকাশে একটি বৃত্তাকার আয়নার নতি $60^\circ$। যদি এর আপাত অর্ধ-ক্ষুদ্রাক্ষ (semi-minor axis) $10~\mathrm{m}$ পর্যবেক্ষণ করো, তবে আয়নাটির আসল ব্যাস কত? (মিটারে উত্তর দাও।)
+\bdoaaresult{$D=40\,\mathrm{m}$.}
+
+\pr{Same Angle, Farther Satellite}{R}{2026}
+
+The length of a satellite is $50~\mathrm{m}$, which subtends an angle of $0.5^\circ$ from $100~\mathrm{km}$ away. What will be the length of a satellite subtending the same angle from $35000~\mathrm{km}$ away? \m{3}
+
+একটি উপগ্রহের দৈর্ঘ্য $50~\mathrm{m}$, যা $100~\mathrm{km}$ দূর থেকে $0.5^\circ$ কোণ উৎপন্ন করে। $35000~\mathrm{km}$ দূর থেকে একই কোণ উৎপন্ন করে এমন একটি উপগ্রহের দৈর্ঘ্য কত হবে?
+\bdoaaresult{$L=17.5\,\mathrm{km}$ (length ratio); $L\simeq305\,\mathrm{km}$ (given $0.5^\circ$).}
 
 \pr{Moon at Arm's Length}{R}{2024}
 
 You're having a bonfire on a tranquil night with a full moon in the sky for company. You hold up your scale at arm's length ($\approx55~\mathrm{cm}$) and see that the diameter of the moon on the scale is $0.5~\mathrm{cm}$. If the actual diameter of the moon is $3500~\mathrm{km}$, what is the distance to the moon? \m{5}
 
 মনে করো, এক শান্ত পূর্ণিমার রাতে তুমি আগুন জ্বালিয়ে (bonfire) বসে আছো, আকাশে পূর্ণিমার চাঁদ তোমার সঙ্গী। তুমি তোমার স্কেলটি হাত সোজা রেখে (প্রায় $55~\mathrm{cm}$ দূরে) ধরলে এবং দেখলে যে স্কেলে চাঁদের ব্যাস $0.5~\mathrm{cm}$। চাঁদের প্রকৃত ব্যাস $3500~\mathrm{km}$ হলে, তোমার থেকে চাঁদের দূরত্ব কত?
-
+\bdoaaresult{$d_{\leftmoon}\simeq4\times10^5\,\mathrm{km}$.}
 
 \pr{Total Solar Eclipse}{R}{2024}
 
 Draw the setup of the Sun, Earth, and Moon for a total solar eclipse and mark the umbra and penumbra regions correctly. \m{5}
 
 পূর্ণগ্রাস সূর্যগ্রহণের জন্য সূর্য, পৃথিবী এবং চাঁদের অবস্থানের জ্যামিতি আঁকো এবং প্রচ্ছায়া ও উপচ্ছায়া অঞ্চলগুলো সঠিকভাবে চিহ্নিত করো।
-
-
-\pr{Elliptical Mirror}{R}{2025}
-
-A circular mirror in space has an inclination of $60^\circ$. If you observe its apparent semi-minor axis to be $10~\mathrm{m}$, what is the actual diameter of the mirror (in meters)?
-
-মহাকাশে একটি বৃত্তাকার আয়নার নতি $60^\circ$। যদি এর আপাত অর্ধ-ক্ষুদ্রাক্ষ (semi-minor axis) $10~\mathrm{m}$ পর্যবেক্ষণ করো, তবে আয়নাটির আসল ব্যাস কত? (মিটারে উত্তর দাও।)
-
-
-\pr{Same Angle, Farther Satellite}{R}{2026}
-
-The length of a satellite is $50~\mathrm{m}$, which subtends an angle of $0.5^\circ$ from $100~\mathrm{km}$ away. What will be the length of a satellite subtending the same angle from $35000~\mathrm{km}$ away?
-
-একটি উপগ্রহের দৈর্ঘ্য $50~\mathrm{m}$, যা $100~\mathrm{km}$ দূর থেকে $0.5^\circ$ কোণ উৎপন্ন করে। $35000~\mathrm{km}$ দূর থেকে একই কোণ উৎপন্ন করে এমন একটি উপগ্রহের দৈর্ঘ্য কত হবে?
-
+\bdoaaresult{$\odot\ \longrightarrow\ \leftmoon\ \longrightarrow\ \Earth$; umbra at centre, penumbra around it.}
 
 \pr{Earth's Yearly Journey}{R}{2026}
 
@@ -725,7 +741,7 @@ Use the following values: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ an
 
 নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ এবং আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
 \end{bdoaainfobox}
-
+\bdoaaresult{$s_\Earth\simeq9.9\times10^{-5}\,\mathrm{ly}$.}
 
 \pr{Full Moons Since Birth}{R}{2026}
 
@@ -758,7 +774,7 @@ Use the following values: synodic month $\approx29.5$ days, sidereal month $\app
 [Hope you will watch full moons from now on.]
 
 [আশা করি এখন থেকে তুমি পূর্ণিমা দেখবে।]
-
+\bdoaaresult{a) $\simeq161$; b) $\simeq174$ revolutions; c) No, $P_{\rm syn}>P_{\rm sid}$.}
 
 \pr{To the aid of Arabella}{R}{2022}
 
@@ -767,7 +783,7 @@ On April 16, 1664, one of the members of the Arabella crew found himself on a de
 ১৬ই এপ্রিল, ১৬৬৪ সালে \textit{আরাবেলা} জাহাজের একজন সদস্য একটি জনমানবহীন দ্বীপে নিজেকে আবিষ্কার করে। কঠিন রাতের অপেক্ষায় এবং কোনোমতে বানানো একটি সূর্যঘড়ি দিয়ে সে বের করল যে মধ্যাহ্নের সময় একটি লাঠির ছায়ার দৈর্ঘ্য ছিল ৫ ইঞ্চি। লাঠিটা ৫ ফুট লম্বা ছিল এবং লাঠির ছায়া উত্তরের দিকে তাক করা ছিল। নাবিক উত্তর গোলার্ধে আছে, এটা জেনে তাকে তার অক্ষাংশ নির্ণয় করতে সাহায্য করো।
 
 আমরা জানি, এক ফুট সমান ১২ ইঞ্চি।
-
+\bdoaaresult{$\phi\simeq15^\circ\,\mathrm{N}$ (Gregorian).}
 
 \pr{How Far Is the Sun?}{R}{2025}
 
@@ -778,7 +794,7 @@ We know that the Moon is much smaller than the Earth, whereas the Sun is much la
 Values from the constant table: radius of the Sun $R_\odot\approx6.955\times10^8~\mathrm{m}$, radius of the Moon $R_{\leftmoon}=1737~\mathrm{km}$.
 
 ধ্রুবকের তালিকা থেকে প্রয়োজনীয় মান: সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, চাঁদের ব্যাসার্ধ $R_{\leftmoon}=1737~\mathrm{km}$।
-
+\bdoaaresult{$d_\odot/d_{\leftmoon}\simeq4.004\times10^2$.}
 
 \pr{Venus at Its Extremes}{R}{2025}
 
@@ -791,14 +807,14 @@ Elongation refers to the angle we observe between the Sun and any planet, or the
 
 \textit{ইঙ্গিত:} সিস্টেমটির চিত্র আঁকলে তা তোমাকে বুঝতে সাহায্য করবে।
 \end{bdoaainfobox}
-
+\bdoaaresult{$\epsilon_{\min}:\ 0.28\,\mathrm{AU}$ (inferior), $1.72\,\mathrm{AU}$ (superior); $\epsilon_{\max}:\ 0.69\,\mathrm{AU}$.}
 
 \pr{The Last Total Eclipse}{R}{2026}
 
 The minimum angular diameter of the Sun as seen from the Earth is $32''$ and the maximum angular diameter of the Moon as seen from the Earth is $33.5''$. Assume the angular diameter of the Moon is decreasing by $0.003''$ per million years at a constant rate. After how many years will we not be able to observe total solar eclipses? Assume the angular diameter of the Sun does not change. \m{5}
 
 পৃথিবী থেকে দেখলে সূর্যের সর্বনিম্ন কৌণিক ব্যাস $32''$ এবং চাঁদের সর্বোচ্চ কৌণিক ব্যাস $33.5''$। ধরে নাও, চাঁদের কৌণিক ব্যাস প্রতি মিলিয়ন বছরে $0.003''$ করে স্থির হারে কমছে। কত বছর পর আমরা আর পূর্ণগ্রাস সূর্যগ্রহণ পর্যবেক্ষণ করতে পারব না? ধরে নাও, সূর্যের কৌণিক ব্যাস পরিবর্তিত হয় না।
-
+\bdoaaresult{$\Delta t=5\times10^8\,\mathrm{yr}$.}
 
 \pr{Golden Gate Bridge!}{R}{2020}
 
@@ -822,7 +838,7 @@ The Golden Gate Bridge, possibly the most photographed bridge in the World, span
 	
 	গোল্ডেন গেট ব্রিজের একেবারে শীর্ষে দাঁড়ালে, দিগন্ত তোমার থেকে কত দূরে হবে? (ধরে নাও এই দৃশ্যকল্পে তোমার উচ্চতা একেবারেই নগণ্য!) 
 \end{enumerate}
-
+\bdoaaresult{a) $x\simeq4.6\,\mathrm{cm}$; b) $d\simeq54\,\mathrm{km}$.}
 
 \pr{Radius of the Earth}{R}{2021}
 
@@ -852,7 +868,7 @@ An observer climbed the mountain peak and measured the angle $(\theta=90^\circ-\
 	আল-বিরুনীর পদ্ধতিটি ব্যাখ্যা করো: তিনি কীভাবে পৃথিবীর ব্যাসার্ধ নির্ণয় করেছিলেন, তা প্রক্রিয়াটি নিজে পুনরাবৃত্তি করে দেখাও। পাহাড়ের উচ্চতা $h$ নির্ণয় করো এবং দিগন্তের নতি $\alpha$ পরিমাপ করো।
 	
 \end{enumerate}
-
+\bdoaaresult{a) $h=d/|\cot\theta_1-\cot\theta_2|$ (same side); b) $R_\Earth\perp$ sightline at horizon; c) $R_\Earth=h\cos\alpha/(1-\cos\alpha)$.}
 
 \pr{Eratosthenes from Dhaka to Delhi}{R}{2024}
 
@@ -863,14 +879,14 @@ During the 3rd century BC, Eratosthenes---a Greek mathematician---measured the c
 This time, you have to measure the radius of the Earth using the following data: from Dhaka to Delhi, over a distance of $1600~\mathrm{km}$, the change of angle in the Sun's shadow is $14.4^\circ$. Can you measure the Earth's radius?
 
 এবার, তোমাকে নিচের তথ্যগুলো ব্যবহার করে পৃথিবীর ব্যাসার্ধ পরিমাপ করতে হবে: ঢাকা থেকে দিল্লিতে, $1600~\mathrm{km}$ দূরত্বে, সূর্যের ছায়ায় কোণের পরিবর্তন হলো $14.4^\circ$। তুমি কি পৃথিবীর ব্যাসার্ধ পরিমাপ করতে পারবে?
-
+\bdoaaresult{$R_\Earth\simeq6.37\times10^3\,\mathrm{km}$.}
 
 \pr{Earth Misplaced}{R}{2024}
 
 Due to some reason, the Earth has moved from its orbit and has become a satellite of Jupiter. Now Jupiter in the sky looks exactly $2$ times as big as the Sun. Given that the diameter of Jupiter is about $D_\Jupiter=140000~\mathrm{km}$ and the diameter of the Sun is about $D_\odot=1400000~\mathrm{km}$, what is the ratio of the Sun's distance to the Earth and Jupiter's distance to the Earth?
 
 কোনো একটি কারণে পৃথিবী তার কক্ষপথ থেকে সরে গিয়ে বৃহস্পতির উপগ্রহে পরিণত হয়েছে। এখন আকাশে বৃহস্পতিকে সূর্যের চেয়ে ঠিক দ্বিগুণ বড় দেখায়। দেওয়া আছে, বৃহস্পতির ব্যাস প্রায় $D_\Jupiter=140000~\mathrm{km}$ এবং সূর্যের ব্যাস প্রায় $D_\odot=1400000~\mathrm{km}$। পৃথিবী থেকে সূর্য এবং বৃহস্পতির দূরত্বের অনুপাত কত?
-
+\bdoaaresult{$d_\odot:d_\Jupiter=20:1$.}
 
 \pr{Ships on the Same Meridian}{R}{2026}
 
@@ -881,14 +897,14 @@ Two reconnaissance ships, X and Y, patrol parallel routes across the oceans. Shi
 Find the speed of ship Y in knots (nautical miles per hour) needed to maintain this alignment.
 
 এই সারিবদ্ধতা বজায় রাখতে জাহাজ Y-এর দ্রুতি কত নট (নটিক্যাল মাইল প্রতি ঘণ্টা) হতে হবে, তা নির্ণয় করো।
-
+\bdoaaresult{$v_Y\simeq43\,\mathrm{kn}$.}
 
 \pr{Hermean Days of Mercury}{R}{2024}
 
 Mercury rotates around its axis every $P_\Mercury=58.65$ Earth days, and completes a revolution around the Sun every $T_\Mercury=87.97$ Earth days. What is the fraction of the Mercurian (Hermean) year passed in two Mercurian (Hermean) days? \m{5}
 
 বুধ গ্রহ নিজের অক্ষের চারিদিকে প্রতি $P_\Mercury=58.65$ পার্থিব দিনে একবার ঘূর্ণন সম্পন্ন করে এবং সূর্যের চারিদিকে একবার আবর্তন সম্পন্ন করতে $T_\Mercury=87.97$ পার্থিব দিন সময় নেয়। তাহলে বুধের (হার্মিয়ান, Hermean) $2$ দিনে বুধের (হার্মিয়ান) বছরের কত অংশ পার হবে?
-
+\bdoaaresult{$2P_{\rm solar}/T_\Mercury\simeq4.00$.}
 
 \pr{Saturn and Jupiter}{R}{2023}
 
@@ -917,7 +933,7 @@ For this problem, assume that Earth, Jupiter, and Saturn move in circular, copla
 	কেপলারের তৃতীয় সূত্র ব্যবহার করে বৃহস্পতি ও শনির যুতিকাল (Synodic Period) নির্ণয় করো, অর্থাৎ গ্রহ দুটির আপেক্ষিক সৌরকেন্দ্রিক (heliocentric) দ্রাঘিমা পুনরায় একই হতে কত সময় লাগবে? ধরে নাও, $P$ বছরে এবং $a$ AU এককে পরিমাপ করলে $P^2=a^3$।
 	
 \end{enumerate}
-
+\bdoaaresult{a) $D_{\min}\simeq0.38\,\mathrm{mm}$, yes; b) $d_{\Jupiter\Saturn}\simeq4.3\,\mathrm{AU}$; c) $P_{\rm syn}\simeq20\,\mathrm{yr}$.}
 
 \pr{Eratosthenes' Experiment}{R}{2019}
 
@@ -943,9 +959,8 @@ Long ago, a person named Eratosthenes calculated the radius of the Earth using s
 
 \textit{ইঙ্গিত:} এই হিসাবে পৃথিবীর ব্যাসার্ধের তুলনায় পাহাড়ের উচ্চতা নগণ্য নয়। ধরে নাও, পাহাড়টি এতটাই সরু যে এর ছায়া পৃথিবীর পৃষ্ঠতলে পড়ে।
 \end{bdoaainfobox}
+\bdoaaresult{a) Shortest shadow; b) $R_\Earth\simeq6.4\times10^3\,\mathrm{km}$; c) $s\simeq2.5\,\mathrm{km}$.}
 
-
-\clearpage
 \pr{Illumination of Moon}{R}{2020}
 
 \noindent
@@ -994,7 +1009,7 @@ Long ago, a person named Eratosthenes calculated the radius of the Earth using s
 	২য় এবং ৭ম কলায় চাঁদের আপাত ঔজ্জ্বল্যের পার্থক্য ($\Delta m$) কত?
 	
 \end{enumerate}
-
+\bdoaaresult{a) $120^\circ$ east, waxing gibbous; b) $81\%$ (uniform orbital motion), $71\%$ (linear graph); c) $m_2-m_7\simeq+0.75\,\mathrm{mag}$ (flux proportional to lit area).}
 
 \pr{Lunar Cycle Variability}{R}{2024}
 
@@ -1027,7 +1042,7 @@ Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$
 	$X$-এর, অর্থাৎ চন্দ্রযতিকালের, দৈর্ঘ্য দিন হিসেবে বের করো।
 
 \end{enumerate}
-
+\bdoaaresult{a) $1.025\,\mathrm{km\,s^{-1}}$; b) $2.665\times10^{-6}\,\mathrm{rad\,s^{-1}}$; c) $Y=27.29\,\mathrm{d}$; d) $X=29.49\,\mathrm{d}$.}
 
 \pr{Eclipse}{R}{2024}
 
@@ -1060,7 +1075,7 @@ Use the following values: the mass of the Sun $M_\odot\approx1.989\times10^{30}~
 	সূর্যগ্রহণ কতক্ষণ ধরে চলবে?
 
 \end{enumerate}
-
+\bdoaaresult{a) $r_{\max}=8.165\times10^{11}\,\mathrm{m}$, $r_{\min}=7.405\times10^{11}\,\mathrm{m}$; b) Annular; c) $\simeq175\,\mathrm{s}$ first to last contact, $\simeq21\,\mathrm{s}$ annularity (central, nonrotating surface observer, circular prograde orbit).}
 
 \pr{Sending Satellites to Mars}{R}{2023}
 Mars and Earth revolve around the Sun at distances of $a_\Mars=1.5~\mathrm{AU}$ and $a_\Earth=1~\mathrm{AU}$ respectively. Artificial satellites were sent to mars for information transfer. But due to the great distance from earth, the communication is done between 2 quadrature of Mars. \\
@@ -1075,11 +1090,13 @@ Mars and Earth revolve around the Sun at distances of $a_\Mars=1.5~\mathrm{AU}$ 
 	\item When Mars was at eastern quadrature, a satellite was sent in a direction on a linear path so that it reaches mars when mars is on western quadrature. Ignore the gravity of sun on the satellite. What was the magnitude of velocity of the satellite with respect to earth?\\
 	যখন মঙ্গল পূর্ব পাদসংস্থাপনে ছিল, তখন একটি কৃত্রিম উপগ্রহ সরলরৈখিক পথে এমন দিকে পাঠানো হলো যাতে মঙ্গল পশ্চিম পাদসংস্থাপনে থাকা অবস্থায় তা মঙ্গলে পৌঁছায়। উপগ্রহটির উপর সূর্যের মহাকর্ষ উপেক্ষা করো। পৃথিবীর সাপেক্ষে উপগ্রহটির গতিবেগের মান কত ছিল?  
 \end{enumerate}
-
+\bdoaaresult{a) $\Psi\simeq42^\circ$; b) $\simeq1.6\,\mathrm{yr}$ east to west, $\simeq0.59\,\mathrm{yr}$ west to east; c) $v_{\rm rel}\simeq34\,\mathrm{km\,s^{-1}}$ at launch (circular, coplanar orbits).}
 
 \input{national_2023/moon_mercury.tex}
+\bdoaaresult{a) $\angle\odot\Mercury\Earth=90^\circ$, $\varphi\simeq24^\circ$; b) $\phi_\Mercury=50\%$, $\phi_{\leftmoon}\simeq4\%$.}
 
 \input{national_2022/lunar_eclipse.tex}
+\bdoaaresult{a) Atmospheric refraction and preferential scattering of blue light; b) $R_{\rm u}=4.60\times10^3\,\mathrm{km}$; c) $d_{\leftmoon}\simeq3.84\times10^5\,\mathrm{km}$; d) Total: none; partial: $29.45'\leq\theta_{\leftmoon}\leq32.87'$.}
 
 \pr{Guest planet}{R}{2024}
 
@@ -1106,7 +1123,7 @@ A planet suddenly appeared in the sky. You measured the angle the planet is crea
 	কত বছর পরে তুমি রাতের আকাশে একই অবস্থানে গ্রহটিকে দেখতে পাবে? $3$ তাৎপর্যপূর্ণ অঙ্কে উত্তর দাও।
 
 \end{enumerate}
-
+\bdoaaresult{a) Indeterminate from elongation alone; b) $r=0.7500\,\mathrm{AU}$; c) $P=0.65\,\mathrm{yr}$; d) $P_{\rm syn}=1.85\,\mathrm{yr}$ (circular orbit).}
 
 \pr{Venus--Earth--Mars}{R}{2025}
 
@@ -1115,9 +1132,10 @@ During a rare cosmic alignment, Venus, Earth, and Mars were on a straight line i
 একটি দুর্লভ মহাজাগতিক ঘটনার সময় শুক্র, পৃথিবী এবং মঙ্গল তাদের কক্ষপথে একই সরলরেখায় ছিল। $68.5$ দিন পরে পৃথিবী থেকে শুক্রকে সর্বোচ্চ দ্রাঘনে (কৌণিক দূরত্বে) দেখা গেল। সেই সময় পৃথিবী থেকে পর্যবেক্ষণ করলে শুক্র ও মঙ্গলের মধ্যবর্তী কোণ কত, তা নির্ণয় করো।
 
 \noindent\makebox[\linewidth]{\small $r_\Venus=107\times10^9\,\mathrm{m},\quad r_\Earth=150\times10^9\,\mathrm{m},\quad r_\Mars=228\times10^9\,\mathrm{m}.$}
+\bdoaaresult{$\simeq156^\circ$ (initial $\odot$--$\Venus$--$\Earth$--$\Mars$); $\simeq26.4^\circ$ (initial $\Mars$--$\odot$--$\Venus$--$\Earth$).}
 
 \input{national_2025/metonic_photography.tex}
-
+\bdoaaresult{a) $19.00024\,\mathrm{yr}$, $+0.087\,\mathrm{d}$, $5$ cycles; b) $\simeq1$ June $2044$ (nearest day).}
 
 \begingroup
 \setlength{\parskip}{1.5pt}
@@ -1146,10 +1164,11 @@ You're the Royal Astronomer in an alternate universe where Caesar ignored his ad
 	কল্পনা করো, আমরা এমন একটি নিখুঁত পঞ্জিকা তৈরি করলাম যা পৃথিবীর কক্ষপথে আবর্তনের পর্যায়কালের ($T_\Earth=365.242190402$ দিন) সাথে হুবহু মিলে যায়। তবে পৃথিবীর অক্ষীয় অয়নচলনের কারণে প্রতি $72$ বছরে ঋতুর সময় পূর্ণ $1$ দিন সরে যায়। কত বছর পর জুন মাসে শীতকাল আসবে? (c)-তে তুমি যে উত্তর পেয়েছিলে তার সাথে এটি তুলনা করো।
 
 \end{enumerate}
-
+\bdoaaresult{a) $\simeq754\,\mathrm{yr}$; b) $365.2425\,\mathrm{d}$; c) $\simeq5.895\times10^5\,\mathrm{yr}$; d) $13\,140\,\mathrm{yr}$, about $45$ times sooner.}
 
 \par\endgroup
 \clearpage
+\flushbottom
 
 \addtocontents{toc}{\protect\columnbreak}
 \section{Positional Astronomy}

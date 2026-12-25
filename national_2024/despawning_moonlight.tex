@@ -1,8 +1,33 @@
 \pr{Despawning the Moonlight!}{N}{2024}
 
-Bayezid plans to reduce the moonlight reaching Earth by placing an ideal diverging thin lens between Earth and the Moon. The lens is centred on the Earth--Moon line, at a distance $D=326400~\mathrm{km}$ from Earth's centre (approximately the Earth--Moon $L_1$ point). Assume the Earth--Moon centre-to-centre distance is $L=384400~\mathrm{km}$, Earth's radius is $R_\Earth=6371~\mathrm{km}$, and the Moon's radius is $R_{\leftmoon}=1737~\mathrm{km}$. Treat the Moon as a uniformly bright source and neglect diffraction, absorption, eclipses, and atmospheric effects.
+Bayezid plans to reduce the moonlight reaching Earth by placing an ideal thin lens between Earth and the Moon. The lens is centred on the Earth--Moon line, at a distance $D=326400~\mathrm{km}$ from Earth's centre (approximately the Earth--Moon $L_1$ point). Assume the Earth--Moon centre-to-centre distance is $L=384400~\mathrm{km}$, Earth's radius is $R_\Earth=6371~\mathrm{km}$, and the Moon's radius is $R_{\leftmoon}=1737~\mathrm{km}$. Treat the Moon as a uniformly bright source and neglect diffraction, absorption, eclipses, and atmospheric effects.
 
-বায়েজিদ পৃথিবীতে পৌঁছানো চাঁদের আলো কমানোর জন্য পৃথিবী ও চাঁদের মাঝখানে একটি আদর্শ পাতলা লেন্স বসানোর পরিকল্পনা করে। লেন্সটির কেন্দ্র পৃথিবী-চাঁদের কেন্দ্রসংযোগকারী সরলরেখায় অবস্থিত এবং পৃথিবীর কেন্দ্র থেকে এর দূরত্ব $D=326400~\mathrm{km}$ (প্রায় পৃথিবী-চাঁদ ব্যবস্থার $L_1$ বিন্দুতে)। পৃথিবী ও চাঁদের কেন্দ্রের দূরত্ব $L=384400~\mathrm{km}$, পৃথিবীর ব্যাসার্ধ $R_\Earth=6371~\mathrm{km}$ এবং চাঁদের ব্যাসার্ধ $R_{\leftmoon}=1737~\mathrm{km}$ ধরো। চাঁদকে সুষম পৃষ্ঠ ঔজ্জ্বল্যবিশিষ্ট উৎস হিসেবে বিবেচনা করো। অপবর্তন, আলোর শোষণ, গ্রহণ ও বায়ুমণ্ডলীয় প্রভাব উপেক্ষা করো।
+বায়েজিদ পৃথিবীতে পৌঁছানো চাঁদের আলো কমানোর জন্য পৃথিবী ও চাঁদের মাঝখানে একটি আদর্শ পাতলা লেন্স বসানোর পরিকল্পনা করে। লেন্সটির কেন্দ্র পৃথিবী-চাঁদের কেন্দ্রসংযোগকারী সরলরেখায় অবস্থিত এবং পৃথিবীর কেন্দ্র থেকে এর দূরত্ব $D=326400~\mathrm{km}$ (প্রায় পৃথিবী-চাঁদ ব্যবস্থার $L_1$ বিন্দুতে)। পৃথিবী ও চাঁদের কেন্দ্রের দূরত্ব $L=384400~\mathrm{km}$, পৃথিবীর ব্যাসার্ধ $R_\Earth=6371~\mathrm{km}$ এবং চাঁদের ব্যাসার্ধ $R_{\leftmoon}=1737~\mathrm{km}$ ধরো। চাঁদকে সুষম পৃষ্ঠ উজ্জ্বলতাবিশিষ্ট উৎস হিসেবে বিবেচনা করো। অপবর্তন, আলোর শোষণ, গ্রহণ ও বায়ুমণ্ডলীয় প্রভাব উপেক্ষা করো।
+
+{\centering
+\begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize,>=stealth]
+  \draw[gray,densely dashed] (-6,0)--(104,0);
+  \filldraw[fill=gray!17,draw=gray!80!black] (0,0) circle (3.8mm);
+  \filldraw[fill=cyan!12,draw=bdoaaNavy] (94,0) circle (8.5mm);
+  \draw[teal!75!black,fill=cyan!15,thick]
+    (21,9)--(29,9) .. controls (25,3) and (25,-3) .. (29,-9)
+    --(21,-9) .. controls (25,-3) and (25,3) .. cycle;
+  \foreach \s in {-1,1}{
+    \draw[gray,densely dashed] (25,1.8*\s)--(94,6.768*\s);
+    \draw[bdoaaBurgundy,semithick,->] (0,0)--(19,1.368*\s);
+    \draw[bdoaaBurgundy,semithick,->] (19,1.368*\s)--(25,1.8*\s)--(94,15*\s);
+  }
+  \foreach \x in {0,25,94}{
+    \fill[bdoaaNavy] (\x,0) circle (.42mm);
+    \draw[gray!65,dotted] (\x,-9.5)--(\x,-18);
+  }
+  \node[above] at (0,4) {Moon};
+  \node[above] at (25,9) {Lens};
+  \node at (94,2) {Earth};
+  \node[gray] at (57,13) {Not to scale};
+  \draw[<->] (0,-17)--node[fill=white,inner sep=1pt] {$L-D$} (25,-17);
+  \draw[<->] (25,-17)--node[fill=white,inner sep=1pt] {$D$} (94,-17);
+\end{tikzpicture}\par}
 
 \begin{enumerate}[a.]
 \item Should Bayezid use a converging or a diverging lens to reduce the moonlight flux received across Earth? Explain briefly. \m{2}

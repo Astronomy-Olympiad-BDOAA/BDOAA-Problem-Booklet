@@ -271,7 +271,7 @@ footskip=8mm
 
 % Marks aligned in a fixed right-hand gutter, without page-number parsing.
 % The zero-width box extends into the existing 12 mm or 17 mm body margin.
-% Chapters 1 and 2: short results only. Keep each answer strip with the preceding text.
+% Chapters 1 to 3: short results only. Keep each answer strip with the preceding text.
 \definecolor{resultGreen}{HTML}{10513D}
 \definecolor{resultGrey}{HTML}{F0F1F1}
 \newcommand{\bdoaaresult}[1]{%
@@ -716,6 +716,19 @@ The length of a satellite is $50~\mathrm{m}$, which subtends an angle of $0.5^\c
 একটি উপগ্রহের দৈর্ঘ্য $50~\mathrm{m}$, যা $100~\mathrm{km}$ দূর থেকে $0.5^\circ$ কোণ উৎপন্ন করে। $35000~\mathrm{km}$ দূর থেকে একই কোণ উৎপন্ন করে এমন একটি উপগ্রহের দৈর্ঘ্য কত হবে?
 \bdoaaresult{$L=17.5\,\mathrm{km}$ (length ratio); $L\simeq3\times10^2\,\mathrm{km}$ (given $0.5^\circ$).}
 
+\pr{Earth's Yearly Journey}{R}{2026}
+
+Convert the length of the path traced by the Earth for a year along its orbit to light years. Consider the radius of the Earth's orbit to be $a_\Earth=1~\mathrm{AU}$ (Astronomical Unit). \m{3}
+
+পৃথিবী তার কক্ষপথ বরাবর এক বছরে যে পথ অতিক্রম করে, তার দৈর্ঘ্য আলোকবর্ষে রূপান্তর করো। ধরে নাও, পৃথিবীর কক্ষপথের ব্যাসার্ধ $a_\Earth=1~\mathrm{AU}$ (Astronomical Unit)।
+
+\begin{bdoaainfobox}
+Use the following values: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ and the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$.
+
+নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ এবং আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
+\end{bdoaainfobox}
+\bdoaaresult{$s_\Earth\simeq9.9\times10^{-5}\,\mathrm{ly}$.}
+
 \pr{Moon at Arm's Length}{R}{2024}
 
 You're having a bonfire on a tranquil night with a full moon in the sky for company. You hold up your scale at arm's length ($\approx55~\mathrm{cm}$) and see that the diameter of the moon on the scale is $0.5~\mathrm{cm}$. If the actual diameter of the moon is $3500~\mathrm{km}$, what is the distance to the moon? \m{5}
@@ -729,19 +742,6 @@ Draw the setup of the Sun, Earth, and Moon for a total solar eclipse and mark th
 
 পূর্ণগ্রাস সূর্যগ্রহণের জন্য সূর্য, পৃথিবী এবং চাঁদের অবস্থানের জ্যামিতি আঁকো এবং প্রচ্ছায়া ও উপচ্ছায়া অঞ্চলগুলো সঠিকভাবে চিহ্নিত করো।
 \bdoaaresult{$\odot\ \longrightarrow\ \leftmoon\ \longrightarrow\ \Earth$; umbra at centre, penumbra around it.}
-
-\pr{Earth's Yearly Journey}{R}{2026}
-
-Convert the length of the path traced by the Earth for a year along its orbit to light years. Consider the radius of the Earth's orbit to be $a_\Earth=1~\mathrm{AU}$ (Astronomical Unit).
-
-পৃথিবী তার কক্ষপথ বরাবর এক বছরে যে পথ অতিক্রম করে, তার দৈর্ঘ্য আলোকবর্ষে রূপান্তর করো। ধরে নাও, পৃথিবীর কক্ষপথের ব্যাসার্ধ $a_\Earth=1~\mathrm{AU}$ (Astronomical Unit)।
-
-\begin{bdoaainfobox}
-Use the following values: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ and the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$.
-
-নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ এবং আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
-\end{bdoaainfobox}
-\bdoaaresult{$s_\Earth\simeq9.9\times10^{-5}\,\mathrm{ly}$.}
 
 \pr{Full Moons Since Birth}{R}{2026}
 
@@ -935,6 +935,39 @@ For this problem, assume that Earth, Jupiter, and Saturn move in circular, copla
 \end{enumerate}
 \bdoaaresult{a) $D_{\min}\simeq0.38\,\mathrm{mm}$, yes; b) $d_{\Jupiter\Saturn}\simeq4.3\,\mathrm{AU}$; c) $P_{\rm syn}\simeq20\,\mathrm{yr}$.}
 
+\pr{Lunar Cycle Variability}{R}{2024}
+
+The lunar month is based on the rotational period of the Moon around the Earth. However, the Moon has some inconsistencies in its month length: a synodic month with a length of $X$ days and a sidereal month with a length of $Y$ days. The sidereal month is the time needed for the Moon to return to the same place against the background of the stars, whereas the synodic month is the time needed for the Moon to return to the same place with respect to the Earth. Due to the Earth's rotation and the rotational direction of both the Earth and the Moon, $X>Y$.
+
+পৃথিবীর চারিদিকে চাঁদের আবর্তনের পর্যায়কালের ওপর ভিত্তি করে চন্দ্রমাস নির্ধারিত হয়। তবে চন্দ্রমাসের দৈর্ঘ্যে কিছু অসংগতি আছে। দূরের তারার সাপেক্ষে একই স্থানে ফিরে আসতে চাঁদের যে সময় লাগে তাকে নাক্ষত্র চন্দ্রমাস বলে। পৃথিবীর সাপেক্ষে একই স্থানে ফিরে আসতে চাঁদের যে সময় লাগে তাকে চন্দ্রযতিকাল বলে। চন্দ্রযতিকালের দৈর্ঘ্য $X$ দিন এবং নাক্ষত্র চন্দ্রমাসের দৈর্ঘ্য $Y$ দিন। পৃথিবীর ঘূর্ণন এবং চাঁদ ও পৃথিবীর ঘূর্ণনের দিকের জন্য $X>Y$।
+
+\begin{bdoaainfobox}
+Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, the mass of the Earth $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, the mass of the Moon $M_{\leftmoon}\approx7.347\times10^{22}~\mathrm{kg}$, the Earth--Moon distance $r=384400~\mathrm{km}$, and $1$ year $=365.25$ days.
+
+নিচের মানগুলো ব্যবহার করো: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, পৃথিবীর ভর $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, চাঁদের ভর $M_{\leftmoon}\approx7.347\times10^{22}~\mathrm{kg}$, পৃথিবী থেকে চাঁদের দূরত্ব $r=384400~\mathrm{km}$ এবং $1$ বছর $=365.25$ দিন।
+\end{bdoaainfobox}
+
+\begin{enumerate}[a.]
+
+	\item If the Moon has a circular path around the Earth, calculate its tangential velocity. \m{1}
+
+	যদি পৃথিবীর চারিদিকে চাঁদের কক্ষপথ বৃত্তাকার হয়, তবে এর স্পর্শ গতি বের করো।
+
+	\item Calculate the Moon's angular velocity around the Earth. \m{1}
+
+	পৃথিবীর চারিদিকে চাঁদের কৌণিক বেগ বের করো।
+
+	\item Determine the length of $Y$, a sidereal lunar month, in days. \m{3}
+
+	$Y$-এর, অর্থাৎ নাক্ষত্র চন্দ্রমাসের, দৈর্ঘ্য দিন হিসেবে বের করো।
+
+	\item Determine the length of $X$, a synodic lunar month, in days. \m{3}
+
+	$X$-এর, অর্থাৎ চন্দ্রযতিকালের, দৈর্ঘ্য দিন হিসেবে বের করো।
+
+\end{enumerate}
+\bdoaaresult{a) $1.025\,\mathrm{km\,s^{-1}}$; b) $2.665\times10^{-6}\,\mathrm{rad\,s^{-1}}$; c) $Y=27.29\,\mathrm{d}$; d) $X=29.49\,\mathrm{d}$.}
+
 \pr{Eratosthenes' Experiment}{R}{2019}
 
 Long ago, a person named Eratosthenes calculated the radius of the Earth using simple observations. The principle of his experiment was that a vertical stick casts no shadow when the Sun is directly overhead. Suppose we instead place two vertical sticks, each $1~\mathrm{m}$ long, at two locations along the same meridian, with the second location $950~\mathrm{km}$ south of the first. At local noon, the measured shadow lengths at the two locations are $0.795~\mathrm{m}$ and $0.577~\mathrm{m}$, respectively.
@@ -1011,39 +1044,6 @@ Long ago, a person named Eratosthenes calculated the radius of the Earth using s
 	
 \end{enumerate}
 \bdoaaresult{a) $120^\circ$ east, waxing gibbous; b) $81\%$ (uniform orbital motion), $71\%$ (linear graph);\\c) $m_2-m_7\simeq+0.75\,\mathrm{mag}$ (flux proportional to lit area).}
-
-\pr{Lunar Cycle Variability}{R}{2024}
-
-The lunar month is based on the rotational period of the Moon around the Earth. However, the Moon has some inconsistencies in its month length: a synodic month with a length of $X$ days and a sidereal month with a length of $Y$ days. The sidereal month is the time needed for the Moon to return to the same place against the background of the stars, whereas the synodic month is the time needed for the Moon to return to the same place with respect to the Earth. Due to the Earth's rotation and the rotational direction of both the Earth and the Moon, $X>Y$.
-
-পৃথিবীর চারিদিকে চাঁদের আবর্তনের পর্যায়কালের ওপর ভিত্তি করে চন্দ্রমাস নির্ধারিত হয়। তবে চন্দ্রমাসের দৈর্ঘ্যে কিছু অসংগতি আছে। দূরের তারার সাপেক্ষে একই স্থানে ফিরে আসতে চাঁদের যে সময় লাগে তাকে নাক্ষত্র চন্দ্রমাস বলে। পৃথিবীর সাপেক্ষে একই স্থানে ফিরে আসতে চাঁদের যে সময় লাগে তাকে চন্দ্রযতিকাল বলে। চন্দ্রযতিকালের দৈর্ঘ্য $X$ দিন এবং নাক্ষত্র চন্দ্রমাসের দৈর্ঘ্য $Y$ দিন। পৃথিবীর ঘূর্ণন এবং চাঁদ ও পৃথিবীর ঘূর্ণনের দিকের জন্য $X>Y$।
-
-\begin{bdoaainfobox}
-Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, the mass of the Earth $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, the mass of the Moon $M_{\leftmoon}\approx7.347\times10^{22}~\mathrm{kg}$, the Earth--Moon distance $r=384400~\mathrm{km}$, and $1$ year $=365.25$ days.
-
-নিচের মানগুলো ব্যবহার করো: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, পৃথিবীর ভর $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, চাঁদের ভর $M_{\leftmoon}\approx7.347\times10^{22}~\mathrm{kg}$, পৃথিবী থেকে চাঁদের দূরত্ব $r=384400~\mathrm{km}$ এবং $1$ বছর $=365.25$ দিন।
-\end{bdoaainfobox}
-
-\begin{enumerate}[a.]
-
-	\item If the Moon has a circular path around the Earth, calculate its tangential velocity. \m{1}
-
-	যদি পৃথিবীর চারিদিকে চাঁদের কক্ষপথ বৃত্তাকার হয়, তবে এর স্পর্শ গতি বের করো।
-
-	\item Calculate the Moon's angular velocity around the Earth. \m{1}
-
-	পৃথিবীর চারিদিকে চাঁদের কৌণিক বেগ বের করো।
-
-	\item Determine the length of $Y$, a sidereal lunar month, in days. \m{3}
-
-	$Y$-এর, অর্থাৎ নাক্ষত্র চন্দ্রমাসের, দৈর্ঘ্য দিন হিসেবে বের করো।
-
-	\item Determine the length of $X$, a synodic lunar month, in days. \m{5}
-
-	$X$-এর, অর্থাৎ চন্দ্রযতিকালের, দৈর্ঘ্য দিন হিসেবে বের করো।
-
-\end{enumerate}
-\bdoaaresult{a) $1.025\,\mathrm{km\,s^{-1}}$; b) $2.665\times10^{-6}\,\mathrm{rad\,s^{-1}}$; c) $Y=27.29\,\mathrm{d}$; d) $X=29.49\,\mathrm{d}$.}
 
 \pr{Eclipse}{R}{2024}
 
@@ -1206,7 +1206,45 @@ At sunset, Abir observed that the altitude of Venus was $a_\Venus=+19.36^\circ$,
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.8\linewidth]{bdoaa18_r_moon}
+	% Day length for an ideal horizon. Interpolate solar longitude between
+% the four seasonal dates in the original graph (non-leap year).
+\begin{tikzpicture}[x=.267mm,y=1.88mm,font=\scriptsize,
+  eqline/.style={draw=black!75,dash pattern=on 5pt off 2pt on 1pt off 2pt},
+  lowlat/.style={draw=teal!80!black,densely dotted,line width=.95pt},
+  midlat/.style={draw=bdoaaBurgundy,dashed,line width=.85pt},
+  highlat/.style={draw=bdoaaNavy,line width=1pt}]
+  \node[font=\small\bfseries,text=bdoaaNavy] at (182.5,30.5) {Length of Daylight During the Year};
+  \foreach \x/\sty/\lat in {7/eqline/0,90/lowlat/30,183/midlat/50,276/highlat/60}{
+    \draw[\sty] (\x,26.9)--++(26,0);
+    \node[anchor=west,inner sep=1pt] at ({\x+30},26.9) {$\lat^\circ$\ifnum\lat>0\,N\fi};
+  }
+  \foreach \y in {0,4,...,24}{
+    \draw[black!22,line width=.35pt] (0,\y)--(365,\y);
+    \node[left,inner sep=2pt] at (0,\y) {\y};
+    \node[right,inner sep=2pt] at (365,\y) {\y};
+  }
+  \node[rotate=90] at (-31,12) {Daylight (h)};
+  \foreach \x/\lab in {78/20 Mar,171/21 Jun,264/22 Sep,354/21 Dec}{
+    \draw[black!45,densely dashed,line width=.4pt] (\x,0)--(\x,24);
+    \node[fill=white,inner sep=1pt,font=\tiny] at (\x,22) {\lab};
+  }
+  \foreach \x/\mon in {15/Jan,45/Feb,74/Mar,105/Apr,135/May,166/Jun,196/Jul,227/Aug,258/Sep,288/Oct,319/Nov,349/Dec}
+    \node[below,inner sep=2pt] at (\x,0) {\mon};
+  \foreach \x in {31,59,90,120,151,181,212,243,273,304,334}
+    \draw[black!60] (\x,0)--(\x,-.6);
+  \draw[black!60] (0,0) rectangle (365,24);
+  \draw[eqline] (0,12)--(365,12);
+  % H = arccos(-tan(latitude) tan(declination)), daylight = 2H/15.
+  \foreach \lat/\sty in {30/lowlat,50/midlat,60/highlat}{
+    \foreach \lo/\hi/\phase/\span in {-11/78/-90/89,78/171/0/93,171/264/90/93,264/354/180/90,354/365/270/89}{
+      \begin{scope}
+      \clip (0,0) rectangle (365,24);
+      \draw[\sty] plot[domain=\lo:\hi,samples=17,smooth,variable=\t]
+        (\t,{2*acos(-tan(\lat)*tan(asin(sin(23.44)*sin(\phase+90*((\t-(\lo))/\span)))))/15});
+      \end{scope}
+    }
+  }
+\end{tikzpicture}
 \end{figure}
 The graph above shows the number of hours of daylight throughout the year at four different latitudes: $0^\circ$, $30^\circ~\mathrm{N}$, $50^\circ~\mathrm{N}$, and $60^\circ~\mathrm{N}$.
 
@@ -1362,6 +1400,29 @@ Use the following value: the radius of the Earth $R_\Earth\approx6.371\times10^6
 \input{national_2021/constellation_image.tex}
 \bdoaaresult{a) $24.3^\circ$ N; b) $\Delta t=1^{\rm h}10^{\rm m}50^{\rm s}$ mean solar, $\mathrm{LST}=12^{\rm h}56^{\rm m}01.67^{\rm s}$; c) $19^{\rm h}48^{\rm m}27^{\rm s}$ apparent solar.}
 
+\pr{Disha's Observation}{R}{2024}
+
+Disha lives in Panchagarh. She loves to observe the stars every night. On a winter vacation, she went to Cox's Bazar. (Latitude of Panchagarh $\phi_p=26.33^\circ$~N and longitude $\lambda_p=88.55^\circ$~E. Latitude of Cox's Bazar $\phi_{\mathrm{CB}}=21.47^\circ$~N and longitude $\lambda_{\mathrm{CB}}=92.00^\circ$~E.)
+
+দিশা পঞ্চগড়ে থাকে। সে প্রতিরাতে আকাশের তারা পর্যবেক্ষণ করতে ভালোবাসে। এক শীতের ছুটিতে সে কক্সবাজার বেড়াতে গেল। (পঞ্চগড়ের অক্ষাংশ $\phi_p=26.33^\circ$~N এবং দ্রাঘিমা $\lambda_p=88.55^\circ$~E। কক্সবাজারের অক্ষাংশ $\phi_{\mathrm{CB}}=21.47^\circ$~N এবং দ্রাঘিমা $\lambda_{\mathrm{CB}}=92.00^\circ$~E।)
+
+\begin{enumerate}[a.]
+
+	\item Draw a picture of the equatorial coordinate system and mark the two regions of the sky where the stars will never rise and where the stars will never set. (Latitude of Bangladesh $\phi_B=23.5^\circ$~N) \m{3}
+
+	বিষুবীয় স্থানাঙ্ক ব্যবস্থার (equatorial coordinate system) ছবি আঁকো এবং আকাশের যে অংশের তারা কখনো উদয় হবে না এবং যে অংশের তারা কখনো অস্ত যাবে না তা চিহ্নিত করো। (বাংলাদেশের অক্ষাংশ $\phi_B=23.5^\circ$~N ধরে নাও)
+
+	\item The right ascension of a star is $15^h$. On the day of the vernal equinox, how long after sunset will the star rise in the east? \m{2}
+
+	একটি তারার বিষুবাংশ $15^h$। মহাবিষুবনের দিন তারাটি সূর্যাস্তের কতক্ষণ পরে পূর্ব দিকে উদয় হবে?
+
+	\item The declination $\delta$ of a star is $-65.38^\circ$. Can Disha see the star from her home? Will she be able to see it from Cox's Bazar? \m{3}
+
+	একটি তারার বিষুবলম্ব $\delta=-65.38^\circ$। দিশা কি তারাটি তার বাড়ি থেকে দেখতে পাবে? কক্সবাজার থেকে কি দেখতে পাবে?
+
+\end{enumerate}
+\bdoaaresult{a) Never rises: $\delta\leq-66.5^\circ$; never sets: $\delta\geq+66.5^\circ$ (limits graze the horizon); b) $3$ sidereal hours (due east, $\delta=0^\circ$); c) Panchagarh: no ($-1.71^\circ$); Cox's Bazar: yes ($+3.15^\circ$).}
+
 \pr{Astronomer Duo}{R}{2023}
 
 Raji and Turja are two friends living in different cities along the same longitude but at different latitudes. A satellite X orbits Earth at an altitude of $400~\mathrm{km}$ above its surface. Turja's city is located at latitude $30^\circ~\mathrm{N}$ and longitude $30^\circ~\mathrm{E}$, while Paris is located at $49^\circ~\mathrm{N}$ and $2^\circ~\mathrm{E}$.
@@ -1389,29 +1450,6 @@ Assume Earth is a perfect sphere of radius $R_\Earth=6371~\mathrm{km}$. Measure 
 	
 \end{enumerate}
 \bdoaaresult{a) $\phi\simeq15.4^\circ$ N; b) $s\simeq3.17\times10^3\,\mathrm{km}$; c) $A\simeq319.8^\circ$.}
-
-\pr{Disha's Observation}{R}{2024}
-
-Disha lives in Panchagarh. She loves to observe the stars every night. On a winter vacation, she went to Cox's Bazar. (Latitude of Panchagarh $\phi_p=26.33^\circ$~N and longitude $\lambda_p=88.55^\circ$~E. Latitude of Cox's Bazar $\phi_{\mathrm{CB}}=21.47^\circ$~N and longitude $\lambda_{\mathrm{CB}}=92.00^\circ$~E.)
-
-দিশা পঞ্চগড়ে থাকে। সে প্রতিরাতে আকাশের তারা পর্যবেক্ষণ করতে ভালোবাসে। এক শীতের ছুটিতে সে কক্সবাজার বেড়াতে গেল। (পঞ্চগড়ের অক্ষাংশ $\phi_p=26.33^\circ$~N এবং দ্রাঘিমা $\lambda_p=88.55^\circ$~E। কক্সবাজারের অক্ষাংশ $\phi_{\mathrm{CB}}=21.47^\circ$~N এবং দ্রাঘিমা $\lambda_{\mathrm{CB}}=92.00^\circ$~E।)
-
-\begin{enumerate}[a.]
-
-	\item Draw a picture of the equatorial coordinate system and mark the two regions of the sky where the stars will never rise and where the stars will never set. (Latitude of Bangladesh $\phi_B=23.5^\circ$~N) \m{5}
-
-	বিষুবীয় স্থানাঙ্ক ব্যবস্থার (equatorial coordinate system) ছবি আঁকো এবং আকাশের যে অংশের তারা কখনো উদয় হবে না এবং যে অংশের তারা কখনো অস্ত যাবে না তা চিহ্নিত করো। (বাংলাদেশের অক্ষাংশ $\phi_B=23.5^\circ$~N ধরে নাও)
-
-	\item The right ascension of a star is $15^h$. On the day of the vernal equinox, how long after sunset will the star rise in the east? \m{2}
-
-	একটি তারার বিষুবাংশ $15^h$। মহাবিষুবনের দিন তারাটি সূর্যাস্তের কতক্ষণ পরে পূর্ব দিকে উদয় হবে?
-
-	\item The declination $\delta$ of a star is $-65.38^\circ$. Can Disha see the star from her home? Will she be able to see it from Cox's Bazar? \m{3}
-
-	একটি তারার বিষুবলম্ব $\delta=-65.38^\circ$। দিশা কি তারাটি তার বাড়ি থেকে দেখতে পাবে? কক্সবাজার থেকে কি দেখতে পাবে?
-
-\end{enumerate}
-\bdoaaresult{a) Never rises: $\delta\leq-66.5^\circ$; never sets: $\delta\geq+66.5^\circ$ (limits graze the horizon); b) $3$ sidereal hours (due east, $\delta=0^\circ$); c) Panchagarh: no ($-1.71^\circ$); Cox's Bazar: yes ($+3.15^\circ$).}
 
 \pr{The Lake of Solstices}{R}{2026}
 
@@ -1506,35 +1544,52 @@ M=M_\odot-2.5\log\frac{L}{L_\odot}
 What is the luminosity of a star (in units of solar luminosity) with absolute magnitude $M=0.5$? (The absolute magnitude of the Sun is $M_\odot=4.7$.) \m{3}
 
 $M=0.5$ পরম ঔজ্জ্বল্য মাত্রার একটি নক্ষত্রের (সূর্যের উজ্জ্বলতার এককে) উজ্জ্বলতা কত? (সূর্যের পরম ঔজ্জ্বল্য মাত্রা, $M_\odot=4.7$)
-
+\bdoaaresult{$L\simeq48\,\mathrm{L}_\odot$.}
 
 \pr{Solar House}{R}{2024}
 
 An average household's energy usage per day is $8.5~\mathrm{kWh}$. Let's say we replace the energy-providing system for the house with a square-shaped solar panel of side length $1~\mathrm{m}$. On a day with $12$ hours of daylight, can the solar panel meet the needs of that household? Assume that the solar panel always receives sunlight vertically. Solar flux $=1316~\mathrm{W\,m^{-2}}$. \m{4}
 
 একটি পরিবারের প্রতিদিনের গড় শক্তির ব্যবহার $8.5~\mathrm{kWh}$। ধরা যাক, বাড়ির জন্য শক্তি সরবরাহকারী ব্যবস্থাটিকে $1~\mathrm{m}$ দৈর্ঘ্যের বর্গাকার সোলার প্যানেল দিয়ে প্রতিস্থাপন করা হলো। একটি দিনে $12$ ঘণ্টা সূর্যালোক থাকলে, সোলার প্যানেলটি কি সেই পরিবারের শক্তির চাহিদা মেটাতে পারবে? ধরে নাও যে সোলার প্যানেলটি সবসময় উলম্বভাবে সূর্যালোকের দিকে মুখ করে থাকে। সৌর তীব্রতা (ফ্লাক্স) $=1316~\mathrm{W\,m^{-2}}$।
-
+\bdoaaresult{Yes for an ideal panel: $E_{\rm in}=15.8\,\mathrm{kWh}$ per day, $\eta_{\min}\simeq54\%$.}
 
 \pr{From the Sun to a Faint Star}{R}{2024}
 
 If the brightness of a star with magnitude $5$ is $2.5$ times that of a star with magnitude $6$, the brightness of a star with magnitude $4$ is $2.5$ times that of a star with magnitude $5$, and so on, how many times brighter is a star with magnitude $-26$ than a star of magnitude $2$? \m{5}
 
 $5$ মাত্রার একটি নক্ষত্রের উজ্জ্বলতা $6$ মাত্রার একটি নক্ষত্রের $2.5$ গুণ হলে, একইভাবে $4$ মাত্রার একটি নক্ষত্রের উজ্জ্বলতা $5$ মাত্রার একটি নক্ষত্রের $2.5$ গুণ হলে, $-26$ মাত্রা বিশিষ্ট একটি নক্ষত্রের উজ্জ্বলতা $2$ মাত্রার তারার উজ্জ্বলতার কত গুণ?
-
+\bdoaaresult{$F_{-26}/F_2=2.5^{28}\simeq1.4\times10^{11}$.}
 
 \pr{Stellar Dimming}{R}{2025}
 
 You are observing a star situated at a distance of $d=10~\mathrm{pc}$ with an apparent magnitude of $m=1$. If the star moves radially outward at a velocity of $v_r=9~\mathrm{pc\,yr^{-1}}$, after how many years $t$ will its apparent magnitude become $m=6$ (assuming the naked-eye limiting magnitude is $m_{\mathrm{lim}}=6$)? \m{5}
 
 তুমি $10~\mathrm{pc}$ দূরে অবস্থিত একটি তারাকে পর্যবেক্ষণ করছ যার আপাত ঔজ্জ্বল্য $m=1$। যদি তারাটি $v_r=9~\mathrm{pc\,yr^{-1}}$ বেগে দূরে সরে যায়, কত বছর ($t$) পর এর আপাত ঔজ্জ্বল্য $6$ হবে? (ধরে নাও খালি চোখে সবচেয়ে কম $m=6$ ঔজ্জ্বল্য পর্যবেক্ষণ করা যায়।)
-
+\bdoaaresult{$t=10\,\mathrm{yr}$ (formal distance-modulus model; $9\,\mathrm{pc\,yr^{-1}}>c$).}
 
 \pr{Heat Shield}{R}{2025}
 
 A spaceship is designed to explore the Sun. The spacecraft is built to withstand a maximum heat flux of $1{,}500~\mathrm{W\,m^{-2}}$. The Sun's solar flux at a distance of $1~\mathrm{AU}$ (astronomical unit) is $1{,}361~\mathrm{W\,m^{-2}}$. From how close will the spaceship be able to explore the Sun? \m{5}
 
 সূর্যকে নিরীক্ষণ করার জন্য একটি মহাকাশযান তৈরি করা হয়েছে যা সর্বোচ্চ $1{,}500~\mathrm{W\,m^{-2}}$ তীব্রতা সহ্য করতে পারে। $1~\mathrm{AU}$ দূরে সূর্যের তীব্রতা $1{,}361~\mathrm{W\,m^{-2}}$ সূর্যের কতো কাছে গিয়ে মহাকাশযানটি সূর্যকে নিরীক্ষণ করতে পারবে?
+\bdoaaresult{$r_{\min}\simeq0.953\,\mathrm{AU}$.}
 
+\pr{Visible Binary Stars}{R}{2025}
+
+Telescopes may be great instruments, but they still have limits---we cannot observe two objects separately unless the angular distance between them is over a certain limit. This is known as angular resolution, and this limit is directly proportional to the wavelength of incoming light and inversely proportional to the diameter of the telescope's aperture.
+
+টেলিস্কোপ নিঃসন্দেহে চমৎকার এক ধরনের যন্ত্র, তবে এগুলোরও সীমাবদ্ধতা আছে-আমরা দুটি বস্তুকে আলাদাভাবে পর্যবেক্ষণ করতে পারবো না, যদি তাদের মধ্যকার কৌণিক দূরত্ব একটি নির্দিষ্ট সীমার নিচে থাকে। এই সীমাকে কৌণিক বিভেদ (angular resolution) বলা হয়, যা আসলে আগত আলোর তরঙ্গদৈর্ঘ্যের সাথে সমানুপাতিক এবং টেলিস্কোপের অ্যাপারচারের ব্যাসের সাথে ব্যস্তানুপাতিক।
+
+Suppose that you are observing a $10$-light-year-away binary system through a telescope with an aperture of $10~\mathrm{cm}$, and the wavelength of light entering the aperture is $5000~\mathring{\mathrm{A}}$. What is the minimum separation between the stars for which they will be distinguishable? Express your answer in AU. \m{5}
+
+ধরো, তুমি $10$ আলোকবর্ষ দূরে থাকা একটি যুগল নক্ষত্র ব্যবস্থা (binary system) পর্যবেক্ষণ করছো, যেখানে টেলিস্কোপের অ্যাপারচার $10~\mathrm{cm}$ এবং প্রবেশ করা আলোর তরঙ্গদৈর্ঘ্য $5000$ অ্যাংস্ট্রম। এখন প্রশ্ন হলো, এই দুই নক্ষত্রের মধ্যে ন্যূনতম কত দূরত্ব থাকলে আমরা তাদের আলাদাভাবে দেখতে পারবো? AU (Astronomical Unit) এককে তোমার উত্তর দাও।
+
+\begin{bdoaainfobox}
+You may need the following data and formulas (N.B.: To convert pro\-por\-tion\-al\-i\-ties into an equation, you need to multiply by a proportionality constant, which is $1.22$ for this case): $1~\mathring{\mathrm{A}}=10^{-10}~\mathrm{m}$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$, $1$ light year $=9.461\times10^{15}~\mathrm{m}$.
+
+এই সমস্যার সমাধানে নিচের তথ্য ও সূত্র দরকার হতে পারে (নোট: কোনো আনুপাতিক সম্পর্ককে সমীকরণে রূপান্তর করতে হলে, একটি আনুপাতিক ধ্রুবক দ্বারা গুণ করতে হবে, যা এই ক্ষেত্রে $1.22$): $1~\mathring{\mathrm{A}}=10^{-10}~\mathrm{m}$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$, $1$ আলোকবর্ষ $=9.461\times10^{15}~\mathrm{m}$।
+\end{bdoaainfobox}
+\bdoaaresult{$s_{\min}\simeq3.86\,\mathrm{AU}$.}
 
 \pr{Observing M13 with Faulty Equipment}{R}{2018}
 
@@ -1561,24 +1616,7 @@ M13-এর দূরত্ব $6.8~\mathrm{kpc}$। আন্তঃনাক্�
 	ত্রুটিপূর্ণ যন্ত্রে পর্যবেক্ষিত মান ব্যবহার করে গ্লোবুলার ক্লাস্টারটির পরম ঔজ্জ্বল্য $M$ (Absolute Magnitude) নির্ণয় কর।
 	
 \end{enumerate}
-
-
-\pr{Sun As a Cube}{R}{2022}
-Like everything in Minecraft game, an Astronomer started thinking what will happen if our Sun would have been a square of similar luminosity.\par
-একটি জ্যোতির্বিজ্ঞানী ভাবা শুরু করল, কি হত যদি মাইনক্রাফট গেমের মত আমাদের সূর্য আসলে বর্গাকার একটি একই দীপ্তির তারা হত?
-\begin{enumerate}[a.]
-	\item If the Sun was a cube, what would be its surface temperature? \m{5}\par
-	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সুর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
-	\item In what interval, does its magnitude lie as seen from the Earth? \m{4}\par
-	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
-	
-\begin{bdoaainfobox}
-\textbf{Hint:} The volume of the cubical Sun is unchanged.
-
-	\textbf{ইঙ্গিত:} ঘনক আকৃতির সূর্যের আয়তন আগের মতোই থাকবে।
-\end{bdoaainfobox}
-\end{enumerate}
-
+\bdoaaresult{a) $m_{\rm c}=+5.86$; b) $M=-8.31$ (uncorrected).}
 
 \pr{Large Telescope!}{R}{2018}
 
@@ -1606,7 +1644,7 @@ Meanwhile, Fahim proposes placing a large, opaque circular solar shield between 
 
 	ধরে নাও, আড়ালটি পৃথিবী থেকে সূর্যের দিকে $1.5\times10^6~\mathrm{km}$ দূরে স্থাপন করা হয়েছে। পৃথিবীর কেন্দ্র থেকে দেখা সূর্যের সম্পূর্ণ আপাত চাকতি ঢেকে দিতে আড়ালটির ন্যূনতম ব্যাস নির্ণয় করো। সূর্যের ব্যাসার্ধ $R_\odot=6.96\times10^5~\mathrm{km}$ এবং পৃথিবী-সূর্যের দূরত্ব $r_\Earth=1~\mathrm{AU}=1.496\times10^8~\mathrm{km}$ ধরো। পৃথিবীর সসীম ব্যাসার্ধ উপেক্ষা করো।
 	
-	\item Assuming diffraction-limited performance, calculate the minimum aperture diameter of Ishraque's telescope required to resolve the exoplanet and its host star at their maximum angular separation. Use the Rayleigh criterion below. Neglect the effects of stellar glare and instrumental noise. \m{4}
+	\item Assuming diffraction-limited performance, calculate the minimum aperture diameter of Ishraque's telescope required to resolve the exoplanet and its host star at their maximum angular separation. Use the Rayleigh criterion below. Neglect the effects of stellar glare and instrumental noise.
 
 	দূরবীনটির বিভেদন ক্ষমতা অপবর্তন দ্বারা সীমিত ধরে, গ্রহ ও তার মাতৃতারাকে তাদের সর্বাধিক কৌণিক ব্যবধানে পৃথকভাবে পর্যবেক্ষণ করতে ইশরাকের দূরবীনের মুখের ন্যূনতম ব্যাস নির্ণয় করো। নিচের র‍্যালের শর্ত ব্যবহার করো। তারার তীব্র আলো ও যন্ত্রজনিত নয়েজের প্রভাব উপেক্ষা করো।
 	\[
@@ -1614,7 +1652,24 @@ Meanwhile, Fahim proposes placing a large, opaque circular solar shield between 
 	\]
 	
 \end{enumerate}
+\bdoaaresult{a) Opaque shield; b) Sun--Earth $L_1$ (unstable); c) $D_{\rm shield}\simeq1.4\times10^4\,\mathrm{km}$; d) $D_{\rm tel}\simeq0.88\,\mathrm m$.}
 
+\pr{Sun As a Cube}{R}{2022}
+Like everything in Minecraft game, an Astronomer started thinking what will happen if our Sun would have been a square of similar luminosity.\par
+একটি জ্যোতির্বিজ্ঞানী ভাবা শুরু করল, কি হত যদি মাইনক্রাফট গেমের মত আমাদের সূর্য আসলে বর্গাকার একটি একই দীপ্তির তারা হত?
+\begin{enumerate}[a.]
+	\item If the Sun was a cube, what would be its surface temperature? \m{5}\par
+	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সুর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
+	\item In what interval, does its magnitude lie as seen from the Earth? \m{4}\par
+	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
+	
+\begin{bdoaainfobox}
+\textbf{Hint:} The volume of the cubical Sun is unchanged.
+
+	\textbf{ইঙ্গিত:} ঘনক আকৃতির সূর্যের আয়তন আগের মতোই থাকবে।
+\end{bdoaainfobox}
+\end{enumerate}
+\bdoaaresult{a) $T\simeq5.47\times10^3\,\mathrm K$; b) $-26.90\lesssim m\lesssim-26.30$ (uniform radiance, solar bolometric correction unchanged).}
 
 \pr{Van Gogh}{R}{2025}
 
@@ -1659,24 +1714,7 @@ Use the following values: radius of the Sun $R_\odot\approx6.955\times10^8~\math
 	তারার ঔজ্জ্বল্য নির্ণয় করো এবং বলো এটি দৃশ্যমান হবে কি না। (নাকি এটি আদৌ তারকা নয়?)
 
 \end{enumerate}
-
-
-\pr{Visible Binary Stars}{R}{2025}
-
-Telescopes may be great instruments, but they still have limits---we cannot observe two objects separately unless the angular distance between them is over a certain limit. This is known as angular resolution, and this limit is directly proportional to the wavelength of incoming light and inversely proportional to the diameter of the telescope's aperture.
-
-টেলিস্কোপ নিঃসন্দেহে চমৎকার এক ধরনের যন্ত্র, তবে এগুলোরও সীমাবদ্ধতা আছে-আমরা দুটি বস্তুকে আলাদাভাবে পর্যবেক্ষণ করতে পারবো না, যদি তাদের মধ্যকার কৌণিক দূরত্ব একটি নির্দিষ্ট সীমার নিচে থাকে। এই সীমাকে কৌণিক বিভেদ (angular resolution) বলা হয়, যা আসলে আগত আলোর তরঙ্গদৈর্ঘ্যের সাথে সমানুপাতিক এবং টেলিস্কোপের অ্যাপারচারের ব্যাসের সাথে ব্যস্তানুপাতিক।
-
-Suppose that you are observing a $10$-light-year-away binary system through a telescope with an aperture of $10~\mathrm{cm}$, and the wavelength of light entering the aperture is $5000~\mathring{\mathrm{A}}$. What is the minimum separation between the stars for which they will be distinguishable? Express your answer in AU.
-
-ধরো, তুমি $10$ আলোকবর্ষ দূরে থাকা একটি যুগল নক্ষত্র ব্যবস্থা (binary system) পর্যবেক্ষণ করছো, যেখানে টেলিস্কোপের অ্যাপারচার $10~\mathrm{cm}$ এবং প্রবেশ করা আলোর তরঙ্গদৈর্ঘ্য $5000$ অ্যাংস্ট্রম। এখন প্রশ্ন হলো, এই দুই নক্ষত্রের মধ্যে ন্যূনতম কত দূরত্ব থাকলে আমরা তাদের আলাদাভাবে দেখতে পারবো? AU (Astronomical Unit) এককে তোমার উত্তর দাও।
-
-\begin{bdoaainfobox}
-You may need the following data and formulas (N.B.: To convert pro\-por\-tion\-al\-i\-ties into an equation, you need to multiply by a proportionality constant, which is $1.22$ for this case): $1~\mathring{\mathrm{A}}=10^{-10}~\mathrm{m}$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$, $1$ light year $=9.461\times10^{15}~\mathrm{m}$.
-
-এই সমস্যার সমাধানে নিচের তথ্য ও সূত্র দরকার হতে পারে (নোট: কোনো আনুপাতিক সম্পর্ককে সমীকরণে রূপান্তর করতে হলে, একটি আনুপাতিক ধ্রুবক দ্বারা গুণ করতে হবে, যা এই ক্ষেত্রে $1.22$): $1~\mathring{\mathrm{A}}=10^{-10}~\mathrm{m}$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$, $1$ আলোকবর্ষ $=9.461\times10^{15}~\mathrm{m}$।
-\end{bdoaainfobox}
-
+\bdoaaresult{a) $T\simeq5.8\times10^3\,\mathrm K$; b) $F_{\rm surf}\simeq6.4\times10^7\,\mathrm{W\,m^{-2}}$, $F_{\rm obs}\simeq4.19\times10^{-3}/x^2\,\mathrm{W\,m^{-2}}$; c) $m\simeq-12.96+5\log_{10}x$ (solar zero point), visible; $x=d_{\Earth\Venus}/\mathrm{AU}$ unspecified.}
 
 % Keep the gaps around charts and display equations close to their natural size.
 \raggedbottom
@@ -1708,13 +1746,13 @@ An ant is observing the night sky on its way home. A nearby mango tree is $10~\m
 	\]
 
 \end{enumerate}
-
+\bdoaaresult{a) $1.5$ layers on average; b) $m\simeq-11.0$.}
 
 \input{national_2021/armans_digital_observation.tex}
-
+\bdoaaresult{a) $\alpha_M<\alpha_C<\alpha_A$, $\delta_C>\delta_M>\delta_A$ (declination zero point unspecified); b) $\mu_M-\mu_A=10\log_{10}(\lambda_M/\lambda_A)$; c) $v_r\simeq+1.8\times10^3\,\mathrm{km\,s^{-1}}$, redshift.}
 
 \input{national_2024/despawning_moonlight.tex}
-
+\bdoaaresult{a) Diverging; b) $D_{\min}\simeq4.87\times10^3\,\mathrm{km}$; c) $f\simeq-3.26\times10^4\,\mathrm{km}$.}
 
 \pr{Supernova}{R}{2019}
 
@@ -1741,14 +1779,16 @@ In 1993, the famous Crab Nebula had an angular radius of $3~\mathrm{arcmin}$. Th
 	পৃথিবী গ্যালাক্সির সীমানা থেকে যথেষ্ট দূরে অবস্থিত হলে, পৃথিবীর $10^{10}$ বছরের জীবনকালে পৃথিবী থেকে $10~\mathrm{pc}$ দূরত্বের মধ্যে অন্তত একটি সুপারনোভা সংঘটিত হওয়ার সম্ভাবনা কত?
 	
 \end{enumerate}
-
+\bdoaaresult{a) $d\simeq1.3\,\mathrm{kpc}$; b) $m_{\rm peak}\simeq-7.4$; c) $P(N\geq1)\simeq86\%$ (Poisson).}
 
 \input{national_2022/earthshine.tex}
+\bdoaaresult{a) $\phi=(1+\cos\psi)/2$; b) $\phi_\Earth=1-\phi_{\leftmoon}$; c) $E_{\rm es}=S_\odot A_\Earth A_{\leftmoon}(R_\Earth R_{\leftmoon}/d^2)^2(1-\phi_{\leftmoon})\simeq3.4\times10^{-7}(1-\phi_{\leftmoon})\,\mathrm{W\,m^{-2}}$; d) $\psi=90^\circ$.}
 
 \input{national_2022/globular_cluster.tex}
+\bdoaaresult{a) $7.3\times10^{16}\,\mathrm{km}$; b) $N\simeq4.1\times10^4$; c) $v_{\rm esc}\simeq15\,\mathrm{km\,s^{-1}}$; d) $D\simeq11\,\mathrm{cm}$; e) $\mu_{\rm cl}=17.16$, $\mu_{\rm cl+sky}=17.08\,\mathrm{mag\,arcsec^{-2}}$.}
 
 \input{national_2021/conicalbeeminator.tex}
-
+\bdoaaresult{a) $F=L/(4\pi d^2)$, $T_0=[(1-A_b)F\sin\beta/(\pi\varepsilon\sigma)]^{1/4}$; b) $\mathrm dA=4s\rho\,|\mathrm d\phi|$, $\mathrm dA_{\rm proj}=(\sin\beta/\pi)\,\mathrm dA$; c) $T(\phi)=T_0$, no unique minimum; d) horizontal line at $182\,\mathrm K$.}
 
 \pr{Stellar Parameters of Dschubba}{R}{2022}
 
@@ -1784,7 +1824,7 @@ Now suppose Dschubba is moving directly towards Earth at a constant speed. Its o
 	পাঁচ বছরের ব্যবধানে তারাটির আপাত বোলোমেট্রিক ঔজ্জ্বল্য মানের পরিবর্তন নির্ণয় কর।
 	
 \end{enumerate}
-
+\bdoaaresult{a) $\lambda_{\max}\simeq103.5\,\mathrm{nm}$, $L\simeq1.19\times10^{31}\,\mathrm W\simeq3.11\times10^4\,\mathrm L_\odot$; b) $m_{\rm bol}=-1.01$, $M_{\rm bol}=-6.49$, $m-M=5.48$; c) $\Delta m\simeq-1.086\,\Delta f/f$; d) $\Delta m\simeq-0.0046\,\mathrm{mag}$ (five years of source motion).}
 
 \begingroup
 \setlength{\parskip}{1.5pt}
@@ -1794,12 +1834,16 @@ Now suppose Dschubba is moving directly towards Earth at a constant speed. Its o
 \setlength{\abovecaptionskip}{3pt}
 \setlength{\belowcaptionskip}{2pt}
 \input{national_2026/stellar_imaging.tex}
+\bdoaaresult{a) Centroid $(18^{\rm h}56^{\rm m}35.35^{\rm s},+35^\circ27'32.65'')$; b) $0.04584''$ per pixel, $\simeq3.24\times10^3$ pixels; c) AB face-on, CD edge-on; d) $P_{AB}=200/j\,\mathrm{yr}$, $P_{CD}=200/k\,\mathrm{yr}$, $j,k$ independent positive odd integers; e) $M_A=M_B\simeq0.117j^2\,\mathrm M_\odot$, $M_C=M_D\simeq0.325k^2\,\mathrm M_\odot$.}
+
 \endgroup
 
 
 \begingroup
 \linespread{0.97}\selectfont
 \input{national_2021/data_analysis.tex}
+\bdoaaresult{a) $(65.2\pm1.3)\,\mathrm{ly}$; b) $5.4\,\mathrm d$; c) $a=-2.847$, $b=-1.275$, $M_V=-3.36$; d) $(310\pm15)\,\mathrm{ly}$; e) $16.3\sigma$ discrepancy, inconsistent with quoted errors; possible nonmembership.}
+
 \par\endgroup
 
 \clearpage

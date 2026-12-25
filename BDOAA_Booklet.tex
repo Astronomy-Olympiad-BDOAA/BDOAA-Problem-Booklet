@@ -942,7 +942,48 @@ The Golden Gate Bridge, possibly the most photographed bridge in the World, span
 \begin{figure}[H]
 	\vspace{-0.3cm}
 	\centering
-	\includegraphics[width=0.95\linewidth]{bdoaa20_r_01}
+	\begin{tikzpicture}[scale=1.02,x=1mm,y=1mm,font=\small,>=stealth,line join=round,
+    cable/.style={draw=black!68,line width=.48pt},
+    steel/.style={draw=red!72!black},
+    measure/.style={thin,densely dashed,black!80}]
+  % The tower axes are radii of the same circle, exaggerated for clarity.
+  \pgfmathsetmacro{\rise}{230*(1-sqrt(.99))}
+  \pgfmathsetmacro{\topY}{26*sqrt(.99)}
+  \pgfmathsetmacro{\sag}{(\topY-16)/(25.6*25.6)}
+  \begin{scope}
+    \clip (-54,-10) rectangle (54,33);
+    \fill[cyan!12!white] (0,\rise) arc (90:104:230mm)
+      --(-56,-10)--(56,-10)--(55.642,-5.68) arc (76:90:230mm)--cycle;
+    \draw[bdoaaNavy!80] (0,\rise) arc (90:104:230mm)
+                         (0,\rise) arc (90:76:230mm);
+    \draw[cable] plot[domain=-25.6:25.6,samples=45] (\x,{16+\sag*\x*\x});
+    \foreach \xx in {-24,-21,...,24}
+      \draw[black!42,line width=.23pt] (\xx,{12-.0021*\xx*\xx})--(\xx,{16+\sag*\xx*\xx});
+    \foreach \side in {-1,1}{
+      \begin{scope}[xscale=\side]
+        \draw[cable] (25.6,\topY) .. controls (30,14) and (40,9) .. (51,6.54);
+        \foreach \u in {.15,.3,.45,.6,.75,.9}{
+          \pgfmathsetmacro{\xx}{25.6*(1-\u)^3+90*(1-\u)^2*\u+120*(1-\u)*\u^2+51*\u^3}
+          \pgfmathsetmacro{\yy}{\topY*(1-\u)^3+42*(1-\u)^2*\u+27*(1-\u)*\u^2+6.54*\u^3}
+          \draw[black!42,line width=.23pt] (\xx,\yy)--(\xx,{12-.0021*\xx*\xx});
+        }
+        \draw[steel,line width=1.05pt] plot[domain=0:52] (\x,{12-.0021*\x*\x});
+        \draw[steel,line width=.35pt] plot[domain=0:52] (\x,{11.25-.0021*\x*\x});
+        \draw[draw=brown!80!black,fill=orange!65!brown!80]
+          (54,8.5)--(51,7.4)--(48,6.6)--(45,4.5)--(43,1.5)--(40,-.4)
+          --(39,-2.18)--(45,-4.2)--(49,-5.6)--(54,-6.3)--cycle;
+        \draw[black!85,line width=3.4pt] (23,0)--(25.6,\topY);
+        \draw[steel,line width=2.65pt] (23,0)--(25.6,\topY);
+      \end{scope}
+    }
+  \end{scope}
+  \foreach \rad/\yy/\lab in {230/.95/{\ell},256/27.1/{\ell+x}}{
+    \draw[measure] (0,{\yy+\rad*(1-sqrt(.99))}) arc (90:95.739:\rad mm)
+                   (0,{\yy+\rad*(1-sqrt(.99))}) arc (90:84.261:\rad mm);
+    \node[above,inner sep=1pt] at (0,{\yy+\rad*(1-sqrt(.99))}) {$\lab$};
+  }
+  \draw[<->] (25.7,-.27)--(28.3,{\topY-.27}) node[pos=.23,right] {$t$};
+\end{tikzpicture}
 \end{figure} 
 
 \begin{enumerate}[a.]

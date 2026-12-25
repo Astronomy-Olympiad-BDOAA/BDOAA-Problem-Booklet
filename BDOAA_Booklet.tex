@@ -660,7 +660,7 @@ The latitude and longitude of Dhaka are $23.8041^\circ$~N, $90.4152^\circ$~E, an
 
 \pr{How Far is Jupiter?}{R}{2025}
 
-In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? Show the equation you use, substitute the given values, and express your answer in AU. \m{1+1+1}
+In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? Show your equation and calculation. Give your answer in AU. \m{1+1+1}
 
 জ্যোতির্বিজ্ঞানে, কৌণিক আকার বলতে কোনো বস্তুর ব্যাস যে পরিমাণ কোণ জুড়ে থাকে -- তাকে বোঝায়। রাতের আকাশে বৃহস্পতি গ্রহ প্রায় $\theta_\Jupiter=40''$ কোণ জুড়ে থাকে। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে, আমাদের থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, প্রদত্ত মানগুলো বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বিদ্যা এককে (AU) প্রকাশ করো।
 
@@ -1104,9 +1104,7 @@ During a rare cosmic alignment, Venus, Earth, and Mars were on a straight line i
 
 একটি দুর্লভ মহাজাগতিক ঘটনার সময় শুক্র, পৃথিবী এবং মঙ্গল তাদের কক্ষপথে একই সরলরেখায় ছিল। $68.5$ দিন পরে পৃথিবী থেকে শুক্রকে সর্বোচ্চ দ্রাঘনে (কৌণিক দূরত্বে) দেখা গেল। সেই সময় পৃথিবী থেকে পর্যবেক্ষণ করলে শুক্র ও মঙ্গলের মধ্যবর্তী কোণ কত, তা নির্ণয় করো।
 
-Sun--Venus distance $r_\Venus=107\times10^9~\mathrm{m}$, Sun--Earth distance $r_\Earth=150\times10^9~\mathrm{m}$, Sun--Mars distance $r_\Mars=228\times10^9~\mathrm{m}$.
-
-সূর্য-শুক্র দূরত্ব $r_\Venus=107\times10^9~\mathrm{m}$, সূর্য-পৃথিবী দূরত্ব $r_\Earth=150\times10^9~\mathrm{m}$, সূর্য-মঙ্গল দূরত্ব $r_\Mars=228\times10^9~\mathrm{m}$।
+\noindent\makebox[\linewidth]{\small $r_\Venus=107\times10^9\,\mathrm{m},\quad r_\Earth=150\times10^9\,\mathrm{m},\quad r_\Mars=228\times10^9\,\mathrm{m}.$}
 
 \clearpage
 
@@ -1702,7 +1700,11 @@ Now suppose Dschubba is moving directly towards Earth at a constant speed. Its o
 \end{enumerate}
 
 
+\begingroup
+\setlength{\parskip}{1.5pt}
+\setlength{\intextsep}{5pt}
 \input{national_2026/stellar_imaging.tex}
+\endgroup
 
 
 \input{national_2021/data_analysis.tex}
@@ -2181,116 +2183,47 @@ Use the following value: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$.
 
 \pr{Great Opposition}{R}{2018}
 
-\begin{wrapfigure}{r}{0.49\textwidth}
-	\centering
-	\vspace{-1.2em}
-	
-	\begin{tikzpicture}[
-		scale=0.43,
-		orbit/.style={
-			draw=black!75,
-			dashed,
-			dash pattern=on 6pt off 4pt,
-			line width=0.7pt
-		}
-		]
-		
-		% ======================================
-		% PANEL A — INITIAL CONFIGURATION
-		% ======================================
-		
-		\begin{scope}[shift={(0,0)}]
-			
-			% Circular orbits
-			\draw[orbit] (0,0) circle (1.0);
-			\draw[orbit] (0,0) circle (2.2);
-			
-			% Central star
-			\shade[
-			ball color=yellow!85!orange
-			] (0,0) circle (0.17);
-			
-			% Inner planet Y
-			\shade[
-			ball color=green!65!black
-			] (1.0,0) circle (0.20);
-			
-			\node[font=\large] at (1.47,0.02) {Y};
-			
-			% Outer planet X
-			\shade[
-			ball color=red!65!orange
-			] (2.2,0) circle (0.20);
-			
-			\node[font=\large] at (2.68,0.02) {X};
-			
-			% Baseline
-			\draw[
-			color=olive!30,
-			line width=1pt
-			] (-2.2,-2.7) -- (2.8,-2.7);
-			
-			% Panel label
-			\node[
-			fill=olive!50,
-			text=white,
-			rounded corners=2pt,
-			font=\bfseries\large,
-			inner sep=2pt
-			] at (-1.45,-2.7) {a};
-			
-		\end{scope}
-		
-		% ======================================
-		% PANEL B — AFTER SEVEN YEARS
-		% ======================================
-		
-		\begin{scope}[shift={(6.2,0)}]
-			
-			% Circular orbits
-			\draw[orbit] (0,0) circle (1.0);
-			\draw[orbit] (0,0) circle (2.2);
-			
-			% Central star
-			\shade[
-			ball color=yellow!85!orange
-			] (0,0) circle (0.17);
-			
-			% Planet Y is intentionally omitted.
-			% Students must determine its position.
-			
-			% Outer planet X after 90 degrees
-			\shade[
-			ball color=red!65!orange
-			] (0,2.2) circle (0.20);
-			
-			\node[font=\large] at (0,2.70) {X};
-			
-			% Baseline
-			\draw[
-			color=olive!30,
-			line width=1pt
-			] (-2.2,-2.7) -- (2.2,-2.7);
-			
-			% Panel label
-			\node[
-			fill=olive!50,
-			text=white,
-			rounded corners=2pt,
-			font=\bfseries\large,
-			inner sep=2pt
-			] at (-1.65,-2.7) {b};
-			
-		\end{scope}
-		
-	\end{tikzpicture}
-	
-	\vspace{-0.8em}
-\end{wrapfigure}
-
 Two planets, X and Y, revolve counterclockwise around a star in circular orbits. The ratio of their orbital radii is $r_Y:r_X=1:5$. Initially, both planets are aligned with the star, as shown in Figure~$a$. Exactly $7$ years later, planet X has completed one-quarter of its orbit and reaches the position shown in Figure~$b$. Using Kepler's third law, $P^2\propto r^3$, determine the angular position of planet Y at that time, measured counterclockwise from its initial position. Indicate its position in Figure~$b$. \m{5}
 
 দুটি গ্রহ X এবং Y বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীতে একটি তারাকে কেন্দ্র করে আবর্তন করে। তাদের কক্ষপথের ব্যাসার্ধের অনুপাত $r_Y:r_X=1:5$। প্রাথমিকভাবে গ্রহ দুটি ও তারাটি চিত্র $a$-এর ন্যায় একই সরলরেখায় অবস্থান করছিল। ঠিক $7$ বছর পর X গ্রহটি তার কক্ষপথের এক-চতুর্থাংশ অতিক্রম করে চিত্র $b$-এর অবস্থানে পৌঁছায়। কেপলারের তৃতীয় সূত্র $P^2\propto r^3$ ব্যবহার করে এই সময়ে Y গ্রহটির প্রাথমিক অবস্থান থেকে ঘড়ির কাঁটার বিপরীতে কৌণিক অবস্থান নির্ণয় করো। চিত্র $b$-তে গ্রহটির অবস্থান চিহ্নিত করো।
+
+% Draw both panels at identical scale, with r_Y:r_X = 1:5.
+% Keep the inner orbit blank in (b) for the student's construction.
+\begin{center}
+\begin{tikzpicture}[
+  x=1mm,y=1mm,>=latex,line cap=round,
+  outerpath/.style={draw=bdoaaNavy!80,line width=.65pt},
+  innerpath/.style={draw=teal!75!black,line width=.6pt},
+  guide/.style={draw=bdoaaNavy!55,dash pattern=on 2pt off 1.5pt,line width=.45pt},
+  planetX/.style={draw=bdoaaBurgundy,fill=covermain,line width=.45pt},
+  font=\footnotesize]
+  \foreach \offset in {0,56}{
+    \begin{scope}[xshift=\offset mm]
+      \draw[outerpath] (0,0) circle[radius=21mm];
+      \draw[innerpath] (0,0) circle[radius=4.2mm];
+      \draw[guide] (0,0)--(21,0);
+      \draw[outerpath,->,line width=1pt] (200:21mm) arc[start angle=200,end angle=226,radius=21mm];
+      \filldraw[fill=coveraccent,draw=orange!80!black,line width=.45pt] (0,0) circle[radius=1.3mm];
+      \fill[orange!65!black] (0,0) circle[radius=.32mm];
+    \end{scope}
+  }
+  \filldraw[planetX] (21,0) circle[radius=1.15mm];
+  \node[right=1.1mm,text=bdoaaBurgundy] at (21,0) {$X$};
+  \filldraw[fill=teal!80!black,draw=teal!60!black] (4.2,0) circle[radius=.92mm];
+  \draw[teal!65!black,line width=.45pt] (4.9,1)--(8.2,6);
+  \node[above,text=teal!60!black] at (8.2,5.7) {$Y$};
+  \begin{scope}[xshift=56mm]
+    \draw[guide] (0,1.5)--(0,21);
+    \draw[->,bdoaaBurgundy,line width=.75pt] (12,0) arc[start angle=0,end angle=90,radius=12mm];
+    \node[text=bdoaaBurgundy] at (5.5,5.5) {$90^\circ$};
+    \filldraw[planetX] (0,21) circle[radius=1.15mm];
+    \node[right=1.1mm,text=bdoaaBurgundy,fill=white,inner sep=1pt] at (1,22.5) {$X$};
+  \end{scope}
+  \draw[bdoaaNavy!20] (28,-20)--(28,21);
+  \node[text=bdoaaNavy] at (0,-25) {\textbf{(a)}\enspace $t=0$};
+  \node[text=bdoaaNavy] at (56,-25) {\textbf{(b)}\enspace $t=7\,\mathrm{yr}$};
+\end{tikzpicture}
+\end{center}
 
 
 \pr{Orbital Period}{R}{2025}
@@ -2345,34 +2278,6 @@ P_{\mathrm{syn}}=nP_1.
 A main-belt asteroid of mass $M_A=10^{18}~\mathrm{g}$ and radius $R_A=6\times10^5~\mathrm{cm}$ initially follows a circular orbit of radius $3~\mathrm{AU}$ around the Sun. A collision changes its orbit to an ellipse contained within the original circle. Its new perihelion distance is $1~\mathrm{AU}$.
 
 মূল গ্রহাণুবলয়ের একটি গ্রহাণুর ভর $M_A=10^{18}~\mathrm{g}$ এবং ব্যাসার্ধ $R_A=6\times10^5~\mathrm{cm}$। প্রথমে এটি সূর্যের চারদিকে $3~\mathrm{AU}$ ব্যাসার্ধের একটি বৃত্তাকার কক্ষপথে ঘুরছিল। একটি সংঘর্ষের ফলে এর কক্ষপথটি আগের বৃত্তের ভেতরে অবস্থিত একটি উপবৃত্তে পরিণত হয়। নতুন কক্ষপথে গ্রহাণুটির অনুসূর দূরত্ব $1~\mathrm{AU}$।
-
-% The Sun is a focus. The two asteroid orbits touch at the collision.
-\begin{center}
-\begin{tikzpicture}[x=7.1mm,y=7.1mm,font=\footnotesize,line cap=round]
-  \definecolor{earthblue}{HTML}{117581}
-  \fill[bdoaaNavy!3] (0,0) circle[radius=21.3mm];
-  \draw[bdoaaNavy,dashed,line width=.65pt] (0,0) circle[radius=21.3mm];
-  \draw[earthblue,line width=.8pt] (0,0) circle[radius=7.1mm];
-  \draw[bdoaaBurgundy,line width=1pt] (-1,0) ellipse[x radius=14.2mm,y radius=12.298mm];
-  \draw[gray!65,densely dotted] (-3,0)--(1,0);
-  \filldraw[draw=orange!80!black,fill=coveraccent] (0,0) circle[radius=1.5mm];
-  \node[below=1.1mm] at (0,0) {$\odot$};
-  \foreach \x/\letter in {-3/A,1/P}{
-    \fill[bdoaaBurgundy] (\x,0) circle[radius=1mm];
-    \node[above right=0.4mm,inner sep=1pt] at (\x,0) {$\letter$};
-  }
-  \draw[bdoaaNavy,dashed,line width=.65pt] (3.65,1.85)--(4.7,1.85);
-  \draw[bdoaaBurgundy,line width=1pt] (3.65,1.05)--(4.7,1.05);
-  \draw[earthblue,line width=.8pt] (3.65,.25)--(4.7,.25);
-  \node[anchor=west] at (4.8,1.85) {Original orbit};
-  \node[anchor=west] at (4.8,1.05) {New orbit};
-  \node[anchor=west] at (4.8,.25) {Earth's orbit};
-  \node at (4.17,-.92) {$A$};
-  \node[anchor=west] at (4.8,-.92) {Collision};
-  \node at (4.17,-1.72) {$P$};
-  \node[anchor=west] at (4.8,-1.72) {Perihelion};
-\end{tikzpicture}
-\end{center}
 
 \begin{enumerate}[a.]
   \item What are the semi-major axis (in AU) and eccentricity of the new orbit?

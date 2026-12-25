@@ -140,11 +140,8 @@ footskip=8mm
 	Bangladesh Olympiad on Astronomy and Astrophysics%
 }
 
-\newcommand{\CoverOrgText}{%
-	Bangladesh Olympiad\\
-	on Astronomy and\\
-	Astrophysics Committee%
-}
+\newcommand{\AcademicTeamLink}{\href{https://bdoaa.bd/en/people/}{BDOAA Academic Team}}
+\newcommand{\CoverOrgText}{\AcademicTeamLink}
 
 \newcommand{\CoverPlaceYear}{Bangladesh, 2026}
 
@@ -237,7 +234,8 @@ footskip=8mm
 
 % PoTD-inspired compact editorial heading; no loose rule or vertical bar.
 \newcommand{\pr}[3]{%
-  \par\Needspace{4\baselineskip}%
+  % Reserve room for the title, spacing and at least four lines of text.
+  \par\Needspace{7\baselineskip}%
   \addvspace{1.0em}%
   \refstepcounter{bdoaaproblem}%
   \phantomsection%
@@ -288,7 +286,7 @@ footskip=8mm
 	% Do not create PDF page anchors until the main numbered text.
 	\pagenumbering{gobble}
 	\pagestyle{empty}
-	\hypersetup{pageanchor=false}
+	\hypersetup{pageanchor=false,hidelinks}
 	
 	% ==========================================
 	% PAGE 1 — TIKZ FRONT COVER
@@ -477,7 +475,7 @@ footskip=8mm
 		\vspace{0.1cm}
 		
 		{\large
-			BDOAA Academic Team
+			\AcademicTeamLink
 			\par}
 		
 		
@@ -509,7 +507,7 @@ footskip=8mm
 		\vspace{0.35cm}
 		
 		\textbf{Compilation and editing}\\
-		Fahim Rajit Hossain Shwadhin, Sheikh Hasin Abrar Alvi, Tasdik Ahmed\\
+		\href{https://rajit13.github.io/}{\textcolor{bdoaaNavy}{Fahim Rajit Hossain Shwadhin}}, Sheikh Hasin Abrar Alvi, Tasdik Ahmed\\
 		Names to be Added
 		
 		\vspace{0.35cm}
@@ -534,15 +532,14 @@ footskip=8mm
 		
 		\vspace{0.35cm}
 		
-		\textbf{Repository}
-		
-		{\footnotesize
-			\url{https://github.com/Astronomy-Olympiad-BDOAA/BDOAA-Problem-Booklet}
-			\par}
-		
-		\vspace{0.35cm}
-		
-		This publication is not for sale.
+		\textbf{Repository}\par
+        {\footnotesize
+            \url{https://github.com/Astronomy-Olympiad-BDOAA/BDOAA-Problem-Booklet}\par}
+        \smallskip
+        \noindent\href{https://github.com/Astronomy-Olympiad-BDOAA/BDOAA-Problem-Booklet}{\includegraphics[width=25mm]{images/qr-repository.pdf}}\par
+        \vspace{0.35cm}
+
+        This publication is not for sale.
 		
 	\end{flushleft}
 	
@@ -661,6 +658,13 @@ The latitude and longitude of Dhaka are $23.8041^\circ$~N, $90.4152^\circ$~E, an
 ঢাকার অক্ষাংশ এবং দ্রাঘিমা যথাক্রমে $23.8041^\circ$~N, $90.4152^\circ$~E এবং সিডনির অক্ষাংশ এবং দ্রাঘিমা যথাক্রমে $33.8688^\circ$~S, $151.2093^\circ$~E। নিকটতম পূর্ণ ঘণ্টায় ঢাকা এবং সিডনির সময়ের পার্থক্য কত? উদাহরণস্বরূপ, যদি তুমি সময়ের পার্থক্য পাও $\Delta t\leq2.5$ ঘণ্টা, তাহলে তোমার উত্তর হবে $2$; আর যদি $\Delta t>2.5$ ঘণ্টা হয়, তাহলে তোমার উত্তর হবে $3$।
 
 
+\pr{How Far is Jupiter?}{R}{2025}
+
+In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? Show the equation you use, substitute the given values, and express your answer in AU. \m{1+1+1}
+
+জ্যোতির্বিজ্ঞানে, কৌণিক আকার বলতে কোনো বস্তুর ব্যাস যে পরিমাণ কোণ জুড়ে থাকে -- তাকে বোঝায়। রাতের আকাশে বৃহস্পতি গ্রহ প্রায় $\theta_\Jupiter=40''$ কোণ জুড়ে থাকে। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে, আমাদের থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, প্রদত্ত মানগুলো বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বিদ্যা এককে (AU) প্রকাশ করো।
+
+
 \pr{Moon at Arm's Length}{R}{2024}
 
 You're having a bonfire on a tranquil night with a full moon in the sky for company. You hold up your scale at arm's length ($\approx55~\mathrm{cm}$) and see that the diameter of the moon on the scale is $0.5~\mathrm{cm}$. If the actual diameter of the moon is $3500~\mathrm{km}$, what is the distance to the moon? \m{5}
@@ -673,13 +677,6 @@ You're having a bonfire on a tranquil night with a full moon in the sky for comp
 Draw the setup of the Sun, Earth, and Moon for a total solar eclipse and mark the umbra and penumbra regions correctly. \m{5}
 
 পূর্ণগ্রাস সূর্যগ্রহণের জন্য সূর্য, পৃথিবী এবং চাঁদের অবস্থানের জ্যামিতি আঁকো এবং প্রচ্ছায়া ও উপচ্ছায়া অঞ্চলগুলো সঠিকভাবে চিহ্নিত করো।
-
-
-\pr{How Far is Jupiter?}{R}{2025}
-
-In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? (Give your answer in AU.)
-
-জ্যোতির্বিজ্ঞানে, কৌণিক আকার বলতে কোনো বস্তুর ব্যাস যে পরিমাণ কোণ জুড়ে থাকে -- তাকে বোঝায়। রাতের আকাশে বৃহস্পতি গ্রহ প্রায় $\theta_\Jupiter=40''$ কোণ জুড়ে থাকে। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে, আমাদের থেকে এর দূরত্ব কত? (AU এককে উত্তর দাও।)
 
 
 \pr{Elliptical Mirror}{R}{2025}
@@ -853,6 +850,13 @@ Two reconnaissance ships, X and Y, patrol parallel routes across the oceans. Shi
 Find the speed of ship Y in knots (nautical miles per hour) needed to maintain this alignment.
 
 এই সারিবদ্ধতা বজায় রাখতে জাহাজ Y-এর দ্রুতি কত নট (নটিক্যাল মাইল প্রতি ঘণ্টা) হতে হবে, তা নির্ণয় করো।
+
+
+\pr{Hermean Days of Mercury}{R}{2024}
+
+Mercury rotates around its axis every $P_\Mercury=58.65$ Earth days, and completes a revolution around the Sun every $T_\Mercury=87.97$ Earth days. What is the fraction of the Mercurian (Hermean) year passed in two Mercurian (Hermean) days? \m{5}
+
+বুধ গ্রহ নিজের অক্ষের চারিদিকে প্রতি $P_\Mercury=58.65$ পার্থিব দিনে একবার ঘূর্ণন সম্পন্ন করে এবং সূর্যের চারিদিকে একবার আবর্তন সম্পন্ন করতে $T_\Mercury=87.97$ পার্থিব দিন সময় নেয়। তাহলে বুধের (হার্মিয়ান, Hermean) $2$ দিনে বুধের (হার্মিয়ান) বছরের কত অংশ পার হবে?
 
 
 \pr{Saturn and Jupiter}{R}{2023}
@@ -1036,13 +1040,6 @@ Mars and Earth revolve around the Sun at distances of $a_\Mars=1.5~\mathrm{AU}$ 
 \input{national_2023/moon_mercury.tex}
 
 \input{national_2022/lunar_eclipse.tex}
-
-\pr{Hermean Days of Mercury}{R}{2024}
-
-Mercury rotates around its axis every $P_\Mercury=58.65$ Earth days, and completes a revolution around the Sun every $T_\Mercury=87.97$ Earth days. What is the fraction of the Mercurian (Hermean) year passed in two Mercurian (Hermean) days?
-
-বুধ গ্রহ নিজের অক্ষের চারিদিকে প্রতি $P_\Mercury=58.65$ পার্থিব দিনে একবার ঘূর্ণন সম্পন্ন করে এবং সূর্যের চারিদিকে একবার আবর্তন সম্পন্ন করতে $T_\Mercury=87.97$ পার্থিব দিন সময় নেয়। তাহলে বুধের (হার্মিয়ান, Hermean) $2$ দিনে বুধের (হার্মিয়ান) বছরের কত অংশ পার হবে?
-
 
 \pr{Guest planet}{R}{2024}
 
@@ -2333,19 +2330,62 @@ Suppose that you divide the area covered by the elliptical orbit of a planet int
 ধরো, একটি গ্রহের উপবৃত্তাকার কক্ষপথকে তুমি A, B, C এই তিনটি ভাগে ভাগ করেছ। A মোট ক্ষেত্রফলের অর্ধেক, B এবং C যথাক্রমে $30$ ও $20$ শতাংশ। যদি গ্রহটির পর্যায়কাল $100$ দিন হয়, তবে C অংশের মধ্য দিয়ে যেতে গ্রহটির কত সময় লাগবে?
 
 
+\pr{Orbital Resonance}{R}{2023}
+
+Two particles orbit a central body with sidereal periods $P_1<P_2$. Their orbits are in resonance when their synodic period satisfies the relation below for an integer $n$. For the Ganymede--Europa and Europa--Io pairs, $n=2$ in both cases. Find the ratio of the three sidereal periods. \m{5}
+
+দুটি কণা একটি কেন্দ্রীয় বস্তুকে প্রদক্ষিণ করছে। তাদের নাক্ষত্রিক আবর্তনকাল $P_1$ ও $P_2$, যেখানে $P_1<P_2$। কোনো পূর্ণসংখ্যা $n$-এর জন্য যুতিকাল নিচের সম্পর্কটি মেনে চললে কক্ষপথ দুটি অনুরণনে থাকে। গ্যানিমিড ও ইউরোপা এবং ইউরোপা ও আইও, উভয় জোড়ার জন্যই $n=2$। তিনটি উপগ্রহের নাক্ষত্রিক আবর্তনকালের অনুপাত নির্ণয় করো।
+\[
+P_{\mathrm{syn}}=nP_1.
+\]
+
+
 \pr{Asteroid Belt}{R}{2022}
 
-A main-belt asteroid with mass $M_A = 10^{18}$ g and radius $R_A = 6\times 10^5$ cm initially lies in a circular orbit
-with radius $r = 3$ AU. It suffers a collision that suddenly and drastically changes its orbit; afterwards, its elliptical orbit is completely enclosed by its old one, and its perihelion distance is 1 AU.\par
-একটি গ্রহাণুর ভর $M_A = 10^{18}$ g এবং ব্যাসার্ধ $R_A = 6\times 10^5$ cm যা আপাতত বৃত্তাকার কক্ষপথে আছে যা ব্যাসার্ধ $r = 3$ AU। এই গ্রহাণু প্রায় বিভিন্ন সংঘর্ষে লিপ্ত হয় যার ফলে প্রায় এর কক্ষপথ পরিবর্তন হয়। অবশেষে এটি একটি উপবৃত্তাকার কক্ষপথে পরিবর্তিত হয়ে যায় যার মধ্যে তার পূর্বের কক্ষপথকে আটানো সম্ভব এবং অনুসুর দূরত্ব ১ জ্যোতির্বিদ্যা একক।   
+A main-belt asteroid of mass $M_A=10^{18}~\mathrm{g}$ and radius $R_A=6\times10^5~\mathrm{cm}$ initially follows a circular orbit of radius $3~\mathrm{AU}$ around the Sun. A collision changes its orbit to an ellipse contained within the original circle. Its new perihelion distance is $1~\mathrm{AU}$.
+
+মূল গ্রহাণুবলয়ের একটি গ্রহাণুর ভর $M_A=10^{18}~\mathrm{g}$ এবং ব্যাসার্ধ $R_A=6\times10^5~\mathrm{cm}$। প্রথমে এটি সূর্যের চারদিকে $3~\mathrm{AU}$ ব্যাসার্ধের একটি বৃত্তাকার কক্ষপথে ঘুরছিল। একটি সংঘর্ষের ফলে এর কক্ষপথটি আগের বৃত্তের ভেতরে অবস্থিত একটি উপবৃত্তে পরিণত হয়। নতুন কক্ষপথে গ্রহাণুটির অনুসূর দূরত্ব $1~\mathrm{AU}$।
+
+% The Sun is a focus. The two asteroid orbits touch at the collision.
+\begin{center}
+\begin{tikzpicture}[x=7.1mm,y=7.1mm,font=\footnotesize,line cap=round]
+  \definecolor{earthblue}{HTML}{117581}
+  \fill[bdoaaNavy!3] (0,0) circle[radius=21.3mm];
+  \draw[bdoaaNavy,dashed,line width=.65pt] (0,0) circle[radius=21.3mm];
+  \draw[earthblue,line width=.8pt] (0,0) circle[radius=7.1mm];
+  \draw[bdoaaBurgundy,line width=1pt] (-1,0) ellipse[x radius=14.2mm,y radius=12.298mm];
+  \draw[gray!65,densely dotted] (-3,0)--(1,0);
+  \filldraw[draw=orange!80!black,fill=coveraccent] (0,0) circle[radius=1.5mm];
+  \node[below=1.1mm] at (0,0) {$\odot$};
+  \foreach \x/\letter in {-3/A,1/P}{
+    \fill[bdoaaBurgundy] (\x,0) circle[radius=1mm];
+    \node[above right=0.4mm,inner sep=1pt] at (\x,0) {$\letter$};
+  }
+  \draw[bdoaaNavy,dashed,line width=.65pt] (3.65,1.85)--(4.7,1.85);
+  \draw[bdoaaBurgundy,line width=1pt] (3.65,1.05)--(4.7,1.05);
+  \draw[earthblue,line width=.8pt] (3.65,.25)--(4.7,.25);
+  \node[anchor=west] at (4.8,1.85) {Original orbit};
+  \node[anchor=west] at (4.8,1.05) {New orbit};
+  \node[anchor=west] at (4.8,.25) {Earth's orbit};
+  \node at (4.17,-.92) {$A$};
+  \node[anchor=west] at (4.8,-.92) {Collision};
+  \node at (4.17,-1.72) {$P$};
+  \node[anchor=west] at (4.8,-1.72) {Perihelion};
+\end{tikzpicture}
+\end{center}
 
 \begin{enumerate}[a.]
-	\item What is the semi-major axis length (in AU) and the eccentricity of the new orbit?\par
-	যদি কক্ষপথের অর্ধ প্রধানক্ষের আকার ১ জ্যোতির্বিদ্যা একক হয় তবে কক্ষপথের উৎকেন্দ্রিকতা কত?  
-	\item Lying in wait for the asteroid at $r = 1$ AU is the Earth. Suppose Earth were scheduled to be at the asteroid's perihelion at the same time as the asteroid. How fast will the asteroid be going relative to Earth when it reaches us? Will it hit Earth from behind, or will the Earth overtake  the asteroid?\par
-	গ্রহাণুটি ১ জ্যোতির্বিদ্যা একক দূরত্বে অপেক্ষা করছে যখন পৃথিবীকেও একই দিকে ধাবিত হচ্ছে। গ্রহাণুটি পৃথিবী সাপেক্ষে কত দ্রুত বেগে ছুটবে যখন আমাদের দিকে ধাবিত হয়। কক্ষপথের ঐ অবস্থানকে গ্রহাণুটি কি আগেই পৃথিবীকে পার করে যাবে না পরে? 
-	\item Suppose that we observe the interaction that changed the asteroid's orbit and therefore	know that the asteroid is headed our way. How much warning do we have (in years)?\par
-	ধর যে গ্রহাণুর একটি সংঘর্ষ আমরা পর্যবেক্ষণ করে জানতে পারলাম যে এবার এটি পৃথিবিতে আঘাত করবেই। আমাদের কাছে কত সময় রয়েছে এই ঘটনার পূর্বে (বছর এককে)?  
+  \item What are the semi-major axis (in AU) and eccentricity of the new orbit?
+
+  নতুন কক্ষপথের বৃহৎ অর্ধাক্ষের দৈর্ঘ্য (AU এককে) ও উৎকেন্দ্রিকতা নির্ণয় করো।
+
+  \item Suppose Earth and the asteroid reach the asteroid's perihelion at the same time. How fast is the asteroid moving relative to Earth then? Will the asteroid catch up with Earth from behind, or will Earth overtake the asteroid?
+
+  ধরো, পৃথিবী ও গ্রহাণুটি একই সময়ে গ্রহাণুটির অনুসূর বিন্দুতে পৌঁছাবে। তখন পৃথিবীর সাপেক্ষে গ্রহাণুটির দ্রুতি কত হবে? গ্রহাণুটি কি পেছন থেকে এসে পৃথিবীকে ধাক্কা দেবে, নাকি পৃথিবী গ্রহাণুটিকে অতিক্রম করবে?
+
+  \item Suppose we observe the collision that changes the asteroid's orbit and learn that it is heading towards Earth. How much warning do we have, in years?
+
+  ধরো, যে সংঘর্ষে গ্রহাণুটির কক্ষপথ বদলে গেল, তা পর্যবেক্ষণ করেই আমরা জানতে পারলাম যে গ্রহাণুটি পৃথিবীর দিকে ধেয়ে আসছে। পৃথিবীতে আঘাত হানার আগে আমরা কত বছর সময় পাব?
 \end{enumerate}
 
 
@@ -2368,16 +2408,6 @@ v_0=\sqrt{\frac{4GM_\Earth}{3R_\Earth}}.
 	বস্তুটিকে কত কোণে নিক্ষেপ করা হয়েছিলো?  
 	
 \end{enumerate}
-
-
-\pr{Orbital Resonance}{R}{2023}
-
-Two particles orbit a central body with sidereal periods $P_1<P_2$. Their orbits are in resonance when their synodic period satisfies the relation below for an integer $n$. For the Ganymede--Europa and Europa--Io pairs, $n=2$ in both cases. Find the ratio of the three sidereal periods.
-
-দুটি কণা একটি কেন্দ্রীয় বস্তুকে প্রদক্ষিণ করছে। তাদের নাক্ষত্রিক আবর্তনকাল $P_1$ ও $P_2$, যেখানে $P_1<P_2$। কোনো পূর্ণসংখ্যা $n$-এর জন্য যুতিকাল নিচের সম্পর্কটি মেনে চললে কক্ষপথ দুটি অনুরণনে থাকে। গ্যানিমিড ও ইউরোপা এবং ইউরোপা ও আইও, উভয় জোড়ার জন্যই $n=2$। তিনটি উপগ্রহের নাক্ষত্রিক আবর্তনকালের অনুপাত নির্ণয় করো।
-\[
-P_{\mathrm{syn}}=nP_1.
-\]
 
 
 \pr{Escape!!}{R}{2025}

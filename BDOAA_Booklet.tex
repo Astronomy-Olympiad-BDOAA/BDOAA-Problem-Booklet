@@ -574,8 +574,13 @@ footskip=8mm
 \renewcommand{\cftsubsecdotsep}{3}
 \noindent{\Large\bfseries\color{bdoaaNavy}\contentsname\par}
 \noindent{\color{coveraccent}\rule{\linewidth}{0.8pt}}\par
+% Fit both middle chapters in the right column without shrinking the type.
+\setlength{\parskip}{0pt}
+\linespread{1}\fontsize{8}{10.8}\selectfont
 \begin{multicols*}{2}
 \raggedcolumns
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{10.8pt}
 \makeatletter
 \@starttoc{toc}
 \makeatother

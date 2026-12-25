@@ -850,6 +850,24 @@ Venus, Earth and Mars move in circular, coplanar orbits in the same direction. I
 
 শুক্র, পৃথিবী ও মঙ্গল একই তলে বৃত্তাকার কক্ষপথে একই দিকে ঘুরছে। শুরুতে সূর্য ও তিনটি গ্রহ একই সরলরেখায় ছিল। শুক্র ছিল সূর্য ও পৃথিবীর মাঝখানে। মঙ্গল সূর্যের যেকোনো এক পাশে থাকতে পারে। প্রায় $68.5$ দিন পর শুক্রের সর্বাধিক পশ্চিম দ্রাঘন ঘটে। নিচের ব্যাসার্ধগুলো ও কেপলারের তৃতীয় সূত্র ব্যবহার করে মঙ্গলের দুই সম্ভাব্য প্রাথমিক অবস্থানের জন্য ওই মুহূর্তে পৃথিবী থেকে দেখা শুক্র ও মঙ্গলের মধ্যবর্তী কোণ নির্ণয় করো।
 
+\par\nobreak\noindent\makebox[\linewidth]{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize,inner sep=1pt]
+  % Both initial alignments, in AU at the same scale.
+  \foreach \shift/\side/\panel in {0/1/i,56/-1/ii}{
+    \begin{scope}[xshift=\shift mm]
+      \node at (-4,0) {(\panel)};
+      \draw[black!45] (0,0)--(46,0);
+      \pgfmathsetmacro{\sunx}{19-10*\side}
+      \filldraw[fill=black!12,draw=black!70] (\sunx,0) circle (1.7mm);
+      \fill (\sunx,0) circle (.35mm);
+      \foreach \rad/\symbol/\size in {0.713/\Venus/.82,1/\Earth/.92,1.52*\side/\Mars/.65}{
+        \fill[bdoaaNavy] ({\sunx+15*\rad},0) circle (\size mm)
+          node[above=1mm,text=black] {$\symbol$};
+      }
+    \end{scope}
+  }
+\end{tikzpicture}%
+}\par\nobreak
 \noindent\makebox[\linewidth]{\small $r_\Venus=107\times10^9\,\mathrm{m},\quad r_\Earth=150\times10^9\,\mathrm{m},\quad r_\Mars=228\times10^9\,\mathrm{m}.$}
 \bdoaaresult{$\simeq156^\circ$ (initial $\odot$--$\Venus$--$\Earth$--$\Mars$); $\simeq26.5^\circ$ (initial $\Mars$--$\odot$--$\Venus$--$\Earth$).}
 
@@ -872,11 +890,38 @@ This time, you have to measure the radius of the Earth using the following data:
 % কোনো একটি কারণে পৃথিবী তার কক্ষপথ থেকে সরে গিয়ে বৃহস্পতির উপগ্রহে পরিণত হয়েছে। এখন আকাশে বৃহস্পতিকে সূর্যের চেয়ে ঠিক দ্বিগুণ বড় দেখায়। দেওয়া আছে, বৃহস্পতির ব্যাস প্রায় $D_\Jupiter=140000~\mathrm{km}$ এবং সূর্যের ব্যাস প্রায় $D_\odot=1400000~\mathrm{km}$। পৃথিবী থেকে সূর্য এবং বৃহস্পতির দূরত্বের অনুপাত কত?
 % \bdoaaresult{$d_\odot:d_\Jupiter=20:1$.}
 
+\par\Needspace{63mm}
 \pr{Ships on the Same Meridian}{R}{2026}
 
+\noindent\begin{minipage}[c]{74mm}\raggedright
 Two reconnaissance ships, X and Y, patrol parallel routes across the oceans. Ship X sails along latitude $65^\circ$~N at $20$ knots. Ship Y patrols latitude $25^\circ$~S. Their mission requires that they always remain on the same meridian of longitude, despite being in opposite hemispheres.
 
 দুটি নজরদারি জাহাজ, X ও Y, মহাসাগর জুড়ে সমান্তরাল পথে টহল দেয়। জাহাজ X $20$ নট দ্রুতিতে $65^\circ$~N অক্ষাংশ বরাবর চলে। জাহাজ Y $25^\circ$~S অক্ষাংশ বরাবর টহল দেয়। বিপরীত গোলার্ধে থাকা সত্ত্বেও তাদের অভিযানের শর্ত হলো, তাদের সবসময় একই দ্রাঘিমার মধ্যরেখায় থাকতে হবে।
+\end{minipage}\hfill%
+\begin{minipage}[c]{41mm}\centering
+\begin{tikzpicture}[x=15mm,y=15mm,font=\scriptsize,inner sep=1.5pt]
+  % Orthographic view from latitude 14 degrees. Split each parallel at the limb.
+  \fill[black!3] (0,0) circle (15mm);
+  \foreach \lat in {65,0,-25}{
+    \pgfmathsetmacro{\edge}{-asin(tan(\lat)*tan(14))}
+    \pgfmathsetmacro{\rr}{cos(\lat)}
+    \pgfmathsetmacro{\yy}{sin(\lat)*cos(14)}
+    \draw[black!40,densely dashed] plot[domain=180-\edge:360+\edge,samples=55]
+        ({\rr*cos(\x)},{\yy-\rr*sin(14)*sin(\x)});
+    \draw[black!75] plot[domain=\edge:180-\edge,samples=65]
+        ({\rr*cos(\x)},{\yy-\rr*sin(14)*sin(\x)});
+  }
+  \draw[black!70] (0,0) circle (15mm);
+  \draw[black!45,dashed] (0,-1.1)--(0,1.1) node[above,text=black] {N};
+  \draw[bdoaaNavy,semithick] plot[domain=-74.62:90,samples=70]
+    ({sin(25)*cos(\x)},{sin(\x)*cos(14)-cos(25)*cos(\x)*sin(14)});
+  \foreach \lat/\ship/\lab in {65/X/65^\circ\,\mathrm{N},-25/Y/25^\circ\,\mathrm{S}}{
+    \coordinate (ship) at ({sin(25)*cos(\lat)},{sin(\lat)*cos(14)-cos(25)*cos(\lat)*sin(14)});
+    \draw[black!55] (ship)--++(.38,.18)--++(.28,0) node[right,text=black] {$\lab$};
+    \fill[bdoaaNavy] (ship) circle (.65mm) node[below=1pt,xshift=-1pt,fill=black!3,text=black,inner sep=.35pt] {$\ship$};
+  }
+\end{tikzpicture}
+\end{minipage}\par
 
 Find the speed of ship Y in knots (nautical miles per hour) needed to maintain this alignment. \m{5}
 
@@ -1170,11 +1215,30 @@ You're the Royal Astronomer in an alternate universe where Caesar ignored his ad
 
 \par\endgroup
 
+\par\Needspace{47mm}
 \pr{Guest Planet}{R}{2024}
 
+\noindent\begin{minipage}[c]{74mm}\raggedright
 An observer on Earth sees a planet $P$ at an eastern elongation of $37.72^\circ$. Its phase angle is $54.66^\circ$. Let $S$ and $E$ denote the centres of the Sun and Earth. The elongation is $\angle SEP$ and the phase angle is $\angle SPE$.
 
 পৃথিবী থেকে একজন পর্যবেক্ষক সূর্যের $37.72^\circ$ পূর্বে একটি গ্রহ $P$ দেখতে পেলেন। গ্রহটির কলা কোণ $54.66^\circ$। সূর্য ও পৃথিবীর কেন্দ্র যথাক্রমে $S$ ও $E$ হলে গ্রহটির পূর্ব দ্রাঘন $\angle SEP$ এবং গ্রহটির কলা কোণ $\angle SPE$।
+\end{minipage}\hfill%
+\begin{minipage}[c]{41mm}\centering
+\begin{tikzpicture}[x=30mm,y=30mm,font=\scriptsize,inner sep=1.5pt]
+  \coordinate (S) at (0,0);
+  \coordinate (E) at (1,0);
+  \coordinate (P) at (-87.62:.75);
+  \draw[bdoaaNavy,semithick] (S)--node[above] {$1\,\mathrm{AU}$} (E)--(P)--cycle;
+  \draw (E) ++(180:.21) arc (180:217.72:.21);
+  \draw (P) ++(37.72:.17) arc (37.72:92.38:.17);
+  \node at ($(E)+(198.86:.45)$) {$37.72^\circ$};
+  \node at ($(P)+(65.05:.345)$) {$54.66^\circ$};
+  \filldraw[fill=black!12] (S) circle (1.35mm) node[left=1.4mm] {$S$};
+  \fill (S) circle (.3mm);
+  \fill[bdoaaNavy] (E) circle (.85mm) node[right=1mm] {$E$}
+                   (P) circle (.7mm) node[below=.8mm] {$P$};
+\end{tikzpicture}
+\end{minipage}\par
 
 Assume circular, coplanar orbits in the same direction, with $a_\Earth=1~\mathrm{AU}$ and $T_\Earth=1~\mathrm{yr}$. Keep unrounded values for later parts.
 

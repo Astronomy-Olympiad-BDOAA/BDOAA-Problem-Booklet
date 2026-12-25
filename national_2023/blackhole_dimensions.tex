@@ -41,16 +41,19 @@ Gravitational fields deflect light, an effect tested during the 1919 solar eclip
 মহাকর্ষীয় ক্ষেত্র আলোকরশ্মির দিক পরিবর্তন করে। ১৯১৯ সালের সূর্যগ্রহণের সময় এই প্রভাব পরীক্ষা করা হয়েছিল। $m$ ভরের একটি গোলীয় বস্তুর পাশ দিয়ে একটি আলোকরশ্মি যাচ্ছে। আগত অসীমাসন্ন রেখা থেকে বস্তুর কেন্দ্রের লম্ব দূরত্ব $b$। আগত ও নির্গত আলোকরশ্মির গতির দিকের মধ্যবর্তী বিচ্যুতি কোণ $\theta$, যা রেডিয়ানে প্রকাশিত।
 
 \begin{center}
-\begin{tikzpicture}[scale=.85,font=\footnotesize]
-\fill[bdoaaNavy] (0,0) circle (.28);
-\node[below=5pt] at (0,-.28) {$m$};
-\draw[dashed] (-3,1.2)--(3,1.2);
-\draw[->] (-3,1.2)--(-1.5,1.2);
-\draw[thick] (-1.5,1.2)..controls (0,1.2) and (1,.9)..(3,.1);
-\draw[->] (2,.5)--(3,.1);
-\draw[<->] (0,.31)--(0,1.2) node[midway,left=3pt] {$b$};
-\draw (2.2,1.2) arc (0:-22:.8);
-\node at (2.65,.95) {$\theta$};
+\begin{tikzpicture}[x=1mm,y=1mm,font=\footnotesize,>=stealth]
+  % The ray is tangent to both asymptotes. Their intersection is the angle vertex.
+  \coordinate (V) at (0,12);
+  \draw[dashed,black!65] (-11,12)--(34,12) (V)--++(-22:11);
+  \draw[->,bdoaaNavy,thick] (-36,12)--(-11,12);
+  \draw[bdoaaNavy,thick] (-11,12) .. controls (-3.667,12) and ($(V)+(-22:3.667)$)
+    .. ($(V)+(-22:11)$);
+  \draw[->,bdoaaNavy,thick] ($(V)+(-22:11)$)--($(V)+(-22:36)$);
+  \draw[black!75,thin] (-17,0)--(0,0) (-16,12)--(-16,10.6)--(-17.4,10.6)--(-17.4,12);
+  \draw[<->] (-16,0)--(-16,12) node[midway,left] {$b$};
+  \fill[bdoaaNavy] (0,0) circle (2.2mm) node[below=2.25mm] {$m$};
+  \draw[->,semithick] (V) ++(0:18) arc (0:-22:18);
+  \node at ($(V)+(-11:22)$) {$\theta$};
 \end{tikzpicture}
 \end{center}
 

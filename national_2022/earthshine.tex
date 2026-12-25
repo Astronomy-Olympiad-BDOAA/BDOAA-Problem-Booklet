@@ -1,10 +1,35 @@
 \pr{Earthshine}{N}{2022}
 
+\noindent\begin{minipage}[c]{66mm}\raggedright
 Earthshine is the faint glow of the portion of the lunar disk not directly illuminated by the Sun, caused by sunlight reflected from Earth. The phase angle $\psi$ of a body is the angle between the directions to the Sun and the observer, measured at that body. Let $\phi$ be the illuminated fraction of its apparent disk.
 
 সূর্যের আলো পৃথিবী থেকে প্রতিফলিত হয়ে চাঁদের চাকতির সরাসরি সূর্যালোক না-পাওয়া অংশকে মৃদু আলোকিত করে; একে মহীআলো বলে। কোনো জ্যোতিষ্কের অবস্থান থেকে সূর্য ও পর্যবেক্ষকের দিকের মধ্যবর্তী কোণকে কলা কোণ $\psi$ বলে। আপাত চাকতির আলোকিত ভগ্নাংশ $\phi$।
+\end{minipage}\hfill%
+\begin{minipage}[c]{49mm}\centering
+\begin{tikzpicture}[scale=0.86,x=1mm,y=1mm,font=\scriptsize,>=stealth,inner sep=1pt]
+  \foreach \yy in {-2,0,2}
+    \draw[->,black!60] (0,\yy)--(36,\yy);
+  \foreach \yy in {14,16,18}
+    \draw[->,black!60] (0,\yy)--(12,\yy);
+  \node at (6,10) {Sunlight};
+  \foreach \xx/\yy/\rad in {16/16/2.7,43/0/5.7}{
+    \fill[bdoaaNavy!78] (\xx,\yy) circle (\rad mm);
+    \draw[fill=black!4] (\xx,\yy-\rad) arc (-90:-270:\rad)--cycle;
+    \draw (\xx,\yy) circle (\rad mm);
+  }
+  \node[above] at (16,19) {Moon};
+  \node[below] at (43,-6) {Earth};
+  \draw[->,bdoaaNavy,semithick] (37,1.6)--(17.9,13.2);
+  \draw[->,bdoaaNavy,dashed,semithick] (19.4,15.7)--(38.8,4.7);
+  \begin{scope}[shift={(42,16)}]
+    \draw[fill=bdoaaNavy!45] (0,0) circle (4.2mm);
+    \draw[fill=white] (0,4.2) arc (90:270:4.2) arc (270:90:3.61 and 4.2);
+    \node[below] at (0,-4.3) {From Earth};
+  \end{scope}
+\end{tikzpicture}
+\end{minipage}\par
 
-\IfFileExists{images/bdoaa22_n_earthshine.jpg}{\begin{center}\includegraphics[width=0.45\linewidth]{bdoaa22_n_earthshine.jpg}\end{center}}{}
+
 
 \begin{enumerate}[a.]
 \item For a spherical body illuminated by parallel rays, prove the following relation. \m{2}

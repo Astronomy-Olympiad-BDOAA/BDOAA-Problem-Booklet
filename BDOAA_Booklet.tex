@@ -1819,11 +1819,28 @@ An ant is observing the night sky on its way home. A nearby mango tree is $10~\m
 \bdoaaresult{a) $\alpha_M<\alpha_C<\alpha_A$, $\delta_C>\delta_M>\delta_A$ (declination zero point unspecified); b) $\mu_M-\mu_A=10\log_{10}(\lambda_M/\lambda_A)$; c) $v_r\simeq+1.8\times10^3\,\mathrm{km\,s^{-1}}$, redshift.}
 
 \pr{Sun As a Cube}{R}{2022}
-Like everything in Minecraft game, an Astronomer started thinking what will happen if our Sun would have been a square of similar luminosity.\par
-একটি জ্যোতির্বিজ্ঞানী ভাবা শুরু করল, কি হত যদি মাইনক্রাফট গেমের মত আমাদের সূর্য আসলে বর্গাকার একটি একই দীপ্তির তারা হত?
+\noindent\begin{minipage}[c]{63mm}\raggedright
+Inspired by Minecraft, an astronomer imagines a cubical Sun with the same luminosity as our Sun.\par
+মাইনক্রাফট দেখে একজন জ্যোতির্বিজ্ঞানী কল্পনা করলেন, সূর্য যদি একই দীপ্তি নিয়ে ঘনক আকৃতির হতো, তাহলে কী হতো?
+\end{minipage}\hfill%
+\begin{minipage}[c]{52mm}\centering
+\begin{tikzpicture}[scale=0.74,x=1mm,y=1mm,font=\scriptsize,draw=bdoaaNavy]
+  % Orthographic projections of the same 10 mm cube.
+  \draw[fill=bdoaaNavy!8] (-5,-5) rectangle (5,5);
+  \draw[fill=bdoaaNavy!8] (18.929,-5) rectangle (26,5);
+  \draw[fill=bdoaaNavy!32] (26,-5) rectangle (33.071,5);
+  \begin{scope}[xshift=52mm]
+    \foreach \a/\tone in {30/8,150/21,270/38}
+      \draw[fill=bdoaaNavy!\tone] (0,0)--(\a:8.165)--(\a+60:8.165)--(\a+120:8.165)--cycle;
+  \end{scope}
+  \foreach \pos/\viewname in {0/Face,26/Edge,52/Corner}
+    \node at (\pos,-10.5) {\viewname};
+\end{tikzpicture}
+\end{minipage}\par
+
 \begin{enumerate}[a.]
 	\item If the Sun was a cube, what would be its surface temperature? \m{5}\par
-	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সুর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
+	যদি আমাদের সূর্য একটি ঘনাকার তারা হত তাহলে সূর্যের পৃষ্ঠ তাপমাত্রা কত হবে?
 	\item In what interval, does its magnitude lie as seen from the Earth? \m{4}\par
 	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
 	
@@ -2120,6 +2137,9 @@ Take the Bond albedo to be $0.32$. Assume instantaneous radiative equilibrium, u
 সেডনার বন্ড আলবিডো $0.32$ এবং তাপীয় বিকিরণক্ষমতা $1$ ধরো। ধরে নাও, সেডনা তাৎক্ষণিকভাবে বিকিরণ সাম্যে পৌঁছায় এবং এর সর্বত্র পৃষ্ঠতাপমাত্রা সমান। অভ্যন্তরীণ তাপের উৎস উপেক্ষা করো।
 \bdoaaresult{$e_{\min}\simeq0.964$.}
 
+\begingroup
+\linespread{1}\fontsize{9}{10.6}\selectfont
+\setlength{\parskip}{1.5pt}
 \pr{Binary System Exoplanets}{R}{2025}
 
 Hafsa has discovered an exoplanet orbiting star Alpha in a binary system. Star Alpha has a luminosity of $3\,\mathrm{L}_\odot$, and its companion, Star Beta, has $0.5\,\mathrm{L}_\odot$. The planet orbits Alpha at $2~\mathrm{AU}$, while the stars are $10~\mathrm{AU}$ apart.
@@ -2136,6 +2156,31 @@ Hafsa has discovered an exoplanet orbiting star Alpha in a binary system. Star A
 
 এবার গ্রহটি তারা দুটির কেন্দ্রসংযোগরেখায় তাদের মাঝখানে আছে। প্রতিটি গোলার্ধে তাপমাত্রা সর্বত্র সমান। দুই গোলার্ধের তাপীয় বিকিরণক্ষমতা সমান এবং তাদের মধ্যে তাপের আদান-প্রদান হয় না। দুই গোলার্ধের তাপমাত্রা সমান হতে হলে দুই গোলার্ধের আলোক শোষণক্ষমতার অনুপাত কত হতে হবে?
 
+\par\nobreak\noindent\makebox[\linewidth]{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize,>=stealth,inner sep=1pt]
+  % Centre separations are proportional. Disk sizes are schematic.
+  \foreach \pos/\rad/\name in {0/3.6/Alpha,18/2.6/Planet,90/3/Beta}{
+    \draw[black!45,thin] (\pos,-7)--(\pos,7);
+    \node at (\pos,10) {\name};
+  }
+  \draw[<->] (0,6)--node[fill=white] {$2\,\mathrm{AU}$} (18,6);
+  \draw[<->] (0,-6)--node[fill=white] {$10\,\mathrm{AU}$} (90,-6);
+  \foreach \pos/\rad in {0/3.6,90/3}{
+    \begin{scope}[shift={(\pos,0)}]
+      \foreach \a in {0,30,...,330}
+        \draw[black!55] (\a:\rad+0.45)--(\a:\rad+1.15);
+      \draw[fill=black!8] (0,0) circle (\rad mm);
+    \end{scope}
+  }
+  \foreach \yy in {-1.5,0,1.5}{
+    \draw[->,bdoaaNavy,semithick] (5.6,\yy)--(14.3,\yy);
+    \draw[->,bdoaaNavy,semithick] (85,\yy)--(21.7,\yy);
+  }
+  \fill[bdoaaNavy!15] (18,0) circle (2.6mm);
+  \fill[bdoaaNavy!55] (18,-2.6) arc (-90:90:2.6)--cycle;
+  \draw[bdoaaNavy] (18,0) circle (2.6mm) (18,-2.6)--(18,2.6);
+\end{tikzpicture}%
+}\par\nobreak
 \begin{bdoaainfobox}
 \textit{Note:} Take the ratio such that it comes out larger than $1$.
 
@@ -2144,6 +2189,8 @@ Hafsa has discovered an exoplanet orbiting star Alpha in a binary system. Star A
 
 \end{enumerate}
 \bdoaaresult{a) $259\,\mathrm K$; b) $\alpha_{\mathrm{Beta}}/\alpha_{\mathrm{Alpha}}=96$.}
+\par\endgroup
+
 
 \pr{Hot Star}{R}{2018}
 
@@ -2210,6 +2257,9 @@ $F_{\mathrm{tidal}}-F_{\mathrm{abs}}$ এর মান $\mathrm{W\,m^{-2}}$ এ�
 \end{enumerate}
 \bdoaaresult{a) $4.65\,\mathrm{W\,m^{-2}}$; b) $2.40\,\mathrm{W\,m^{-2}}$; c) $-2.25\,\mathrm{W\,m^{-2}}$ (sunlight).}
 
+\begingroup
+\linespread{1}\fontsize{9}{10.6}\selectfont
+\setlength{\parskip}{1.5pt}
 \pr{Stellar Spectrum}{R}{2019}
 
 A star has an observed bolometric flux $F$ and an angular radius $\theta$. Assume that the star radiates as an ideal blackbody. Take $\theta$ in radians and neglect Doppler corrections to the flux.
@@ -2220,6 +2270,19 @@ Spectroscopic observations reveal that the absorption lines in the star's spectr
 
 তারাটির বর্ণালী (Spectrum) বিশ্লেষণ করে দেখা গেল, বর্ণালীর শোষণরেখাগুলো সময়ের সাথে পর্যায়ক্রমে সামান্য স্থান পরিবর্তন করছে। বিশেষ করে, হাইড্রোজেনের বামার সিরিজের প্রথম রেখা ($\mathrm{H}_\alpha$), যার স্থির অবস্থায় তরঙ্গদৈর্ঘ্য $\lambda_0=656.28~\mathrm{nm}$, প্রতি $80$ দিনের একটি চক্রে $666.28~\mathrm{nm}$ থেকে বৃদ্ধি পেয়ে $668.52~\mathrm{nm}$ পর্যন্ত পৌঁছায় এবং তারপর আবার $666.28~\mathrm{nm}$-এ ফিরে আসে।
 
+\par\nobreak\noindent\makebox[\linewidth]{%
+\begin{tikzpicture}[x=5mm,y=1mm,font=\scriptsize,inner sep=1pt,>=stealth]
+  \foreach \y/\offset/\lab in {12/1.28/0,6/11.28/{\min},0/13.52/{\max}}{
+    \node[left] at (-.2,\y) {$\lambda_{\lab}$};
+    \fill[black!10] (0,\y-1.9) rectangle (15,\y+1.9);
+    \fill[bdoaaNavy] (\offset-.065,\y-1.9) rectangle (\offset+.065,\y+1.9);
+    \draw[black!55,densely dotted] (\offset,\y-1.9)--(\offset,-4);
+  }
+  \draw[->] (0,-4)--(15.45,-4) node[right] {$\lambda\;(\mathrm{nm})$};
+  \foreach \pos/\val in {1.28/656.28,11.28/666.28,13.52/668.52}
+    \draw (\pos,-4)--(\pos,-4.9) node[below] {$\val$};
+\end{tikzpicture}%
+}\par\nobreak
 Assume that these wavelength shifts are caused entirely by the star's motion along the line of sight (Doppler shift), with speeds much smaller than the speed of light. Neglect gravitational redshift and all other effects.
 
 ধরে নাও, এই পরিবর্তন সম্পূর্ণভাবে তারাটির দৃষ্টিরেখা বরাবর গতির কারণে সৃষ্ট ডপলার সরণ (Doppler Shift), এবং বেগ আলোর বেগের তুলনায় অনেক কম। মহাকর্ষীয় লোহিতসরণ ও অন্যান্য প্রভাব উপেক্ষা করো।
@@ -2240,6 +2303,8 @@ Assume that these wavelength shifts are caused entirely by the star's motion alo
 
 \end{enumerate}
 \bdoaaresult{a) Orbital motion in a receding binary; b) $T_e=[F/(\sigma\theta^2)]^{1/4}$; c) $+4.57\times10^3$ and $+5.59\times10^3\,\mathrm{km\,s^{-1}}$ (both receding).}
+\par\endgroup
+
 
 \input{national_2025/universe_reionization.tex}
 \bdoaaresult{a) $z=5.99$; b) $a=0.143$; c) $19.1\,\mathrm K$; d) $\rho_c=3H^2/(8\pi G)$, $\rho_{c0}=9.20\times10^{-27}\,\mathrm{kg\,m^{-3}}$; e) $3.14\times10^{-24}\,\mathrm{kg\,m^{-3}}$; f) $1.29\times10^3\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$.}

@@ -215,10 +215,11 @@ footskip=8mm
   enhanced,breakable,
   boxrule=0pt,frame hidden,
   borderline west={0.8pt}{0pt}{covermain!65!black},
-  colback=coveraccent!7!white,
+  colback=coveraccent!27!white,
   sharp corners,boxsep=0pt,
   left=8pt,right=7pt,top=6pt,bottom=6pt,
-  before skip=5pt,after skip=5pt
+  before skip=4pt,after skip=4pt,
+  fontupper=\small, before upper={\setlength{\parskip}{2pt}}
 }
 
 % ==========================================
@@ -662,7 +663,7 @@ The latitude and longitude of Dhaka are $23.8041^\circ$~N, $90.4152^\circ$~E, an
 
 In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? Show your equation and calculation. Give your answer in AU. \m{1+1+1}
 
-জ্যোতির্বিজ্ঞানে, কৌণিক আকার বলতে কোনো বস্তুর ব্যাস যে পরিমাণ কোণ জুড়ে থাকে -- তাকে বোঝায়। রাতের আকাশে বৃহস্পতি গ্রহ প্রায় $\theta_\Jupiter=40''$ কোণ জুড়ে থাকে। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে, আমাদের থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, প্রদত্ত মানগুলো বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বিদ্যা এককে (AU) প্রকাশ করো।
+জ্যোতির্বিজ্ঞানে, কৌণিক আকার বলতে কোনো বস্তুর ব্যাস যে পরিমাণ কোণ জুড়ে থাকে - তাকে বোঝায়। রাতের আকাশে বৃহস্পতি গ্রহ প্রায় $\theta_\Jupiter=40''$ কোণ জুড়ে থাকে। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে, আমাদের থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, প্রদত্ত মানগুলো বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বিদ্যা এককে (AU) প্রকাশ করো।
 
 
 \pr{Moon at Arm's Length}{R}{2024}
@@ -699,9 +700,11 @@ Convert the length of the path traced by the Earth for a year along its orbit to
 
 পৃথিবী তার কক্ষপথ বরাবর এক বছরে যে পথ অতিক্রম করে, তার দৈর্ঘ্য আলোকবর্ষে রূপান্তর করো। ধরে নাও, পৃথিবীর কক্ষপথের ব্যাসার্ধ $a_\Earth=1~\mathrm{AU}$ (Astronomical Unit)।
 
+\begin{bdoaainfobox}
 Use the following values: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ and the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$.
 
 নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ এবং আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
+\end{bdoaainfobox}
 
 
 \pr{Radius of the Earth}{R}{2021}
@@ -740,9 +743,11 @@ Our Junior category students are mostly $11$ to $14$ years old. Suppose you are 
 
 আমাদের জুনিয়র ক্যাটাগরির শিক্ষার্থীদের বেশিরভাগের বয়স $11$ থেকে $14$ বছর। ধরো, তোমার বয়স $13$ বছর এবং জন্মের পর থেকে তুমি প্রতিটি পূর্ণিমা দেখে আসছো। (অবশ্যই তুমি সবগুলো দেখোনি, কিন্তু সমস্যাটি সমাধান করার জন্য ধরে নাও যে দেখেছো।)
 
+\begin{bdoaainfobox}
 Use the following values: synodic month $\approx29.5$ days, sidereal month $\approx27.3$ days.
 
 নিচের মানগুলো ব্যবহার করো: চন্দ্রযতিকাল $\approx29.5$ দিন, নাক্ষত্র চন্দ্রমাস $\approx27.3$ দিন।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -787,9 +792,17 @@ Values from the constant table: radius of the Sun $R_\odot\approx6.955\times10^8
 
 \pr{Venus at Its Extremes}{R}{2025}
 
-Elongation refers to the angle we observe between the Sun and any planet, or the Sun--Earth--Planet angle. For inferior planets, there is a maximum value for this angle as well as a minimum. Knowing the Sun--Earth distance is $r_\Earth=1~\mathrm{AU}$ and Sun--Venus distance is $r_\Venus=0.72~\mathrm{AU}$, find the Earth--Venus distance during minimum and maximum elongation. (Hint: Drawing a diagram will help you visualize.) \m{5}
+Elongation refers to the angle we observe between the Sun and any planet, or the Sun--Earth--Planet angle. For inferior planets, there is a maximum value for this angle as well as a minimum. Knowing the Sun--Earth distance is $r_\Earth=1~\mathrm{AU}$ and Sun--Venus distance is $r_\Venus=0.72~\mathrm{AU}$, find the Earth--Venus distance during minimum and maximum elongation. \m{5}
 
-পৃথিবীর আকাশে আমরা সূর্য এবং অপর কোনো গ্রহের মধ্যে যে কৌণিক দূরত্ব পরিমাপ করি, অর্থাৎ সূর্য-পৃথিবী-গ্রহ কোণ, তাকেই দ্রাঘন বলে। অন্তঃস্থ গ্রহের ক্ষেত্রে এই কোণের একটি সর্বনিম্ন এবং একটি সর্বোচ্চ মান পর্যবেক্ষণ করা যায়। যদি সূর্য-পৃথিবী দূরত্ব $r_\Earth=1~\mathrm{AU}$ এবং সূর্য-শুক্র দূরত্ব $r_\Venus=0.72~\mathrm{AU}$ হয়, তবে সর্বনিম্ন ও সর্বোচ্চ দ্রাঘনের সময় পৃথিবী-শুক্র দূরত্ব কত হবে তা নির্ণয় করো। (হিন্ট: সিস্টেমটির চিত্র আঁকলে তা তোমাকে বুঝতে সাহায্য করবে।)
+পৃথিবীর আকাশে আমরা সূর্য এবং অপর কোনো গ্রহের মধ্যে যে কৌণিক দূরত্ব পরিমাপ করি, অর্থাৎ সূর্য-পৃথিবী-গ্রহ কোণ, তাকেই দ্রাঘন বলে। অন্তঃস্থ গ্রহের ক্ষেত্রে এই কোণের একটি সর্বনিম্ন এবং একটি সর্বোচ্চ মান পর্যবেক্ষণ করা যায়। যদি সূর্য-পৃথিবী দূরত্ব $r_\Earth=1~\mathrm{AU}$ এবং সূর্য-শুক্র দূরত্ব $r_\Venus=0.72~\mathrm{AU}$ হয়, তবে সর্বনিম্ন ও সর্বোচ্চ দ্রাঘনের সময় পৃথিবী-শুক্র দূরত্ব কত হবে তা নির্ণয় করো।
+
+\begin{bdoaainfobox}
+\begin{bdoaainfobox}
+\textit{Hint:} Drawing a diagram will help you visualize.
+
+\textit{ইঙ্গিত:} সিস্টেমটির চিত্র আঁকলে তা তোমাকে বুঝতে সাহায্য করবে।
+\end{bdoaainfobox}
+\end{bdoaainfobox}
 
 
 \pr{The Last Total Eclipse}{R}{2026}
@@ -803,7 +816,7 @@ The minimum angular diameter of the Sun as seen from the Earth is $32''$ and the
 
 The Golden Gate Bridge, possibly the most photographed bridge in the World, spans the opening of San Francisco Bay. Completed in 1937, it boasts two towers of height $230~\mathrm{m}$ and these are $1,280~\mathrm{m}$ apart. Because of the curvature of the Earth, the towers are a little wider apart at the top than at the bottom (the diagram below is exaggerated, you may not observe such curvature with your eyes!).
 
-`দি গোল্ডেন গেট ব্রিজ' -- সম্ভবত বিশ্বের সবচেয়ে বেশিবার ছবিতে আবদ্ধ সেতু -- সান ফ্রান্সিসকো বে-র প্রবেশমুখের দুই প্রান্তকে সংযুক্ত করেছে। ১৯৩৭ সালে এর নির্মাণকাজ শেষ হয়। সেতুটির গর্ব এর দুটি টাওয়ার, যাদের উচ্চতা ২৩০ মিটার এবং এদের মধ্যবর্তী দূরত্ব ১,২৮০ মিটার। পৃথিবীর বক্রতার কারণে টাওয়ার দুটির ভিত্তির মধ্যকার দূরত্বের চেয়ে শীর্ষের মধ্যকার দূরত্ব সামান্য বেশি (নিচের ছবিটা অতিরঞ্জিত, খালি চোখে এমন বক্রতা নাও দেখতে পারো!)।
+`দি গোল্ডেন গেট ব্রিজ' - সম্ভবত বিশ্বের সবচেয়ে বেশিবার ছবিতে আবদ্ধ সেতু - সান ফ্রান্সিসকো বে-র প্রবেশমুখের দুই প্রান্তকে সংযুক্ত করেছে। ১৯৩৭ সালে এর নির্মাণকাজ শেষ হয়। সেতুটির গর্ব এর দুটি টাওয়ার, যাদের উচ্চতা ২৩০ মিটার এবং এদের মধ্যবর্তী দূরত্ব ১,২৮০ মিটার। পৃথিবীর বক্রতার কারণে টাওয়ার দুটির ভিত্তির মধ্যকার দূরত্বের চেয়ে শীর্ষের মধ্যকার দূরত্ব সামান্য বেশি (নিচের ছবিটা অতিরঞ্জিত, খালি চোখে এমন বক্রতা নাও দেখতে পারো!)।
 
 
 \begin{figure}[H]
@@ -827,7 +840,7 @@ The Golden Gate Bridge, possibly the most photographed bridge in the World, span
 
 During the 3rd century BC, Eratosthenes---a Greek mathematician---measured the circumference of the Earth using a simple yet quite accurate method with $99.8\%$ accuracy. He used the difference in the angle of sunlight over a certain distance to relate the Earth's curvature and infer the circumference, assuming the Earth is a sphere.
 
-খ্রিস্টপূর্ব ৩য় শতাব্দীতে, ইরাটোস্থেনিস -- একজন গ্রিক গণিতবিদ -- $99.8\%$ নির্ভুলতার সাথে একটি সহজ কিন্তু বেশ সঠিক পদ্ধতি ব্যবহার করে পৃথিবীর পরিধি পরিমাপ করেছিলেন। পৃথিবীকে একটি গোলক ধরে নিয়ে তিনি একটি নির্দিষ্ট দূরত্বে সূর্যালোকের কোণের পার্থক্যকে পৃথিবীর বক্রতার সাথে সম্পর্কিত করে পরিধি নির্ণয় করেছিলেন।
+খ্রিস্টপূর্ব ৩য় শতাব্দীতে, ইরাটোস্থেনিস - একজন গ্রিক গণিতবিদ - $99.8\%$ নির্ভুলতার সাথে একটি সহজ কিন্তু বেশ সঠিক পদ্ধতি ব্যবহার করে পৃথিবীর পরিধি পরিমাপ করেছিলেন। পৃথিবীকে একটি গোলক ধরে নিয়ে তিনি একটি নির্দিষ্ট দূরত্বে সূর্যালোকের কোণের পার্থক্যকে পৃথিবীর বক্রতার সাথে সম্পর্কিত করে পরিধি নির্ণয় করেছিলেন।
 
 This time, you have to measure the radius of the Earth using the following data: from Dhaka to Delhi, over a distance of $1600~\mathrm{km}$, the change of angle in the Sun's shadow is $14.4^\circ$. Can you measure the Earth's radius?
 
@@ -865,9 +878,11 @@ A great conjunction occurs when Jupiter and Saturn appear very close to each oth
 
 বৃহস্পতি এবং শনি গ্রহকে যখন আকাশে একে অপরের খুব কাছে দেখা যায়, তখন তাকে great conjunction বলে। ২১শে ডিসেম্বর, ২০২০ তারিখে গ্রহ দুটির আপাত কৌণিক দূরত্ব সর্বনিম্ন হয়েছিল, যার মান ছিল প্রায় $6'$ (আর্কমিনিট)। এ সময় দুটি গ্রহই আকাশে সূর্যের প্রায় $30^\circ$ পূর্বে অবস্থান করছিল।
 
+\begin{bdoaainfobox}
 For this problem, assume that Earth, Jupiter, and Saturn move in circular, coplanar orbits around the Sun. Their orbital radii are $a_\Earth=1.0$, $a_\Jupiter=5.2$, and $a_\Saturn=9.5~\mathrm{AU}$, respectively. Use a wavelength of $\lambda=550~\mathrm{nm}$, the Rayleigh resolution criterion, and a naked-eye angular resolution of $1'$.
 
 এই সমস্যায় ধরে নাও, পৃথিবী, বৃহস্পতি ও শনির কক্ষপথ বৃত্তাকার এবং একই সমতলে অবস্থিত। সূর্য থেকে এদের কক্ষপথের ব্যাসার্ধ যথাক্রমে $a_\Earth=1.0$, $a_\Jupiter=5.2$ এবং $a_\Saturn=9.5~\mathrm{AU}$। আলোর তরঙ্গদৈর্ঘ্য $\lambda=550~\mathrm{nm}$, Rayleigh criterion এবং খালি চোখের কৌণিক বিভেদন ক্ষমতা (angular resolution) $1'$ ব্যবহার করো।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 	
@@ -905,9 +920,11 @@ Long ago, a person named Eratosthenes calculated the radius of the Earth using s
 	
 	নিহাল $5895~\mathrm{m}$ উঁচু একটি পাহাড়ের পাদদেশে $1~\mathrm{m}$ দৈর্ঘ্যের সেই একই উল্লম্ব লাঠির ছায়ার দৈর্ঘ্য $42~\mathrm{cm}$ পেল। তাহলে পাহাড়টির ছায়ার দৈর্ঘ্য কত হবে?
 \end{enumerate}
+\begin{bdoaainfobox}
 \textit{Hint:} The mountain's height is not negligible compared with the Earth's radius for this calculation. Assume that the mountain is sufficiently narrow for its shadow to fall on the Earth's surface.
 
-\textit{হিন্ট:} এই হিসাবে পৃথিবীর ব্যাসার্ধের তুলনায় পাহাড়ের উচ্চতা নগণ্য নয়। ধরে নাও, পাহাড়টি এতটাই সরু যে এর ছায়া পৃথিবীর পৃষ্ঠতলে পড়ে।
+\textit{ইঙ্গিত:} এই হিসাবে পৃথিবীর ব্যাসার্ধের তুলনায় পাহাড়ের উচ্চতা নগণ্য নয়। ধরে নাও, পাহাড়টি এতটাই সরু যে এর ছায়া পৃথিবীর পৃষ্ঠতলে পড়ে।
+\end{bdoaainfobox}
 
 
 \pr{Illumination of Moon}{R}{2020}
@@ -966,9 +983,11 @@ The lunar month is based on the rotational period of the Moon around the Earth. 
 
 পৃথিবীর চারিদিকে চাঁদের আবর্তনের পর্যায়কালের ওপর ভিত্তি করে চন্দ্রমাস নির্ধারিত হয়। তবে চন্দ্রমাসের দৈর্ঘ্যে কিছু অসংগতি আছে। দূরের তারার সাপেক্ষে একই স্থানে ফিরে আসতে চাঁদের যে সময় লাগে তাকে নাক্ষত্র চন্দ্রমাস বলে। পৃথিবীর সাপেক্ষে একই স্থানে ফিরে আসতে চাঁদের যে সময় লাগে তাকে চন্দ্রযতিকাল বলে। চন্দ্রযতিকালের দৈর্ঘ্য $X$ দিন এবং নাক্ষত্র চন্দ্রমাসের দৈর্ঘ্য $Y$ দিন। পৃথিবীর ঘূর্ণন এবং চাঁদ ও পৃথিবীর ঘূর্ণনের দিকের জন্য $X>Y$।
 
+\begin{bdoaainfobox}
 Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, the mass of the Earth $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, the mass of the Moon $M_{\leftmoon}\approx7.347\times10^{22}~\mathrm{kg}$, the Earth--Moon distance $r=384400~\mathrm{km}$, and $1$ year $=365.25$ days.
 
 নিচের মানগুলো ব্যবহার করো: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, পৃথিবীর ভর $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, চাঁদের ভর $M_{\leftmoon}\approx7.347\times10^{22}~\mathrm{kg}$, পৃথিবী থেকে চাঁদের দূরত্ব $r=384400~\mathrm{km}$ এবং $1$ বছর $=365.25$ দিন।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1001,9 +1020,11 @@ The semi-major axis of the orbit is $a=7.785\times10^{11}~\mathrm{m}$ and the ec
 
 গ্রহটির কক্ষপথের অর্ধ-প্রধান অক্ষ (semi-major axis) $a=7.785\times10^{11}~\mathrm{m}$ এবং উৎকেন্দ্রিকতা $e=0.0488$।
 
+\begin{bdoaainfobox}
 Use the following values: the mass of the Sun $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, the radius of the Sun $R_\odot\approx6.955\times10^8~\mathrm{m}$, the mass of Jupiter $M_\Jupiter=1.899\times10^{27}~\mathrm{kg}$, the radius of Jupiter $R_\Jupiter=7.149\times10^7~\mathrm{m}$, and $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$.
 
 নিচের মানগুলো ব্যবহার করো: সূর্যের ভর $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, বৃহস্পতির ভর $M_\Jupiter=1.899\times10^{27}~\mathrm{kg}$, বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=7.149\times10^7~\mathrm{m}$ এবং $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1149,7 +1170,7 @@ At sunset, Abir observed that the altitude of Venus was $a_\Venus=+19.36^\circ$,
 \end{figure}
 The graph above shows the number of hours of daylight throughout the year at four different latitudes: $0^\circ$, $30^\circ~\mathrm{N}$, $50^\circ~\mathrm{N}$, and $60^\circ~\mathrm{N}$.
 
-উপরের গ্রাফটি $0^\circ$, $30^\circ~\mathrm{N}$, $50^\circ~\mathrm{N}$ এবং $60^\circ~\mathrm{N}$ -- এই চারটি অক্ষাংশে সারা বছরের প্রতিটি দিনে কত ঘণ্টা করে সূর্যের আলো পাওয়া যায়, তা দেখাচ্ছে।
+উপরের গ্রাফটি $0^\circ$, $30^\circ~\mathrm{N}$, $50^\circ~\mathrm{N}$ এবং $60^\circ~\mathrm{N}$ - এই চারটি অক্ষাংশে সারা বছরের প্রতিটি দিনে কত ঘণ্টা করে সূর্যের আলো পাওয়া যায়, তা দেখাচ্ছে।
 
 
 
@@ -1261,9 +1282,11 @@ One day the astrologer Zarathustra left his home, went into the mountains and fe
 
 একদিন জ্যোতিষী জরাথুষ্ট্র তার বাড়ি ছেড়ে পাহাড়ে গিয়ে গভীর ঘুমে তলিয়ে গেল। সহস্র বছর পর সে ঘুম থেকে উঠে আকাশের দিকে তাকিয়ে দেখল, সূর্যও অস্ত যেতে চলেছে। সে মেপে দেখল সূর্য পশ্চিম দিগন্ত থেকে $4^\circ$ উপরে আছে। কিছুক্ষণ পর সে দেখল সূর্য ঠিক পশ্চিমে ডুবে গেছে এবং সাথে সাথে জ্ঞানী জরাথুষ্ট্র ঐ দিনের তারিখ বুঝে গেল।
 
+\begin{bdoaainfobox}
 Use the following value: the radius of the Earth $R_\Earth\approx6.371\times10^6~\mathrm{m}$.
 
 নিচের মানটি ব্যবহার করো: পৃথিবীর ব্যাসার্ধ $R_\Earth\approx6.371\times10^6~\mathrm{m}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1288,9 +1311,11 @@ Suppose you are in a city on the equator whose longitude is $74^\circ$~W. Singap
 
 মনে করো, তুমি বিষুবরেখার উপর একটি শহরে আছো যার দ্রাঘিমা $74^\circ$~W। সিঙ্গাপুরও বিষুবরেখার উপরে আছে এবং এর দ্রাঘিমা $104^\circ$~E। সিঙ্গাপুর এবং তোমার শহরের দূরত্ব কিলোমিটারে কত? (পৃথিবীর ব্যাসার্ধ $R_\Earth=6378~\mathrm{km}$)
 
+\begin{bdoaainfobox}
 \textit{Hint:} Think about the arc length of a circle.
 
-\textit{হিন্ট:} বৃত্তচাপের দৈর্ঘ্য হিসেবে চিন্তা করো।
+\textit{ইঙ্গিত:} বৃত্তচাপের দৈর্ঘ্য হিসেবে চিন্তা করো।
+\end{bdoaainfobox}
 
 
 \input{national_2021/constellation_image.tex}
@@ -1351,11 +1376,11 @@ Disha lives in Panchagarh. She loves to observe the stars every night. On a wint
 
 In an ancient valley where the wind never disturbs the water, an astronomer built his observatory beside a perfectly still lake. He noticed that on some days, the Sun's reflection traced a perfect line across the water --- those were the \textbf{equinoxes} --- while on others, it veered north or south.
 
-এক প্রাচীন উপত্যকায়, যেখানে বাতাস কখনো পানিকে আলোড়িত করে না, একজন জ্যোতির্বিজ্ঞানী একটি সম্পূর্ণ স্থির হ্রদের পাশে তাঁর মানমন্দির তৈরি করলেন। তিনি খেয়াল করলেন যে, কিছু দিন সূর্যের প্রতিফলন পানির উপর একটি নিখুঁত সরলরেখা বরাবর চলে -- সেগুলো ছিল \textbf{বিষুবন} -- আর অন্যান্য দিনে তা উত্তর কিংবা দক্ষিণে সরে যায়।
+এক প্রাচীন উপত্যকায়, যেখানে বাতাস কখনো পানিকে আলোড়িত করে না, একজন জ্যোতির্বিজ্ঞানী একটি সম্পূর্ণ স্থির হ্রদের পাশে তাঁর মানমন্দির তৈরি করলেন। তিনি খেয়াল করলেন যে, কিছু দিন সূর্যের প্রতিফলন পানির উপর একটি নিখুঁত সরলরেখা বরাবর চলে - সেগুলো ছিল \textbf{বিষুবন} - আর অন্যান্য দিনে তা উত্তর কিংবা দক্ষিণে সরে যায়।
 
 On the \textbf{summer solstice}, he marked the sunrise point on the horizon and its reflection on the lake's surface. Six months later, on the \textbf{winter solstice}, he repeated the same observation --- the reflected rays again met upon the water's surface, enclosing an \textbf{angle of $54^\circ$} between the two sunrise directions.
 
-\textbf{কর্কটক্রান্তির} দিনে তিনি দিগন্তে সূর্যোদয়ের বিন্দু এবং হ্রদের পৃষ্ঠতলে তার প্রতিফলন চিহ্নিত করলেন। ছয় মাস পর, \textbf{মকরক্রান্তির} দিনে তিনি একই পর্যবেক্ষণের পুনরাবৃত্তি করলেন -- প্রতিফলিত রশ্মিগুলো আবার পানির পৃষ্ঠতলে মিলিত হলো এবং দুই সূর্যোদয়ের দিকের মাঝে \textbf{$54^\circ$ কোণ} তৈরি করল।
+\textbf{কর্কটক্রান্তির} দিনে তিনি দিগন্তে সূর্যোদয়ের বিন্দু এবং হ্রদের পৃষ্ঠতলে তার প্রতিফলন চিহ্নিত করলেন। ছয় মাস পর, \textbf{মকরক্রান্তির} দিনে তিনি একই পর্যবেক্ষণের পুনরাবৃত্তি করলেন - প্রতিফলিত রশ্মিগুলো আবার পানির পৃষ্ঠতলে মিলিত হলো এবং দুই সূর্যোদয়ের দিকের মাঝে \textbf{$54^\circ$ কোণ} তৈরি করল।
 
 Assuming that the obliquity of the ecliptic is $\varepsilon_\Earth=23.5^\circ$, the astronomer wants to determine the latitude $\phi_{\mathrm{obs}}$ of that ancient observatory using the geometry of the sky.
 
@@ -1456,7 +1481,7 @@ An average household's energy usage per day is $8.5~\mathrm{kWh}$. Let's say we 
 
 \pr{Stellar Dimming}{R}{2025}
 
-You are observing a star situated at a distance of $d=10~\mathrm{pc}$ with an apparent magnitude of $m=1$. If the star moves radially outward at a velocity of $v_r=9~\mathrm{pc\,yr^{-1}}$, after how many years $t$ will its apparent magnitude become $m=6$ (assuming the naked-eye limiting magnitude is $m_{\mathrm{lim}}=6$)?
+You are observing a star situated at a distance of $d=10~\mathrm{pc}$ with an apparent magnitude of $m=1$. If the star moves radially outward at a velocity of $v_r=9~\mathrm{pc\,yr^{-1}}$, after how many years $t$ will its apparent magnitude become $m=6$ (assuming the naked-eye limiting magnitude is $m_{\mathrm{lim}}=6$)? \m{5}
 
 তুমি $10~\mathrm{pc}$ দূরে অবস্থিত একটি তারাকে পর্যবেক্ষণ করছ যার আপাত ঔজ্জ্বল্য $m=1$। যদি তারাটি $v_r=9~\mathrm{pc\,yr^{-1}}$ বেগে দূরে সরে যায়, কত বছর ($t$) পর এর আপাত ঔজ্জ্বল্য $6$ হবে? (ধরে নাও খালি চোখে সবচেয়ে কম $m=6$ ঔজ্জ্বল্য পর্যবেক্ষণ করা যায়।)
 
@@ -1503,7 +1528,7 @@ Ishraque plans to place a large telescope outside Earth's atmosphere to observe 
 
 Meanwhile, Fahim proposes placing a large, opaque circular solar shield between the Earth and the Sun to reduce the direct sunlight reaching Earth. Assume that the shield is maintained perpendicular to the Sun--Earth line and that its position can be actively controlled.
 
-অন্যদিকে ফাহিম পৃথিবীতে সরাসরি আপতিত সূর্যালোকের পরিমাণ কমাতে পৃথিবী ও সূর্যের মাঝে একটি বড়, অস্বচ্ছ বৃত্তাকার সৌর আড়াল স্থাপনের প্রস্তাব দেয়। ধরে নাও, আড়ালটি সূর্য--পৃথিবী সংযোগরেখার উপর লম্ব রাখা হয় এবং এর অবস্থান সক্রিয়ভাবে নিয়ন্ত্রণ করা যায়।
+অন্যদিকে ফাহিম পৃথিবীতে সরাসরি আপতিত সূর্যালোকের পরিমাণ কমাতে পৃথিবী ও সূর্যের মাঝে একটি বড়, অস্বচ্ছ বৃত্তাকার সৌর আড়াল স্থাপনের প্রস্তাব দেয়। ধরে নাও, আড়ালটি সূর্য-পৃথিবী সংযোগরেখার উপর লম্ব রাখা হয় এবং এর অবস্থান সক্রিয়ভাবে নিয়ন্ত্রণ করা যায়।
 
 \begin{enumerate}[a.]
 	
@@ -1513,13 +1538,13 @@ Meanwhile, Fahim proposes placing a large, opaque circular solar shield between 
 	
 	\item Near which point in the Sun--Earth system should Fahim position the shield so that it can remain approximately aligned with the Sun and Earth? Explain why active station-keeping would be necessary. \m{2}
 
-	সূর্য ও পৃথিবীর সঙ্গে প্রায় একই সরলরেখায় অবস্থান বজায় রাখতে সূর্য--পৃথিবী ব্যবস্থার কোন বিন্দুর কাছে ফাহিমের আড়ালটি স্থাপন করা উচিত? কেন সক্রিয় অবস্থান নিয়ন্ত্রণ প্রয়োজন হবে, তা ব্যাখ্যা করো।
+	সূর্য ও পৃথিবীর সঙ্গে প্রায় একই সরলরেখায় অবস্থান বজায় রাখতে সূর্য-পৃথিবী ব্যবস্থার কোন বিন্দুর কাছে ফাহিমের আড়ালটি স্থাপন করা উচিত? কেন সক্রিয় অবস্থান নিয়ন্ত্রণ প্রয়োজন হবে, তা ব্যাখ্যা করো।
 	
 	\item Assume that the shield is positioned $1.5\times10^6~\mathrm{km}$ from Earth towards the Sun. Calculate the minimum diameter of the shield required to completely cover the apparent solar disk as seen from the Earth's center.
 	
 	Take the solar radius to be $R_\odot=6.96\times10^5~\mathrm{km}$ and the Earth--Sun distance to be $r_\Earth=1~\mathrm{AU}=1.496\times10^8~\mathrm{km}$. Neglect the Earth's finite radius. \m{3}
 
-	ধরে নাও, আড়ালটি পৃথিবী থেকে সূর্যের দিকে $1.5\times10^6~\mathrm{km}$ দূরে স্থাপন করা হয়েছে। পৃথিবীর কেন্দ্র থেকে দেখা সূর্যের সম্পূর্ণ আপাত চাকতি ঢেকে দিতে আড়ালটির ন্যূনতম ব্যাস নির্ণয় করো। সূর্যের ব্যাসার্ধ $R_\odot=6.96\times10^5~\mathrm{km}$ এবং পৃথিবী--সূর্যের দূরত্ব $r_\Earth=1~\mathrm{AU}=1.496\times10^8~\mathrm{km}$ ধরো। পৃথিবীর সসীম ব্যাসার্ধ উপেক্ষা করো।
+	ধরে নাও, আড়ালটি পৃথিবী থেকে সূর্যের দিকে $1.5\times10^6~\mathrm{km}$ দূরে স্থাপন করা হয়েছে। পৃথিবীর কেন্দ্র থেকে দেখা সূর্যের সম্পূর্ণ আপাত চাকতি ঢেকে দিতে আড়ালটির ন্যূনতম ব্যাস নির্ণয় করো। সূর্যের ব্যাসার্ধ $R_\odot=6.96\times10^5~\mathrm{km}$ এবং পৃথিবী-সূর্যের দূরত্ব $r_\Earth=1~\mathrm{AU}=1.496\times10^8~\mathrm{km}$ ধরো। পৃথিবীর সসীম ব্যাসার্ধ উপেক্ষা করো।
 	
 	\item Assuming diffraction-limited performance, calculate the minimum aperture diameter of Ishraque's telescope required to resolve the exoplanet and its host star at their maximum angular separation. Use the Rayleigh criterion below. Neglect the effects of stellar glare and instrumental noise. \m{4}
 
@@ -1540,9 +1565,11 @@ Like everything in Minecraft game, an Astronomer started thinking what will happ
 	\item In what interval, does its magnitude lie as seen from the Earth?\par
 	পৃথিবী থেকে পর্যবেক্ষণ করলে, এই নতুন সূর্যের ঔজ্জ্বল্য মানের সীমা কত হবে (সর্বোচ্চ এবং সর্বনিম্ন)। 
 	
-	\textbf{Hint:} The volume of the cubical Sun is unchanged.
+\begin{bdoaainfobox}
+\textbf{Hint:} The volume of the cubical Sun is unchanged.
 
 	\textbf{ইঙ্গিত:} ঘনক আকৃতির সূর্যের আয়তন আগের মতোই থাকবে।
+\end{bdoaainfobox}
 \end{enumerate}
 
 
@@ -1568,9 +1595,11 @@ Vincent van Gogh's famous painting ``Starry Night'' is marked by its deeper mean
 
 \end{itemize}
 
+\begin{bdoaainfobox}
 Use the following values: radius of the Sun $R_\odot\approx6.955\times10^8~\mathrm{m}$, radius of Venus $R_\Venus=6.052\times10^6~\mathrm{m}$, Wien's constant $b=2.898\times10^{-3}~\mathrm{m\,K}$, Stefan's constant $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$, and the solar constant $S_\odot\approx1367~\mathrm{W\,m^{-2}}$.
 
 নিচের মানগুলো ব্যবহার করো: সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, শুক্রের ব্যাসার্ধ $R_\Venus=6.052\times10^6~\mathrm{m}$, ভীনের ধ্রুবক $b=2.898\times10^{-3}~\mathrm{m\,K}$, স্টেফানের ধ্রুবক $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$ এবং সৌর ধ্রুবক $S_\odot\approx1367~\mathrm{W\,m^{-2}}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1593,15 +1622,17 @@ Use the following values: radius of the Sun $R_\odot\approx6.955\times10^8~\math
 
 Telescopes may be great instruments, but they still have limits---we cannot observe two objects separately unless the angular distance between them is over a certain limit. This is known as angular resolution, and this limit is directly proportional to the wavelength of incoming light and inversely proportional to the diameter of the telescope's aperture.
 
-টেলিস্কোপ নিঃসন্দেহে চমৎকার এক ধরনের যন্ত্র, তবে এগুলোরও সীমাবদ্ধতা আছে—আমরা দুটি বস্তুকে আলাদাভাবে পর্যবেক্ষণ করতে পারবো না, যদি তাদের মধ্যকার কৌণিক দূরত্ব একটি নির্দিষ্ট সীমার নিচে থাকে। এই সীমাকে কৌণিক বিভেদ (angular resolution) বলা হয়, যা আসলে আগত আলোর তরঙ্গদৈর্ঘ্যের সাথে সমানুপাতিক এবং টেলিস্কোপের অ্যাপারচারের ব্যাসের সাথে ব্যস্তানুপাতিক।
+টেলিস্কোপ নিঃসন্দেহে চমৎকার এক ধরনের যন্ত্র, তবে এগুলোরও সীমাবদ্ধতা আছে-আমরা দুটি বস্তুকে আলাদাভাবে পর্যবেক্ষণ করতে পারবো না, যদি তাদের মধ্যকার কৌণিক দূরত্ব একটি নির্দিষ্ট সীমার নিচে থাকে। এই সীমাকে কৌণিক বিভেদ (angular resolution) বলা হয়, যা আসলে আগত আলোর তরঙ্গদৈর্ঘ্যের সাথে সমানুপাতিক এবং টেলিস্কোপের অ্যাপারচারের ব্যাসের সাথে ব্যস্তানুপাতিক।
 
 Suppose that you are observing a $10$-light-year-away binary system through a telescope with an aperture of $10~\mathrm{cm}$, and the wavelength of light entering the aperture is $5000~\mathring{\mathrm{A}}$. What is the minimum separation between the stars for which they will be distinguishable? Express your answer in AU.
 
 ধরো, তুমি $10$ আলোকবর্ষ দূরে থাকা একটি যুগল নক্ষত্র ব্যবস্থা (binary system) পর্যবেক্ষণ করছো, যেখানে টেলিস্কোপের অ্যাপারচার $10~\mathrm{cm}$ এবং প্রবেশ করা আলোর তরঙ্গদৈর্ঘ্য $5000$ অ্যাংস্ট্রম। এখন প্রশ্ন হলো, এই দুই নক্ষত্রের মধ্যে ন্যূনতম কত দূরত্ব থাকলে আমরা তাদের আলাদাভাবে দেখতে পারবো? AU (Astronomical Unit) এককে তোমার উত্তর দাও।
 
+\begin{bdoaainfobox}
 You may need the following data and formulas (N.B.: To convert pro\-por\-tion\-al\-i\-ties into an equation, you need to multiply by a proportionality constant, which is $1.22$ for this case): $1~\mathring{\mathrm{A}}=10^{-10}~\mathrm{m}$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$, $1$ light year $=9.461\times10^{15}~\mathrm{m}$.
 
 এই সমস্যার সমাধানে নিচের তথ্য ও সূত্র দরকার হতে পারে (নোট: কোনো আনুপাতিক সম্পর্ককে সমীকরণে রূপান্তর করতে হলে, একটি আনুপাতিক ধ্রুবক দ্বারা গুণ করতে হবে, যা এই ক্ষেত্রে $1.22$): $1~\mathring{\mathrm{A}}=10^{-10}~\mathrm{m}$, $1~\mathrm{AU}=1.496\times10^{11}~\mathrm{m}$, $1$ আলোকবর্ষ $=9.461\times10^{15}~\mathrm{m}$।
+\end{bdoaainfobox}
 
 
 \pr{পিঁপড়ার আকাশ পর্যবেক্ষণ}{R}{2023}
@@ -1618,7 +1649,7 @@ An ant is observing the night sky on its way home. A nearby mango tree is $10~\m
 	
 	\item While observing the full Moon from directly beneath the tree, the ant notices that the Moon appears dimmer because some of its light is blocked by the leaves. Assume the Moon is directly overhead and the transmitted fraction of moonlight follows the Beer--Lambert law, where $n$ is the number of leaves per unit volume, $A$ is the area of each leaf, $h$ is the height of the canopy, and $\tau$ is the optical depth. If the unobstructed full Moon has an apparent magnitude of $m_0=-12.6$, calculate its apparent magnitude as observed by the ant. \m{4}
 
-	পূর্ণিমার চাঁদ পর্যবেক্ষণের সময় গাছটির ঠিক নিচে অবস্থানকারী পিঁপড়াটি লক্ষ্য করল, পাতাগুলোর কারণে চাঁদের আলো কিছুটা ক্ষীণ হয়ে গেছে। ধরে নাও, চাঁদ ঠিক মাথার উপরে অবস্থান করছে এবং পাতার মধ্য দিয়ে অতিক্রান্ত আলোর পরিমাণ বিয়ার--ল্যাম্বার্টের সূত্র অনুসরণ করে। এখানে $n$ হলো একক আয়তনে পাতার সংখ্যা, $A$ প্রতিটি পাতার ক্ষেত্রফল, $h$ গাছটির মুকুটের উচ্চতা এবং $\tau$ হলো আলোকীয় গভীরতা (Optical Depth)। বাধাহীন পূর্ণিমার চাঁদের আপাত ঔজ্জ্বল্য মান $m_0=-12.6$ হলে, পিঁপড়াটির কাছে চাঁদের আপাত ঔজ্জ্বল্য মান কত হবে?
+	পূর্ণিমার চাঁদ পর্যবেক্ষণের সময় গাছটির ঠিক নিচে অবস্থানকারী পিঁপড়াটি লক্ষ্য করল, পাতাগুলোর কারণে চাঁদের আলো কিছুটা ক্ষীণ হয়ে গেছে। ধরে নাও, চাঁদ ঠিক মাথার উপরে অবস্থান করছে এবং পাতার মধ্য দিয়ে অতিক্রান্ত আলোর পরিমাণ বিয়ার-ল্যাম্বার্টের সূত্র অনুসরণ করে। এখানে $n$ হলো একক আয়তনে পাতার সংখ্যা, $A$ প্রতিটি পাতার ক্ষেত্রফল, $h$ গাছটির মুকুটের উচ্চতা এবং $\tau$ হলো আলোকীয় গভীরতা (Optical Depth)। বাধাহীন পূর্ণিমার চাঁদের আপাত ঔজ্জ্বল্য মান $m_0=-12.6$ হলে, পিঁপড়াটির কাছে চাঁদের আপাত ঔজ্জ্বল্য মান কত হবে?
 
 	\[
 	\frac{f}{f_0}=e^{-\tau},
@@ -1672,7 +1703,7 @@ In 1993, the famous Crab Nebula had an angular radius of $3~\mathrm{arcmin}$. Th
 
 The star Dschubba ($\delta$ Sco) had a measured parallax of $p=8~\mathrm{mas}$ five years ago. Assuming that the star is a spherical blackbody with radius $R=7.5\,\mathrm{R}_\odot$ and surface temperature $T=28,000~\mathrm{K}$, determine the following stellar parameters. Neglect interstellar extinction. For bolometric magnitudes, use $M_{\mathrm{bol},\odot}=4.74$.
 
-অনুরাধা\footnote{এই সংকলনে ব্যবহৃত তারার বাংলা নামগুলো ফাহিম রাজিত হোসেনের \href{https://rajit13.github.io/astro-bangla-dict.html\#bn-star-names}{\textcolor{bdoaaBurgundy}{বাংলা জ্যোতির্বিজ্ঞান অভিধানের হালনাগাদ তারার তালিকা}} থেকে নেওয়া হয়েছে।} ($\delta$ Sco) নামক একটি তারার লম্বন কোণ $p=8~\mathrm{mas}$, যা মাপা হয়েছিল ৫ বছর আগে। ধরে নাও, তারাটি একটি গোলাকার কৃষ্ণবস্তু, যার ব্যাসার্ধ $R=7.5\,\mathrm{R}_\odot$ এবং পৃষ্ঠতাপমাত্রা $T=28,000~\mathrm{K}$। আন্তঃনাক্ষত্রিক আলোর শোষণ উপেক্ষা করে এবং বোলোমেট্রিক মানের জন্য $M_{\mathrm{bol},\odot}=4.74$ ব্যবহার করে, তারাটির নিচের বৈশিষ্ট্যগুলো নির্ণয় কর-- 
+অনুরাধা\footnote{তারার বাংলা নামগুলো \href{https://rajit13.github.io/astro-bangla-dict.html\#bn-star-names}{\textcolor{bdoaaBurgundy}{এই ওয়েবসাইট}} থেকে নেওয়া হয়েছে।} ($\delta$ Sco) নামক একটি তারার লম্বন কোণ $p=8~\mathrm{mas}$, যা মাপা হয়েছিল ৫ বছর আগে। ধরে নাও, তারাটি একটি গোলাকার কৃষ্ণবস্তু, যার ব্যাসার্ধ $R=7.5\,\mathrm{R}_\odot$ এবং পৃষ্ঠতাপমাত্রা $T=28,000~\mathrm{K}$। আন্তঃনাক্ষত্রিক আলোর শোষণ উপেক্ষা করে এবং বোলোমেট্রিক মানের জন্য $M_{\mathrm{bol},\odot}=4.74$ ব্যবহার করে, তারাটির নিচের বৈশিষ্ট্যগুলো নির্ণয় কর- 
 
 \begin{enumerate}[a.]
 	
@@ -1726,13 +1757,15 @@ The Sun is continuously radiating energy. Suppose the Sun loses its mass at a ra
 
 \pr{Hot Earth}{R}{2024}
 
-Suppose the Earth's magnetic field suddenly disappeared and the solar wind started colliding with the Earth's atmosphere. If a solar wind particle strikes the atmosphere of the Earth, then all the kinetic energy of the particle will be absorbed.
+Suppose the Earth's magnetic field suddenly disappeared and the solar wind started colliding with the Earth's atmosphere. If a solar wind particle strikes the atmosphere of the Earth, then all the kinetic energy of the particle will be absorbed. \m{5}
 
 ধরে নাও, পৃথিবীর চৌম্বক ক্ষেত্র হঠাৎ অস্তিত্বহীন হয়ে গেল এবং সৌর বায়ু পৃথিবীর বায়ুমণ্ডলের সাথে সংঘর্ষ শুরু করল। যদি একটি সৌর বায়ু কণা পৃথিবীর বায়ুমণ্ডলে আঘাত করে, তবে কণাটির সমস্ত গতিশক্তি শোষিত হবে।
 
+\begin{bdoaainfobox}
 Use the following values: $1~\mathrm{AU}=1.5\times10^{11}~\mathrm{m}$, the luminosity of the Sun $L_\odot=4\times10^{26}~\mathrm{W}$, and the total cross-sectional area of the Earth $\pi R_\Earth^2=1.5\times10^{14}~\mathrm{m^2}$.
 
 নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}=1.5\times10^{11}~\mathrm{m}$, সূর্যের উজ্জ্বলতা $L_\odot=4\times10^{26}~\mathrm{W}$ এবং পৃথিবীর প্রস্থচ্ছেদের ক্ষেত্রফল $\pi R_\Earth^2=1.5\times10^{14}~\mathrm{m^2}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1753,7 +1786,7 @@ Use the following values: $1~\mathrm{AU}=1.5\times10^{11}~\mathrm{m}$, the lumin
 
 \pr{Seeing Photons}{R}{2025}
 
-The retina of the human eye is the most sensitive to the yellow-green colour $\lambda=550~\mathrm{nm}$, for which the sensitivity threshold is $P=1.7\times10^{-18}~\mathrm{W}$, meaning we can see a light only if its intensity exceeds this value. What is the minimal number of photons that have to hit the retina over one minute for the light to be perceived?
+The retina of the human eye is the most sensitive to the yellow-green colour $\lambda=550~\mathrm{nm}$, for which the sensitivity threshold is $P=1.7\times10^{-18}~\mathrm{W}$, meaning we can see a light only if its intensity exceeds this value. What is the minimal number of photons that have to hit the retina over one minute for the light to be perceived? \m{3}
 
 মানব চোখের রেটিনা সবচেয়ে সংবেদনশীল হলো হলুদ-সবুজ আলোর ক্ষেত্রে। এর তরঙ্গদৈর্ঘ্য $550~\mathrm{nm}$। চোখের সংবেদনশীলতার সীমা $P=1.7\times10^{-18}~\mathrm{W}$ যার অর্থ, আমরা তখনই কোনো আলো দেখতে পাব, যখন এর তীব্রতা এই মানের চেয়ে বেশি হয়। সর্বনিম্ন কতগুলো ফোটন এক মিনিটে রেটিনাতে আঘাত করলে আমরা সেই আলো দেখতে পাব?
 
@@ -1762,11 +1795,13 @@ The retina of the human eye is the most sensitive to the yellow-green colour $\l
 
 Solar sails are currently a popularly discussed mode of inter\-stellar trans\-por\-ta\-tion, where the spaceships are designed like a huge sail, propelled by the push of the Sun's radiation. Your friend at NASA, who has been appointed the head of interstellar mission projects, wants the help of your astronomy knowledge to determine if such a thing is currently plausible. One thing that may strike you as odd at first look -- how could light push something? So let us first keep our argument on the Earth's surface.
 
-সৌর পাল বর্তমানে আন্তঃনাক্ষত্রিক পরিবহনের একটি আলোচিত বিষয়, যেখানে মহাকাশযানগুলিকে একটি বিশাল পাল-এর আকারে তৈরী করা হয়, যা সূর্যের বিকিরণের ধাক্কায় চালিত হয়। NASA-তে তোমার বন্ধু, যে আন্তঃনাক্ষত্রিক মিশন প্রকল্পের প্রধান নিযুক্ত হয়েছেন, তোমার জ্যোতির্বিজ্ঞানের জ্ঞানের সাহায্য চাইছে নির্ধারণ করতে যে এই ধরনের মহাকাশযান তৈরী বর্তমানে সম্ভব কিনা। প্রথম দেখায় যে বিষয়টি অদ্ভুত বলে মনে হতে পারে -- আলো কীভাবে কিছুকে ধাক্কা দিতে পারে? সেটি বোঝার জন্য প্রথমে পৃথিবীপৃষ্ঠে বিষয়টি বিবেচনা করা যাক।
+সৌর পাল বর্তমানে আন্তঃনাক্ষত্রিক পরিবহনের একটি আলোচিত বিষয়, যেখানে মহাকাশযানগুলিকে একটি বিশাল পাল-এর আকারে তৈরী করা হয়, যা সূর্যের বিকিরণের ধাক্কায় চালিত হয়। NASA-তে তোমার বন্ধু, যে আন্তঃনাক্ষত্রিক মিশন প্রকল্পের প্রধান নিযুক্ত হয়েছেন, তোমার জ্যোতির্বিজ্ঞানের জ্ঞানের সাহায্য চাইছে নির্ধারণ করতে যে এই ধরনের মহাকাশযান তৈরী বর্তমানে সম্ভব কিনা। প্রথম দেখায় যে বিষয়টি অদ্ভুত বলে মনে হতে পারে - আলো কীভাবে কিছুকে ধাক্কা দিতে পারে? সেটি বোঝার জন্য প্রথমে পৃথিবীপৃষ্ঠে বিষয়টি বিবেচনা করা যাক।
 
+\begin{bdoaainfobox}
 Use the following values: the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, the solar constant $S_\odot\approx1367~\mathrm{W\,m^{-2}}$, and the acceleration due to gravity $g_\Earth=9.8~\mathrm{m\,s^{-2}}$.
 
 আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, সৌর ধ্রুবক $S_\odot\approx1367~\mathrm{W\,m^{-2}}$ এবং অভিকর্ষজ ত্বরণ $g_\Earth=9.8~\mathrm{m\,s^{-2}}$ ব্যবহার করো।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1853,7 +1888,7 @@ Assume that these wavelength shifts are caused entirely by the star's motion alo
 	
 	\item Derive an expression for the effective surface temperature $T_e$ of the star in terms of its observed bolometric flux $F$, angular radius $\theta$, and the Stefan--Boltzmann constant $\sigma$. \m{3}
 	
-	তারাটির কার্যকর পৃষ্ঠতাপমাত্রা (Effective Temperature), $T_e$, আপাত বোলোমেট্রিক ফ্লাক্স $F$, কৌণিক ব্যাসার্ধ $\theta$ এবং স্টেফান--বোল্টজম্যান ধ্রুবক $\sigma$-এর সাহায্যে নির্ণয় করো।
+	তারাটির কার্যকর পৃষ্ঠতাপমাত্রা (Effective Temperature), $T_e$, আপাত বোলোমেট্রিক ফ্লাক্স $F$, কৌণিক ব্যাসার্ধ $\theta$ এবং স্টেফান-বোল্টজম্যান ধ্রুবক $\sigma$-এর সাহায্যে নির্ণয় করো।
 	
 	\item Calculate the radial velocity of the star corresponding to the minimum and maximum observed wavelengths. State whether the star is moving towards or away from Earth in each case. \m{3}
 	
@@ -1891,6 +1926,7 @@ The average human needs about $2000$ calories a day ($1~\mathrm{cal}=4.2~\mathrm
 
 মানুষের প্রতিদিন গড়ে $2000$ ক্যালরি প্রয়োজন। ($1$ ক্যালরি $=4.2~\mathrm{J}$)
 
+\begin{bdoaainfobox}
 \textit{Hint:} In fusion reactions, the energy comes from converting mass directly to energy using Einstein's mass--energy relation.
 
 \textit{ইঙ্গিত:} ফিউশন বিক্রিয়ায় আইনস্টাইনের ভর-শক্তি সম্পর্ক ব্যবহার করে ভরকে সরাসরি শক্তিতে রূপান্তর করে শক্তি উৎপাদিত হয়।
@@ -1898,6 +1934,7 @@ The average human needs about $2000$ calories a day ($1~\mathrm{cal}=4.2~\mathrm
 Use the following value: the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$.
 
 নিচের মানটি ব্যবহার করো: আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
+\end{bdoaainfobox}
 
 
 \pr{A Shower of Photons}{R}{2025}
@@ -1947,9 +1984,11 @@ A star was recently discovered with a planet orbiting it nearby. You, along with
 
 \end{itemize}
 
+\begin{bdoaainfobox}
 Use the following values: the apparent magnitude of the Sun $m_\odot\approx-26.74$, the solar luminosity $L_\odot\approx3.826\times10^{26}~\mathrm{W}$, $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$, $1~\mathrm{pc}=3.086\times10^{16}~\mathrm{m}$, Wien's constant $b=2.898\times10^{-3}~\mathrm{m\,K}$, and Stefan's constant $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$.
 
 নিচের মানগুলো ব্যবহার করো: সূর্যের আপাত ঔজ্জ্বল্য $m_\odot\approx-26.74$, সূর্যের দীপ্তি $L_\odot\approx3.826\times10^{26}~\mathrm{W}$, $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$, $1~\mathrm{pc}=3.086\times10^{16}~\mathrm{m}$, ভীনের ধ্রুবক $b=2.898\times10^{-3}~\mathrm{m\,K}$ এবং স্টেফানের ধ্রুবক $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -1974,9 +2013,11 @@ As an observational astronomer, you have discovered a binary star system. You're
 
 একজন পর্যবেক্ষণকারী জ্যোতির্বিজ্ঞানী হিসেবে তুমি একটি জোড়া তারা ব্যবস্থা আবিষ্কার করেছ। তুমি একজন অসাধারণ জ্যোতির্বিজ্ঞানী। তাই তুমি তারাগুলোর নাম দিয়েছ Awesome 1 এবং Awesome 2। তারাগুলোর বর্ণালী থেকে তুমি পেয়েছ যে, Awesome 1 যে তরঙ্গদৈর্ঘ্যে সর্বোচ্চ বিকিরণ করে তা হলো $4800$ Angstrom। তারাগুলো আবরণী জোড়া তারা, তাই তুমি সহজেই তাদের ব্যাসার্ধ সূর্যের ব্যাসার্ধের $4$ গুণ এবং $16$ গুণ বের করে ফেললে। তুমি আরো জানো যে, Awesome 2 ধরনের তারাগুলোর বোলমিতিক ঔজ্জ্বল্য $2.24$। (সূর্যের বোলমিতিক ঔজ্জ্বল্য $4.74$ এবং তাপমাত্রা $6000~\mathrm{K}$)
 
+\begin{bdoaainfobox}
 Use the following value: Wien's constant $b=2.898\times10^{-3}~\mathrm{m\,K}$.
 
 নিচের মানটি ব্যবহার করো: ভীনের ধ্রুবক $b=2.898\times10^{-3}~\mathrm{m\,K}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -2004,9 +2045,11 @@ Sir Nodnod is living on a planet within a certain star system. It is known that 
 
 স্যার নডনড ভিন্ন একটি সৌরজগতের একটি গ্রহে বাস করেন, যার আবর্তনকাল $36.05$ বছর এবং কক্ষপথের ব্যাসার্ধ $100~\mathrm{AU}$। হঠাৎ, সৌরজগতটির কেন্দ্রীয় তারাটি একটি কৃষ্ণগহ্বরে পরিণত হল, তারাটির ভর সংরক্ষিত রেখে।
 
+\begin{bdoaainfobox}
 Use the following values: $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$, $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, $h=6.626\times10^{-34}~\mathrm{J\,s}$, and $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$.
 
 $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$, $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, $h=6.626\times10^{-34}~\mathrm{J\,s}$ এবং $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$ ব্যবহার করো।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -2128,9 +2171,15 @@ Hafsa has discovered an exoplanet orbiting star Alpha in a binary system. Star A
 
 	যদি গ্রহটি শুধু আলফা থেকে আলো শোষণ করে, তবে এর সাম্য তাপমাত্রা কত হবে? (ধরে নাও সমস্ত আলোকরশ্মিই শোষিত হচ্ছে)
 
-	\item When the planet is on the line joining the stars, the two hemispheres receive light from either star. What needs to be the ratio of the hemispheres' absorptivities (i.e.\ $1-\mathrm{albedo}$) such that the equilibrium temperature is the same on both hemispheres? (N.B.: Take the ratio such that it comes out larger than $1$.)
+	\item When the planet is on the line joining the stars, the two hemispheres receive light from either star. What needs to be the ratio of the hemispheres' absorptivities (i.e.\ $1-\mathrm{albedo}$) such that the equilibrium temperature is the same on both hemispheres?
 
-	যখন গ্রহটি তারা দুটির মাঝে তাদের সংযোগকারী রেখার উপর থাকে, গ্রহের দুই গোলার্ধ দুটি তারার আলো শোষণ করে। দুই গোলার্ধে সাম্য তাপমাত্রা সমান হওয়ার জন্য দুই গোলার্ধের শোষণক্ষমতার (অর্থাৎ $1-$অ্যালবেডো) অনুপাত কত হতে হবে? (অনুপাতটি এমনভাবে নাও যেন তা $1$ এর চেয়ে বড় হয়)
+	যখন গ্রহটি তারা দুটির মাঝে তাদের সংযোগকারী রেখার উপর থাকে, গ্রহের দুই গোলার্ধ দুটি তারার আলো শোষণ করে। দুই গোলার্ধে সাম্য তাপমাত্রা সমান হওয়ার জন্য দুই গোলার্ধের শোষণক্ষমতার (অর্থাৎ $1-$অ্যালবেডো) অনুপাত কত হতে হবে?
+
+\begin{bdoaainfobox}
+\textit{Note:} Take the ratio such that it comes out larger than $1$.
+
+\textit{নোট:} অনুপাতটি এমনভাবে নাও যেন তা $1$-এর চেয়ে বড় হয়।
+\end{bdoaainfobox}
 
 \end{enumerate}
 
@@ -2180,9 +2229,11 @@ You measured that your distance from Earth's surface is $12000~\mathrm{km}$. Ear
 T^2=\frac{4\pi^2}{GM_{\Earth,\mathrm{f}}}a^3
 \]
 
+\begin{bdoaainfobox}
 Use the following value: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$.
 
 নিচের মানটি ব্যবহার করো: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$।
+\end{bdoaainfobox}
 
 
 \pr{Great Opposition}{R}{2018}
@@ -2255,9 +2306,11 @@ You are inside a rocket accelerating at $9.8~\mathrm{m\,s^{-2}}$ and going strai
 
 তুমি একটি রকেটের ভিতর আছো যা $9.8~\mathrm{m\,s^{-2}}$ এ ত্বরণে আছে এবং পৃথিবীর পৃষ্ঠ থেকে সরাসরি উপরে যাচ্ছে। তোমার আপাত ওজন কত? ধরে নাও তোমার ভর $50$ কেজি।
 
+\begin{bdoaainfobox}
 Use the following value: the acceleration due to gravity $g_\Earth=9.8~\mathrm{m\,s^{-2}}$.
 
 নিচের মানটি ব্যবহার করো: অভিকর্ষজ ত্বরণ $g_\Earth=9.8~\mathrm{m\,s^{-2}}$।
+\end{bdoaainfobox}
 
 
 \pr{Kepler's Second Law}{R}{2025}
@@ -2345,9 +2398,17 @@ Titan is the largest moon in the Saturn system, notable for its heavy $\mathrm{N
 
 	যদি টাইটানের কৌণিক আকার (angular size) পৃথিবী থেকে শনি গ্রহের প্রতিপক্ষ অবস্থানে (opposition) $0.8$ আর্কসেকেন্ড হিসেবে দেখা যায় এবং এর পৃষ্ঠের মহাকর্ষীয় ত্বরণ $1.35~\mathrm{m\,s^{-2}}$ হয়, তবে টাইটানের গড় ভর ঘনত্ব ($\rho$) নির্ণয় করো। শনি গ্রহের গড় কক্ষীয় ব্যাসার্ধ $a_\Saturn=9.5~\mathrm{AU}$, যেখানে $1~\mathrm{AU}=1.5\times10^{11}~\mathrm{m}$।
 
-	\item Even though Titan may be less dense than Earth, its atmosphere is much denser compared to Earth's. For an object with such low gravity, it may seem intuitive to think that all the gases should escape out of its atmosphere. The exobase (the outermost part of the atmosphere) of Titan is about $1500~\mathrm{km}$ above its surface. Compute the escape velocity at the exobase of Titan. (Hint: If need be, compute Titan's mass from the information given in part a.)
+	\item Even though Titan may be less dense than Earth, its atmosphere is much denser compared to Earth's. For an object with such low gravity, it may seem intuitive to think that all the gases should escape out of its atmosphere. The exobase (the outermost part of the atmosphere) of Titan is about $1500~\mathrm{km}$ above its surface. Compute the escape velocity at the exobase of Titan.
 
-	টাইটান পৃথিবীর থেকে কম ঘনত্বের বস্তু হলেও, এর বায়ুমণ্ডলের ঘনত্ব পৃথিবীর বায়ুমণ্ডলের ঘনত্বের অনেক বেশি। এত স্বল্প অভিকর্ষের একটি উপগ্রহের জন্য তোমার মনে হতেই পারে যে টাইটানের বায়ুমণ্ডলের সমস্ত গ্যাসের মহাকাশে মুক্ত হয়ে যাওয়া উচিত। টাইটানের এক্সোবেজ (বায়ুমণ্ডলের সর্ববাইরের স্তর) এর উচ্চতা যদি $1500~\mathrm{km}$ হয়, তাহলে এই স্তরে মুক্তিবেগ কত হবে তা নির্ণয় কর। (হিন্টঃ প্রয়োজনসাপেক্ষে টাইটানের ভর তুমি a. অংশ থেকে হিসাব করতে পারবে।)
+	টাইটান পৃথিবীর থেকে কম ঘনত্বের বস্তু হলেও, এর বায়ুমণ্ডলের ঘনত্ব পৃথিবীর বায়ুমণ্ডলের ঘনত্বের অনেক বেশি। এত স্বল্প অভিকর্ষের একটি উপগ্রহের জন্য তোমার মনে হতেই পারে যে টাইটানের বায়ুমণ্ডলের সমস্ত গ্যাসের মহাকাশে মুক্ত হয়ে যাওয়া উচিত। টাইটানের এক্সোবেজ (বায়ুমণ্ডলের সর্ববাইরের স্তর) এর উচ্চতা যদি $1500~\mathrm{km}$ হয়, তাহলে এই স্তরে মুক্তিবেগ কত হবে তা নির্ণয় কর।
+
+\begin{bdoaainfobox}
+\begin{bdoaainfobox}
+\textit{Hint:} If need be, compute Titan's mass from the information given in part a.
+
+\textit{ইঙ্গিত:} প্রয়োজনসাপেক্ষে টাইটানের ভর তুমি a. অংশ থেকে হিসাব করতে পারবে।
+\end{bdoaainfobox}
+\end{bdoaainfobox}
 
 	\item Compute the thermal (RMS) velocity at the exobase of Titan for nitrogen (atomic mass $28$), assuming an exobase temperature of $90~\mathrm{K}$. What is the ratio of the escape velocity to the thermal velocity for nitrogen at the exobase of Titan?
 
@@ -2523,9 +2584,11 @@ A spacecraft of $5000~\mathrm{kg}$ was orbiting the Earth at an altitude of $15\
 
 একটি $5000$ কেজি ভরের মহাকাশযান পৃথিবী থেকে $15\,\mathrm{R}_\Earth$ দূরত্বে থেকে পৃথিবীকে প্রদক্ষিণ করছিল। হঠাত করে মহাকাশ যানটি নিজের সাপেক্ষে পৃথিবীর কেন্দ্রের দিকে একটি $500~\mathrm{kg}$ ভরের বস্তু $4~\mathrm{km\,s^{-1}}$ বেগে ছেড়ে দিল। ($5000$ কেজি ভরের মধ্যে ছেড়ে দেওয়া $500~\mathrm{kg}$ ভরও অন্তর্ভুক্ত ছিল।)
 
+\begin{bdoaainfobox}
 Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, the mass of the Earth $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$, and the radius of the Earth $R_\Earth\approx6.371\times10^6~\mathrm{m}$.
 
 নিচের মানগুলো ব্যবহার করো: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$, পৃথিবীর ভর $M_\Earth\approx5.972\times10^{24}~\mathrm{kg}$ এবং পৃথিবীর ব্যাসার্ধ $R_\Earth\approx6.371\times10^6~\mathrm{m}$।
+\end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
@@ -2676,7 +2739,7 @@ Hafsa observed that the orbital speed of stars at the edge of the Erineyes galax
 এই সংকলনের কোনো সমস্যায় আটকে গেলে কোথায় ফিরবে? তত্ত্ব বোঝার জন্য নিচের বইটি, আর অনুশীলনের জন্য পরের পাতার প্রশ্নগুলো কাজে লাগাতে পারো। গাঢ় লাল রঙের লেখায় চাপ দিলে সংশ্লিষ্ট পাতাটি খুলবে।
 
 \resheading{অলিম্পিয়াডের প্রস্তুতির জন্য প্রস্তাবিত বই}
-{\large\reslink{https://rajit13.github.io/research.html\#astrobook}{জ্যোতির্বিজ্ঞানের যতকিছু — অলিম্পিয়াড ও অন্যান্য}\par}
+{\large\reslink{https://rajit13.github.io/research.html\#astrobook}{জ্যোতির্বিজ্ঞানের যতকিছু - অলিম্পিয়াড ও অন্যান্য}\par}
 ফাহিম রাজিত হোসেন ও মোঃ মাহমুদুন্নবী\\
 তাম্রলিপি, প্রথম প্রকাশ ফেব্রুয়ারি ২০২৬।
 

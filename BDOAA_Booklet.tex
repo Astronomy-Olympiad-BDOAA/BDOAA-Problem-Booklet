@@ -51,6 +51,7 @@ footskip=8mm
 \usepackage{ifsym}
 \usepackage{siunitx}
 \usepackage{wrapfig}
+\usepackage{qrcode}
 \usepackage{multicol}
 \usepackage{tcolorbox}
 \usepackage{bm}
@@ -2718,6 +2719,19 @@ Hafsa observed that the orbital speed of stars at the edge of the Erineyes galax
 \phantomsection
 \addcontentsline{toc}{section}{পাঠসহায়িকা ও তথ্যসূত্র}
 \markboth{পাঠসহায়িকা ও তথ্যসূত্র}{}
+% Use the same public URL for each printed code and its clickable title.
+\newcommand{\bookshopURL}{https://www.rokomari.com/book/471442/jyotirbigganer-jotokichu}
+\newcommand{\bdoaaURL}{https://bdoaa.bd/}
+\newcommand{\qrImage}[1]{\qrcode[height=16mm,level=M]{#1}}
+\newcommand{\resourceQR}[1]{%
+  \begin{wrapfigure}[4]{r}{22mm}%
+    \vspace{-\intextsep}%
+    \centering
+    \setlength{\fboxsep}{3mm}%
+    \colorbox{white}{\color{black}\expandafter\qrImage\expandafter{#1}}%
+    \vspace{-\intextsep}%
+  \end{wrapfigure}%
+}
 \newcommand{\reslink}[2]{\href{#1}{\textcolor{bdoaaBurgundy}{#2}}}
 \newcommand{\resheading}[1]{\par\medskip{\large\color{bdoaaNavy}#1\par}\nopagebreak}
 \newcommand{\respage}[1]{{\LARGE\color{bdoaaNavy}#1\par}\vspace{1mm}{\color{covermain}\hrule height 0.8pt}\smallskip}
@@ -2731,9 +2745,10 @@ Hafsa observed that the orbital speed of stars at the edge of the Erineyes galax
 ফাহিম রাজিত হোসেন ও মোঃ মাহমুদুন্নবী\\
 তাম্রলিপি, প্রথম প্রকাশ ফেব্রুয়ারি ২০২৬।
 
+\resourceQR{\bookshopURL}
 জ্যোতির্বিজ্ঞান অলিম্পিয়াডের প্রস্তুতির জন্য বিডিওএএ একমাত্র এই বইটিই সুপারিশ করে। পূর্ণাঙ্গ প্রস্তুতি নিতে চাইলে বইটির একটি কপি সংগ্রহ করে এই সংকলনের পাশাপাশি পড়ার অনুরোধ রইল।
 
-\reslink{https://www.rokomari.com/book/471442/jyotirbigganer-jotokichu}{রকমারিতে বইটি দেখো}
+\reslink{\bookshopURL}{রকমারিতে বইটি দেখো}
 
 \resheading{কোন সমস্যার জন্য কোন অধ্যায়?}
 কোনো তারা কখন উদিত হবে কিংবা দিগন্তের কত ওপরে দেখা যাবে, এমন প্রশ্নে প্রথম অধ্যায়ের জ্যামিতি কাজে লাগবে। তারার রং থেকে তাপমাত্রা নির্ণয়ের জন্য পড়ো দ্বিতীয় অধ্যায়ের বিকিরণ সূত্রগুলো।
@@ -2745,7 +2760,8 @@ Hafsa observed that the orbital speed of stars at the edge of the Erineyes galax
 
 \clearpage
 \respage{অনুশীলন ও আরও পড়াশোনা}
-\resheading{\reslink{https://bdoaa.bd/}{বাংলাদেশ জ্যোতির্বিজ্ঞান ও জ্যোতিঃপদার্থবিজ্ঞান অলিম্পিয়াড}}
+\resheading{\reslink{\bdoaaURL}{বাংলাদেশ জ্যোতির্বিজ্ঞান ও জ্যোতিঃপদার্থবিজ্ঞান অলিম্পিয়াড}}
+\resourceQR{\bdoaaURL}
 বিডিওএএর আঞ্চলিক ও জাতীয় পর্বের নির্বাচিত প্রশ্ন নিয়ে এই সংকলন। চলতি বছরের বিজ্ঞপ্তি ও নিবন্ধনের তথ্য পাবে অলিম্পিয়াডের ওয়েবসাইটে। কোন বিষয় দিয়ে শুরু করবে ভাবছ? \reslink{https://bdoaa.bd/en/preparation/}{প্রস্তুতির পাতাটি} দেখে একটি বিষয় বেছে নাও। সেই বিষয়ের আঞ্চলিক পর্বের প্রশ্ন দিয়ে শুরু করে জাতীয় পর্বের প্রশ্নে যাও।
 
 \resheading{\reslink{https://ioaastrophysics.org/}{আন্তর্জাতিক জ্যোতির্বিজ্ঞান ও জ্যোতিঃপদার্থবিজ্ঞান অলিম্পিয়াড}}

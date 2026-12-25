@@ -2611,13 +2611,14 @@ Suppose Earth is replaced by a black hole of mass $3\,\mathrm{M}_\odot$. The Sun
 
 \pr{Great Opposition}{R}{2018}
 
-Two planets, X and Y, revolve counterclockwise around a star in circular orbits. The ratio of their orbital radii is $r_Y:r_X=1:5$. Initially, both planets are aligned with the star, as shown in Figure~$a$. Exactly $7$ years later, planet X has completed one-quarter of its orbit and reaches the position shown in Figure~$b$. Using Kepler's third law, $P^2\propto r^3$, determine the angular position of planet Y at that time, measured counterclockwise from its initial position. Indicate its position in Figure~$b$. \m{5}
+Planets X and Y orbit a star counterclockwise in circles with radii in the ratio $r_Y:r_X=1:5$. From the alignment in Figure~$a$, X completes a quarter orbit in $7$ years (Figure~$b$). Using Kepler's third law, $P^2\propto r^3$, determine the angular position of planet Y at that time, measured counterclockwise from its initial position in the range $0^\circ\leq\theta_Y<360^\circ$. Indicate its position in Figure~$b$. \m{5}
 
-দুটি গ্রহ X এবং Y বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীত দিকে একটি তারাকে কেন্দ্র করে আবর্তন করে। তাদের কক্ষপথের ব্যাসার্ধের অনুপাত $r_Y:r_X=1:5$। শুরুতে গ্রহ দুটি ও তারাটি চিত্র $a$-এর মতো একই সরলরেখায় অবস্থান করছিল। ঠিক $7$ বছর পর X গ্রহটি তার কক্ষপথের এক-চতুর্থাংশ অতিক্রম করে চিত্র $b$-এর অবস্থানে পৌঁছায়। কেপলারের তৃতীয় সূত্র $P^2\propto r^3$ ব্যবহার করে প্রাথমিক অবস্থান থেকে ঘড়ির কাঁটার বিপরীত দিকে Y গ্রহটির কৌণিক অবস্থান নির্ণয় করো। চিত্র $b$-তে গ্রহটির অবস্থান চিহ্নিত করো।
+X ও Y গ্রহ দুটি বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীত দিকে একটি তারাকে প্রদক্ষিণ করে। তাদের কক্ষপথের ব্যাসার্ধের অনুপাত $r_Y:r_X=1:5$। চিত্র $a$-এর অবস্থান থেকে $7$ বছরে X এক-চতুর্থাংশ কক্ষপথ পেরিয়ে চিত্র $b$-এর অবস্থানে পৌঁছায়। কেপলারের তৃতীয় সূত্র $P^2\propto r^3$ ব্যবহার করে Y গ্রহটির প্রাথমিক অবস্থান থেকে ঘড়ির কাঁটার বিপরীত দিকে কোণ মেপে $0^\circ\leq\theta_Y<360^\circ$ পরিসরে এর অবস্থান নির্ণয় করো। চিত্র $b$-তে গ্রহটির অবস্থান চিহ্নিত করো।
 
 % Draw both panels at identical scale, with r_Y:r_X = 1:5.
 % Keep the inner orbit blank in (b) for the student's construction.
 \begin{center}
+\scalebox{0.78}{%
 \begin{tikzpicture}[
   x=1mm,y=1mm,>=latex,line cap=round,
   outerpath/.style={draw=bdoaaNavy!80,line width=.65pt},
@@ -2650,7 +2651,7 @@ Two planets, X and Y, revolve counterclockwise around a star in circular orbits.
   \draw[bdoaaNavy!20] (28,-20)--(28,21);
   \node[text=bdoaaNavy] at (0,-25) {\textbf{(a)}\enspace $t=0$};
   \node[text=bdoaaNavy] at (56,-25) {\textbf{(b)}\enspace $t=7\,\mathrm{yr}$};
-\end{tikzpicture}
+\end{tikzpicture}}
 \end{center}
 \bdoaaresult{$\theta_Y\simeq286.2^\circ$ counterclockwise (fourth quadrant).}
 
@@ -2792,6 +2793,7 @@ Mars orbits the Sun with an eccentricity of $0.0934$.
 
     মঙ্গলের বর্তমান কক্ষীয় কৌণিক ভরবেগ ও একই অর্ধবৃহৎ অক্ষবিশিষ্ট বৃত্তাকার কক্ষপথে এর কৌণিক ভরবেগের অনুপাত নির্ণয় করো।
 
+    \par\Needspace{10\baselineskip}
     \item Assume a nonrotating Mars and a launch from rest with no losses. Including orbital insertion, calculate the minimum energy required to launch a $100\,\mathrm{kg}$ satellite from the surface of Mars into an orbit with a semi-minor axis $b=10000\,\mathrm{km}$ and an eccentricity of $e=0.0934$. \m{4}
 
     মঙ্গলের পৃষ্ঠে স্থির অবস্থায় থাকা $100\,\mathrm{kg}$ ভরের একটি উপগ্রহকে এমন একটি কক্ষপথে স্থাপন করতে হবে যার অর্ধক্ষুদ্র অক্ষ $b=10000\,\mathrm{km}$ এবং উৎকেন্দ্রিকতা $e=0.0934$। মঙ্গলের ঘূর্ণন ও শক্তিক্ষয় উপেক্ষা করলে উৎক্ষেপণ থেকে কক্ষপথে স্থাপন পর্যন্ত ন্যূনতম কত শক্তি লাগবে?

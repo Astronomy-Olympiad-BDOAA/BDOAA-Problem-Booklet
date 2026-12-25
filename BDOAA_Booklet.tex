@@ -271,7 +271,7 @@ footskip=8mm
 
 % Marks aligned in a fixed right-hand gutter, without page-number parsing.
 % The zero-width box extends into the existing 12 mm or 17 mm body margin.
-% Chapter 1: short results only. Keep each answer strip with the preceding text.
+% Chapters 1 and 2: short results only. Keep each answer strip with the preceding text.
 \definecolor{resultGreen}{HTML}{10513D}
 \definecolor{resultGrey}{HTML}{F0F1F1}
 \newcommand{\bdoaaresult}[1]{%
@@ -1173,6 +1173,7 @@ You're the Royal Astronomer in an alternate universe where Caesar ignored his ad
 
 \addtocontents{toc}{\protect\columnbreak}
 \section{Positional Astronomy}
+\raggedbottom
 
 \pr{Abir's Observation}{R}{2018}
 
@@ -1199,7 +1200,7 @@ At sunset, Abir observed that the altitude of Venus was $a_\Venus=+19.36^\circ$,
 	আবির যে স্থান থেকে পর্যবেক্ষণ করছিল, সেখানকার অক্ষাংশ, $\phi$ কত?
 	
 \end{enumerate}
-
+\bdoaaresult{a) $a_\odot\simeq75^\circ$; b) Not unique ($77.4\,\mathrm{min}$ for a vertical descent at $15^\circ/\mathrm{h}$); c) $8.3^\circ\lesssim\phi\lesssim38.6^\circ$ N, not unique.}
 
 \pr{Daylight}{R}{2018}
 
@@ -1228,7 +1229,20 @@ The graph above shows the number of hours of daylight throughout the year at fou
 	২০শে মার্চ এবং ২২শে সেপ্টেম্বর চারটি অক্ষাংশেই দিনের আলো পাওয়ার সময়কাল প্রায় সমান হয় কেন?
 	
 \end{enumerate}
+\bdoaaresult{a) $\simeq10\,\mathrm{h}$; b) $60^\circ$ N; c) Equinoxes, $\delta_\odot\simeq0^\circ$, daylight $\simeq12\,\mathrm{h}$.}
 
+\pr{How far is Singapore?}{R}{2024}
+
+Suppose you are in a city on the equator whose longitude is $74^\circ$~W. Singapore is also on the equator, and the longitude of Singapore is $104^\circ$~E. What is the distance between Singapore and your city in km? The radius of the Earth is $R_\Earth=6378~\mathrm{km}$. \m{4}
+
+মনে করো, তুমি বিষুবরেখার উপর একটি শহরে আছো যার দ্রাঘিমা $74^\circ$~W। সিঙ্গাপুরও বিষুবরেখার উপরে আছে এবং এর দ্রাঘিমা $104^\circ$~E। সিঙ্গাপুর এবং তোমার শহরের দূরত্ব কিলোমিটারে কত? (পৃথিবীর ব্যাসার্ধ $R_\Earth=6378~\mathrm{km}$)
+
+\begin{bdoaainfobox}
+\textit{Hint:} Think about the arc length of a circle.
+
+\textit{ইঙ্গিত:} বৃত্তচাপের দৈর্ঘ্য হিসেবে চিন্তা করো।
+\end{bdoaainfobox}
+\bdoaaresult{$s\simeq1.98\times10^4\,\mathrm{km}$.}
 
 \pr{Long Night in Winterfell}{R}{2021}
 
@@ -1264,8 +1278,32 @@ Somewhere beyond the Wall, on a random summer solstice day, Jon Snow noted that 
 	জন স্নো যে স্থান থেকে তার পর্যবেক্ষণ চালাচ্ছে, সে স্থানে বছরে আনুমানিক কত দিন সূর্যোদয় হবে না? বায়ুমণ্ডলীয় প্রতিসরণ উপেক্ষা করো।
 	
 \end{enumerate}
+\bdoaaresult{a) $\phi\simeq73.45^\circ$ N; b) $+6.90^\circ$; c) $\simeq34.7^\circ$ ($N=212$); d) $\simeq90\,\mathrm{d}$.}
 
-\clearpage
+\pr{Culmination}{R}{2022}
+
+\begin{bdoaainfobox}
+\textit{N.B: Proper conditions and diagrams are necessary for solution of all the parts below.}
+
+লক্ষণীয়: নিচের সব অংশের সমাধানের জন্য উপযুক্ত শর্ত উল্লেখ করা এবং চিত্র আঁকা আবশ্যক।
+\end{bdoaainfobox}
+
+\begin{enumerate}[a.]
+	
+	\item Calculate the height of the upper and lower culmination of the star El Nath ($\beta$ Tau) as seen from the city of Irpin, Kyiv region ($\phi=50^\circ31'$). The declination of the star $\delta=+28^\circ37'$. \m{3}
+	
+	বৃষরাশির তারা অগ্নিকে ($\beta$ Tau) কিয়েভ অঞ্চলের ইরপিন শহর (অক্ষাংশ $\phi=50^\circ31'$) থেকে দেখলে উচ্চগমন এবং নিম্নগমনের (lower culmination) সময় উন্নতি কত হবে? তারাটির বিষুবলম্ব $\delta=+28^\circ37'$।
+	
+	\item Under what conditions will the star never rise in Genichesk ($\phi=46^\circ10'$)? \m{2}
+	
+	কোন শর্তে তারাটিকে হেনিচেস্ক শহরে ($\phi=46^\circ10'$) কখনো উদয় হতে দেখা যাবে না?
+	
+	\item For how long during a sidereal day is the star Aldebaran ($\alpha$ Tau, $\delta=16^\circ33'$) above the horizon in Kyiv? \m{3}
+	
+	এক নাক্ষত্র দিনে কতক্ষণ ধরে রোহিণী তারাকে ($\alpha$ Tau, $\delta=16^\circ33'$) কিয়েভ শহরের আকাশে দিগন্তের উপরে দেখা যাবে?
+	
+\end{enumerate}
+\bdoaaresult{a) $h_{\rm upper}=+68^\circ06'$, $h_{\rm lower}=-10^\circ52'$; b) $\delta\leq-43^\circ50'$ (El Nath rises); c) $14^{\rm h}49^{\rm m}$ sidereal, using $\phi=50^\circ31'$.}
 
 \pr{Moon in the Daytime Sky!}{R}{2019}
 
@@ -1289,31 +1327,7 @@ Somewhere beyond the Wall, on a random summer solstice day, Jon Snow noted that 
 	ধরো, একদিন বাংলাদেশ থেকে পূর্ণগ্রাস সূর্যগ্রহণ দেখা গেল যখন সূর্য একদম আমাদের ($23.5^\circ~\mathrm{N}$) মাথার উপরে ছিল। ধরে নাও, চাঁদ খ-বিষুবরেখা (celestial equator) বরাবর চলে। এই অবস্থায় চাঁদের ছায়ার আমাদের অক্ষাংশ বরাবর বেগ কত হতে হবে?
 	
 \end{enumerate}
-
-
-\clearpage
-\pr{Culmination}{R}{2022}
-
-\textit{N.B: Proper conditions and diagrams are necessary for solution of all the parts below.}
-
-লক্ষণীয়: নিচের সব অংশের সমাধানের জন্য উপযুক্ত শর্ত উল্লেখ করা এবং চিত্র আঁকা আবশ্যক।
-
-\begin{enumerate}[a.]
-	
-	\item Calculate the height of the upper and lower culmination of the star El Nath ($\beta$ Tau) as seen from the city of Irpin, Kyiv region ($\phi=50^\circ31'$). The declination of the star $\delta=+28^\circ37'$.
-	
-	বৃষরাশির তারা অগ্নিকে ($\beta$ Tau) কিয়েভ অঞ্চলের ইরপিন শহর (অক্ষাংশ $\phi=50^\circ31'$) থেকে দেখলে উচ্চগমন এবং নিম্নগমনের (lower culmination) সময় উন্নতি কত হবে? তারাটির বিষুবলম্ব $\delta=+28^\circ37'$।
-	
-	\item Under what conditions will the star never rise in Genichesk ($\phi=46^\circ10'$)?
-	
-	কোন শর্তে তারাটিকে হেনিচেস্ক শহরে ($\phi=46^\circ10'$) কখনো উদয় হতে দেখা যাবে না?
-	
-	\item For how long during a sidereal day is the star Aldebaran ($\alpha$ Tau, $\delta=16^\circ33'$) above the horizon in Kyiv?
-	
-	এক নাক্ষত্র দিনে কতক্ষণ ধরে রোহিণী তারাকে ($\alpha$ Tau, $\delta=16^\circ33'$) কিয়েভ শহরের আকাশে দিগন্তের উপরে দেখা যাবে?
-	
-\end{enumerate}
-
+\bdoaaresult{a) No daily Earthrise (synchronous rotation, no libration); b) Yes, $\mu_{\leftmoon}\simeq-5.4\,\mathrm{mag\,arcsec^{-2}}$ for $31''$; c) $\simeq0.52\,\mathrm{km\,s^{-1}}$ eastward (parallel tracks, synodic motion). Exact equatorial motion precludes a zenith eclipse at $23.5^\circ$ N.}
 
 \pr{Sunset and Zarathustra}{R}{2024}
 
@@ -1342,23 +1356,10 @@ Use the following value: the radius of the Earth $R_\Earth\approx6.371\times10^6
 	জরাথুষ্ট্র সূর্যাস্ত দেখতে গিয়ে মন খারাপ করল এবং সে আরও কিছুক্ষণ সূর্যাস্ত দেখতে চাইল। এজন্য সে তুড়ি বাজাল এবং জাদুর মতো সে তার $2~\mathrm{km}$ উপরের একটি চূড়ায় চলে আসল। সে অতিরিক্ত কত মিনিট সূর্যকে দেখতে পারবে?
 
 \end{enumerate}
-
-
-\pr{How far is Singapore?}{R}{2024}
-
-Suppose you are in a city on the equator whose longitude is $74^\circ$~W. Singapore is also on the equator, and the longitude of Singapore is $104^\circ$~E. What is the distance between Singapore and your city in km? The radius of the Earth is $R_\Earth=6378~\mathrm{km}$.
-
-মনে করো, তুমি বিষুবরেখার উপর একটি শহরে আছো যার দ্রাঘিমা $74^\circ$~W। সিঙ্গাপুরও বিষুবরেখার উপরে আছে এবং এর দ্রাঘিমা $104^\circ$~E। সিঙ্গাপুর এবং তোমার শহরের দূরত্ব কিলোমিটারে কত? (পৃথিবীর ব্যাসার্ধ $R_\Earth=6378~\mathrm{km}$)
-
-\begin{bdoaainfobox}
-\textit{Hint:} Think about the arc length of a circle.
-
-\textit{ইঙ্গিত:} বৃত্তচাপের দৈর্ঘ্য হিসেবে চিন্তা করো।
-\end{bdoaainfobox}
-
+\bdoaaresult{a) March or September equinox; $\phi$ undetermined unless both positions are due west. For $\phi=0^\circ$: b) $16\,\mathrm{min}$; c) $5.74\,\mathrm{min}$ extra.}
 
 \input{national_2021/constellation_image.tex}
-
+\bdoaaresult{a) $24.3^\circ$ N; b) $\Delta t=1^{\rm h}10^{\rm m}50^{\rm s}$ mean solar, $\mathrm{LST}=12^{\rm h}56^{\rm m}01.67^{\rm s}$; c) $19^{\rm h}48^{\rm m}27^{\rm s}$ apparent solar.}
 
 \pr{Astronomer Duo}{R}{2023}
 
@@ -1386,7 +1387,7 @@ Assume Earth is a perfect sphere of radius $R_\Earth=6371~\mathrm{km}$. Measure 
 	ধরে নাও, কৃত্রিম উপগ্রহ X প্যারিসের ঠিক উপর দিয়েও অতিক্রম করে। যখন উপগ্রহটি প্যারিসের সুবিন্দুতে অবস্থান করে, তখন তূর্যের শহর থেকে উপগ্রহটির অবস্থানের দিগংশ (Azimuth) নির্ণয় করো, সেটি দিগন্তের উপরে দৃশ্যমান হোক বা না হোক।
 	
 \end{enumerate}
-
+\bdoaaresult{a) $\phi\simeq15.4^\circ$ N; b) $s\simeq3.17\times10^3\,\mathrm{km}$; c) $A\simeq319.8^\circ$.}
 
 \pr{Disha's Observation}{R}{2024}
 
@@ -1409,7 +1410,7 @@ Disha lives in Panchagarh. She loves to observe the stars every night. On a wint
 	একটি তারার বিষুবলম্ব $\delta=-65.38^\circ$। দিশা কি তারাটি তার বাড়ি থেকে দেখতে পাবে? কক্সবাজার থেকে কি দেখতে পাবে?
 
 \end{enumerate}
-
+\bdoaaresult{a) Never rises: $\delta\leq-66.5^\circ$; never sets: $\delta\geq+66.5^\circ$ (limits graze the horizon); b) $3$ sidereal hours (due east, $\delta=0^\circ$); c) Panchagarh: no ($-1.71^\circ$); Cox's Bazar: yes ($+3.15^\circ$).}
 
 \pr{The Lake of Solstices}{R}{2026}
 
@@ -1443,10 +1444,10 @@ Assuming that the obliquity of the ecliptic is $\varepsilon_\Earth=23.5^\circ$, 
 	কর্কটক্রান্তি ও মকরক্রান্তির সময় সূর্যের বিষুবলম্বের মান যথাক্রমে $\delta_\odot=+\varepsilon_\Earth$ এবং $\delta_\odot=-\varepsilon_\Earth$। এখান থেকে দুই সূর্যোদয় বিন্দুর মধ্যকার কৌণিক পার্থক্য $\Delta A$, ক্রান্তিকোণ $\varepsilon_\Earth$ এবং পর্যবেক্ষকের অক্ষাংশ $\phi_{\mathrm{obs}}$-এর মধ্যে সম্পর্ক স্থাপনকারী রাশিটি প্রতিপাদন করো। প্রদত্ত $\Delta A=54^\circ$ ব্যবহার করে মানমন্দিরের অক্ষাংশ $\phi_{\mathrm{obs}}$ নির্ণয় করো।
 
 \end{enumerate}
-
+\bdoaaresult{a) $\sin h=\sin\phi\sin\delta_\odot+\cos\phi\cos\delta_\odot\cos HA$; b) $\cos HA_0=-\tan\phi\tan\delta_\odot$, $\cos A_0=\sin\delta_\odot/\cos\phi$; c) $\sin(\Delta A/2)=\sin\varepsilon_\Earth/\cos\phi$, $\phi\simeq\pm28.6^\circ$.}
 
 \input{national_2021/jack_in_a_well.tex}
-
+\bdoaaresult{a) $\theta=4.32^\circ$, $0.142\%$; b) $7.53\%$ per day or year; c) $\simeq47$ days per year; d) $55.77^\circ$ N.}
 
 \pr{Visibility of Bangabandhu Satellite-1}{R}{2018}
 
@@ -1473,19 +1474,22 @@ On 12 May, Bangladesh launched its first geostationary satellite, Bangabandhu Sa
 	বঙ্গবন্ধু স্যাটেলাইট-১ ঠিক ইন্দোনেশিয়ার মাথার উপরে অবস্থিত। অর্থাৎ, এটি সরাসরি বাংলাদেশের উপর নয়। ইন্দোনেশিয়ার দ্রাঘিমা যদি $110^\circ~\mathrm{E}$ হয়, তাহলে বাংলাদেশ থেকে উপগ্রহটিকে সর্বোচ্চ কত কোণে দেখা যাবে? বাংলাদেশের দ্রাঘিমা $90^\circ~\mathrm{E}$।
 	
 \end{enumerate}
-
+\bdoaaresult{a) $h\simeq35\,790\,\mathrm{km}$; b) $42.4\%$; c) $|\phi|_{\max}=81.3^\circ$; d) Elevation $54.5^\circ$ at $23.5^\circ$ N; equatorial upper bound $66.6^\circ$ for $\Delta\lambda=20^\circ$.}
 
 \input{national_2023/venus_transit.tex}
+\bdoaaresult{a) $T_A=5^{\rm h}25^{\rm m}26^{\rm s}$, $T_B=5^{\rm h}34^{\rm m}15^{\rm s}$; b) $\theta\simeq18.5''$; c) $\theta=|\varpi_\Venus-\varpi_\odot|$; d) $1\,\mathrm{AU}\simeq1.69\times10^8\,\mathrm{km}$.}
 
 \input{national_2024/observations_780_days.tex}
-
+\bdoaaresult{a) Star trails; polar-aligned equatorial mount with sidereal tracking. b) No; setting hour angles also matter. c) $S=|P^{-1}-P_\Earth^{-1}|^{-1}$.\\d) Planet 1: $S\simeq573\,\mathrm{d}$; max day $300$, min day $420$. Planet 2: $S\sim780\,\mathrm{d}$ (incomplete cycle); max day $0$, min day $780$. RA extrema need not be greatest elongations. e) Likely Venus and Mars, respectively.}
 
 \input{national_2026/occultations_rohini.tex}
-
+\bdoaaresult{a) $D=d_{\max}=\arcsin(\sin m+\sin p)\simeq m+p$. b1) $|\beta_{\leftmoon}|_{\max}=\min(i,|\beta_\star|+D)$ if $|\beta_\star|\leq i+D$. b2) $\Delta\lambda=2(\arcsin u_+-\arcsin u_-)$, $u_\pm=(\beta_\star\pm D)/i$ clipped to $[-1,1]$.\\c1) $D=1.21^\circ$, $-5.15^\circ\leq\beta_{\leftmoon}\leq-4.26^\circ$; c2) $\Delta\lambda=68.3^\circ$, $3.53\,\mathrm{yr}$; c3) August 2018.}
 
 \input{national_2025/motion_of_stars.tex}
+\bdoaaresult{a) $\Delta\theta=25.7011^\circ$; b) $1.6134\,\mathrm{pc}$; c) $\simeq1.68\times10^5\,\mathrm{yr}$; d) $\alpha_c=7^{\rm h}20^{\rm m}00.9^{\rm s}$, $\delta_c=-2^\circ47'04''$; e) $(\mu_{\delta,P},\mu_{\alpha,P})=(-171.2,-103.8)\,\mathrm{mas\,yr^{-1}}$.}
 
 \clearpage
+\flushbottom
 
 \section{Photometry and Observation}
 

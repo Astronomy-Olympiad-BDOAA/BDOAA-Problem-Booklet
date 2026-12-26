@@ -1,0 +1,42 @@
+\begingroup
+\linespread{1}\fontsize{9}{10.6}\selectfont
+\setlength{\parskip}{1.5pt}
+\par\Needspace{104mm}
+\pr{Moon Phase!}{N-J}{2024}
+
+The graph models the fraction of the Moon's visible disc illuminated by the Sun. It is zero at new moon and one at full moon. The curve is an idealised sinusoid, not a measurement of lunar brightness. Read both peaks to the nearest day.
+
+পৃথিবী থেকে চাঁদের যে চাকতি দেখা যায়, তার কত অংশ সূর্যের আলোয় আলোকিত তা নিচের লেখচিত্রে দেখানো হয়েছে। অমাবস্যায় এই ভগ্নাংশ শূন্য, পূর্ণিমায় এক। এখানে চাঁদের উজ্জ্বলতা মাপা হয়নি। হিসাব সহজ করতে আলোকিত অংশের পরিবর্তনকে সাইন তরঙ্গের মতো ধরা হয়েছে। শীর্ষবিন্দু দুটির তারিখ নিকটতম দিন পর্যন্ত পড়ো।
+
+\begin{center}
+% MoonPhase.webp: dates measured from 8 September, with four-day ticks.
+\begin{tikzpicture}[x=1.58mm,y=31mm,font=\scriptsize]
+\foreach \y in {0.2,0.4,0.6,0.8,1}
+  \draw[black!17,very thin] (0,\y)--(60,\y);
+\draw[->,semithick] (0,0)--(62,0);
+\draw[->,semithick] (0,0)--(0,1.1);
+\foreach \y in {0,0.2,0.4,0.6,0.8,1}
+  \draw (0,\y)--(-.6,\y) node[left,inner sep=1pt] {$\y$};
+\foreach \x/\d in {0/Sep 08,4/Sep 12,8/Sep 16,12/Sep 20,16/Sep 24,20/Sep 28,24/Oct 02,28/Oct 06,32/Oct 10,36/Oct 14,40/Oct 18,44/Oct 22,48/Oct 26,52/Oct 30,56/Nov 03,60/Nov 07}
+  \draw (\x,0)--(\x,-.03) node[rotate=90,anchor=east,inner sep=1.5pt] {\d};
+\node[rotate=90] at (-6.5,.5) {Illuminated fraction};
+\draw[bdoaaNavy,line width=1pt,domain=0:58,samples=160,smooth]
+  plot (\x,{0.5+0.5*cos(360*(\x-7)/29)});
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[a.]
+\item On what date in October does the graph show a full moon? \m{0.5}
+
+লেখচিত্র অনুযায়ী অক্টোবরের কত তারিখে পূর্ণিমা হয়েছিল?
+
+\item You plan to spend the next full-moon night with friends. Estimate the synodic month from the graph and predict the November full-moon date. \m{2}
+
+পরের পূর্ণিমার রাতটি বন্ধুদের সঙ্গে কাটাতে চাও। লেখচিত্র থেকে পরপর দুটি পূর্ণিমার মধ্যবর্তী সময় বা চন্দ্রযুতিকাল নির্ণয় করো। সেই হিসাবে নভেম্বরের কত তারিখে পূর্ণিমা হবে?
+
+\item Using $29.5\,\mathrm d$ as the reference synodic month, find the absolute percentage error in your period estimate. \m{1}
+
+চন্দ্রযুতিকালের মান $29.5$ দিন ধরে (b) অংশে তোমার পাওয়া সময়ের শতকরা ত্রুটির পরম মান নির্ণয় করো।
+\end{enumerate}
+\bdoaaresult{a) 14 October; b) $29\,\mathrm d$, 12 November; c) $1.7\%$.}
+\endgroup

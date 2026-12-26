@@ -1,0 +1,57 @@
+\begingroup
+\linespread{1}\fontsize{8.8}{10.2}\selectfont
+\setlength{\parskip}{1.5pt}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\par\Needspace{160mm}
+\pr{Around a Lot of Places in 80 Days}{N-J}{2024}
+
+Reading Jules Verne on a balcony overlooking the Rhine, Adnan wonders whether he could sail around Earth in 80 days. Imagine an uninterrupted ocean along the equator. Throughout the problem use $T=80$ days of $24$ hours each.
+
+রাইন নদীর ধারে বারান্দায় বসে জুল ভার্নের উপন্যাস পড়তে পড়তে আদনানের মনে হলো, পালতোলা নৌকায় কি ৮০ দিনে পৃথিবী ঘুরে আসা যায়? কল্পনা করো, বিষুবরেখা ধরে পুরো পথটাই সমুদ্র। সব অংশে $T=80$ দিন এবং এক দিন ২৪ ঘণ্টা ধরো।
+
+\begin{enumerate}[a.]
+\item On a spherical Earth, approximate one nautical mile by an equatorial arc of $1'$. One knot is one nautical mile per hour. What average speed in knots is required? \m{1.5}
+
+পৃথিবীকে গোলাকার ধরো। বিষুবরেখার যে চাপ পৃথিবীর কেন্দ্রে $1'$ কোণ উৎপন্ন করে, তার দৈর্ঘ্য প্রায় এক নটিক্যাল মাইল। ঘণ্টায় এক নটিক্যাল মাইল চলার দ্রুতিকে এক নট বলে। আদনানকে গড়ে কত নট দ্রুতিতে চলতে হবে?
+
+\item On a planet of radius $nR_\Earth$, define a local nautical mile and knot in the same way. Would the numerical answer in local knots change? Explain. \m{2}
+
+$nR_\Earth$ ব্যাসার্ধের একটি গ্রহে একইভাবে স্থানীয় নটিক্যাল মাইল ও নট সংজ্ঞায়িত করা হলো। স্থানীয় নট এককে (a) অংশের উত্তরের সংখ্যামান কি বদলাবে? ব্যাখ্যা করো।
+\end{enumerate}
+
+Could Adnan move fast enough to escape? Model a nonrotating sphere of mass $M$ and radius $R$. After launch only gravity acts on the object of mass $m$ at altitude $h$. At the escape threshold the object just reaches infinity with zero speed.
+
+আদনানের ভয়, অত দ্রুত চললে সে মহাশূন্যে ছিটকে যাবে! $M$ ভর ও $R$ ব্যাসার্ধের একটি অঘূর্ণায়মান গোলক ধরো। নিক্ষেপের পর $h$ উচ্চতায় $m$ ভরের বস্তুর ওপর কেবল মহাকর্ষ বল কাজ করে। ঠিক মুক্তিবেগে নিক্ষেপ করলে অসীম দূরত্বে বস্তুর দ্রুতি শূন্যের দিকে যায়।
+\[
+ E=K+U=\mathrm{constant},\qquad K=\tfrac12 mv^2,\qquad U=-\frac{GMm}{R+h}.
+\]
+\begin{enumerate}[a.,start=3]
+\item Derive Earth's surface escape speed ($h=0$). Is Adnan's fear justified? \m{2}
+
+পৃথিবীপৃষ্ঠে ($h=0$) মুক্তিবেগের রাশি প্রতিপাদন করো। আদনানের ভয়ের কোনো কারণ আছে কি?
+
+\item For a hypothetical sphere of mass $M_\Earth$, find the radius at which the speed needed to cover one circumference in 80 days equals the surface escape speed. \m{2}
+
+$M_\Earth$ ভরের একটি কাল্পনিক গোলকের ব্যাসার্ধ কত হলে ৮০ দিনে তার পরিধির সমান পথ পাড়ি দেওয়ার দ্রুতি ও পৃষ্ঠের মুক্তিবেগ সমান হবে?
+\end{enumerate}
+\begin{bdoaainfobox}
+\footnotesize
+\textbf{Hint.} If needed, use the circular orbital speed at radius $R$.
+
+\textbf{ইঙ্গিত।} প্রয়োজনে $R$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে প্রদক্ষিণের দ্রুতি ব্যবহার করো।
+\[
+ v_{\mathrm{esc}}=\sqrt{2}\,v_{\mathrm{circ}}(R).
+\]
+\end{bdoaainfobox}
+\begin{enumerate}[a.,start=5]
+\item At a constant speed equal to Earth's surface escape speed, could he cover the Sun's circumference within 80 days? What about Jupiter's? Compare path lengths only. \m{2.5}
+
+পৃথিবীপৃষ্ঠের মুক্তিবেগের সমান ধ্রুব দ্রুতিতে চললে ৮০ দিনের মধ্যে কি সূর্যের পরিধির সমান পথ পাড়ি দেওয়া যাবে? বৃহস্পতির ক্ষেত্রে কী হবে? শুধু পথের দৈর্ঘ্য বিবেচনা করো।
+
+\item Could any spacecraft complete a circle of radius $2\times10^5\,\mathrm{AU}$ around the Sun in 80 days as measured in the Sun's frame? \m{1.5}
+
+সূর্যের সাপেক্ষে ৮০ দিনে কোনো মহাকাশযান কি সূর্যকে কেন্দ্র করে $2\times10^5\,\mathrm{AU}$ ব্যাসার্ধের বৃত্তাকার পথ একবার ঘুরে আসতে পারবে?
+\end{enumerate}
+\bdoaaresult{a) $11.25$ knots; b) $11.25$ local knots ($v\propto n$); c) $v_{\mathrm{esc},\Earth}=\sqrt{2GM_\Earth/R_\Earth}\simeq11.2\,\mathrm{km\,s^{-1}}$, no; d) $R=[GM_\Earth T^2/(2\pi^2)]^{1/3}\simeq9.88\times10^8\,\mathrm m$; e) Both yes: $t_\odot\simeq4.52\,\mathrm d$, $t_\Jupiter\simeq0.465\,\mathrm d$; f) No, $v\simeq91c$.}
+\endgroup

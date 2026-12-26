@@ -3078,4 +3078,11 @@ Tycho Brahe was a Danish astronomer. Although the telescope had not yet been inv
 \reslink{https://rajit13.github.io/starcharts101/}{স্টার চার্টস ১০১ অ্যান্ড প্র্যাকটিসেস} থেকে একটি তারাচিত্র বেছে নাও। নাম না দেখে প্রথমে পরিচিত তারামণ্ডলগুলো চিহ্নিত করো। তারপর উজ্জ্বল তারাগুলোর অবস্থান মিলিয়ে দেখো।
 \clearpage
 \endgroup
+
+% Full-page A5 back cover after the final resources page.
+\thispagestyle{empty}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+  \node[inner sep=0pt,outer sep=0pt] at (current page.center)
+    {\includegraphics[width=\paperwidth,height=\paperheight]{images/back-cover.pdf}};
+\end{tikzpicture}\par
 \end{document}

@@ -1,0 +1,30 @@
+\pr{টেলিস্কোপের নজরে}{N-J}{2025}
+
+On the evening of 17 April 2025, an observer in Milan sees three stars of equal apparent magnitude. Their equatorial coordinates are given below.
+
+২০২৫ সালের ১৭ এপ্রিল সন্ধ্যায় ইতালির মিলান শহর থেকে একজন পর্যবেক্ষক সমান আপাত ঔজ্জ্বল্যের তিনটি তারা দেখলেন। নিচের সারণিতে তারা তিনটির খ-বিষুব স্থানাঙ্ক দেওয়া আছে।
+
+\par\Needspace{34mm}
+\begin{center}
+\small
+\begin{tabular}{ccc}\hline
+Star & $\alpha_{2025}$ & $\delta_{2025}$\\ \hline
+1 & $6^{\mathrm h}30^{\mathrm m}$ & $+35^\circ20'$\\
+2 & $6^{\mathrm h}30^{\mathrm m}$ & $+34^\circ40'$\\
+3 & $6^{\mathrm h}24^{\mathrm m}$ & $+35^\circ20'$\\ \hline
+\end{tabular}
+\end{center}
+
+The telescope has an aperture diameter $D=200\,\mathrm{mm}$ and a focal ratio of $f/10$. Its focal plane holds a $4096\times4096$ CCD with square pixels of side $\ell_{\mathrm{pix}}=6.4\,\mu\mathrm m$. Assume the full sensor is usable. For each pair you may repoint the telescope and rotate the camera. Can stars 1 and 2 be recorded in a single exposure? Can stars 1 and 3? Justify both answers. \m{6}
+
+দূরবীনের পরিসরের ব্যাস $D=200\,\mathrm{mm}$ এবং ফোকাল অনুপাত $f/10$। এর ফোকাল তলে বসানো সিসিডিতে $4096\times4096$টি পিক্সেল আছে। প্রতিটি পিক্সেল বর্গাকার, যার এক বাহুর দৈর্ঘ্য $\ell_{\mathrm{pix}}=6.4\,\mu\mathrm m$। সিসিডির পুরোটা ব্যবহার করা যায়। প্রতিটি জোড়ার জন্য তুমি দূরবীনের দিক বদলাতে এবং ক্যামেরা ঘোরাতে পারো। ১ ও ২ নম্বর তারাকে কি একই ছবিতে ধরা যাবে? ১ ও ৩ নম্বর তারার ক্ষেত্রে কী হবে? দুটি উত্তরের পক্ষেই যুক্তি দাও।
+
+\begin{bdoaainfobox}
+\textbf{Hint.} In a spherical triangle, $C$ is the angle between sides $a$ and $b$, opposite side $c$.
+
+\textbf{ইঙ্গিত।} গোলকীয় ত্রিভুজে $a$ ও $b$ বাহুর মধ্যবর্তী কোণ $C$ এবং এর বিপরীত বাহু $c$। গোলকীয় কোসাইন সূত্র অনুযায়ী,
+\[
+\cos c=\cos a\cos b+\sin a\sin b\cos C.
+\]
+\end{bdoaainfobox}
+\bdoaaresult{$f=2.0\,\mathrm m$; CCD side $45.1'$, diagonal $63.7'$; 1 and 2: $40'$ (yes); 1 and 3: $73.4'$ (no).}

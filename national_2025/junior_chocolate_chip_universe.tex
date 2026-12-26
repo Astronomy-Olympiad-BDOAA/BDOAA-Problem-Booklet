@@ -1,0 +1,90 @@
+\begingroup
+\linespread{1}\fontsize{9}{10.6}\selectfont
+\setlength{\parskip}{2pt}
+\par\Needspace{161mm}
+\pr{Chocolate Chip Universe}{N-J}{2025}
+
+Hafsa is learning to bake. As a cake rises, her mentor Dr.\ Crumblesworth points out that the chocolate chips drift apart like galaxies in expanding space. Hafsa wants to test the analogy.
+
+হাফসা কেক বানানো শিখছে। কেকটা ফুলে ওঠার সময় তার শিক্ষক ড. ক্রাম্বলসওয়ার্থ বললেন, “দেখো, চকলেটের টুকরোগুলো কেমন একে অন্যের কাছ থেকে দূরে সরে যাচ্ছে! মহাবিশ্বের প্রসারণের ফলে দূরের ছায়াপথগুলোকেও এভাবে সরে যেতে দেখি।” হাফসা এবার হিসাব করে দেখতে চায়, এই তুলনা কতটা খাটে।
+
+At one instant they measure the distance $D$ and recession speed $v$ of four chips relative to Hafsa's favourite, Chip Milky. For uniform expansion, the cake's version of the Hubble--Lemaître law has a baking constant $H_0$ at that instant.
+
+হাফসার সবচেয়ে পছন্দের চকলেটের টুকরোটির নাম চিপ মিল্কি। একই মুহূর্তে দুজনে মিল্কি থেকে আরও চারটি টুকরোর দূরত্ব $D$ এবং মিল্কির সাপেক্ষে সেগুলোর দূরে সরে যাওয়ার দ্রুতি $v$ মাপলেন। কেকটি সবদিকে সমভাবে ফুলে উঠলে হাবল-লেমেত্র সূত্রের মতো নিচের সম্পর্কটি প্রযোজ্য। এখানে $H_0$ হলো ওই মুহূর্তের ‘বেকিং ধ্রুবক’।
+\[
+ v=H_0D.
+\]
+\noindent
+\begin{minipage}[c]{0.52\linewidth}
+\centering
+% TikZ redraw of CCCUimg.pdf. Distances from Milky in units of 10 cm.
+\begin{tikzpicture}[x=6.35mm,y=6.35mm,line cap=round,line join=round,
+  ink/.style={draw=bdoaaNavy,line width=.75pt},
+  tag/.style={font=\scriptsize\bfseries,text=bdoaaNavy,inner sep=1pt}]
+\definecolor{cocoa}{HTML}{5E3428}
+\definecolor{crust}{HTML}{B56830}
+\foreach \a/\b in {15/68,83/101,126/161,194/225,241/259,289/319,328/351}
+  \draw[ink] (\a:4.02) arc (\a:\b:4.02);
+\draw[ink] (155:4.29) arc(155:168:4.29);
+\draw[ink] (-6:4.3) arc(-6:14:4.3);
+\begin{scope}[shift={(-2.98,3.45)},rotate=27]
+  \draw[ink,fill=coveraccent!40] (0,0) circle (.43);
+  \draw[ink] (-.41,.08) .. controls (-1.47,.10) and (-.79,-.24) .. (0,-.17)
+    .. controls (.92,-.12) and (1.16,.16) .. (.42,.09);
+\end{scope}
+\foreach \x/\y in {-4.12/0.1,1.02/3.96,3.95/2.48,-3.62/-2.53}{
+  \begin{scope}[shift={(\x,\y)}]
+  \draw[ink,fill=coveraccent] (0,.19)--(.05,.05)--(.15,0)--(.05,-.05)--(0,-.19)--(-.05,-.05)--(-.15,0)--(-.05,.05)--cycle;
+  \end{scope}}
+\foreach \x/\y in {-3.98/2.47,-3.45/2.74,-1.78/3.89,2.64/3.35,3.35/3.03,4.20/1.5,4.24/-1.41,3.42/-2.7,-3.95/-1.62,-2.5/-3.61}
+  \fill[bdoaaNavy] (\x,\y) circle (.75pt);
+\draw[draw=cocoa,line width=1pt,fill=coveraccent!46]
+ plot[smooth cycle,tension=.76] coordinates {(0:3.588) (8:3.569) (16:3.550) (24:3.577) (32:3.539) (40:3.433) (48:3.526) (56:3.601) (64:3.590) (72:3.514) (80:3.578) (88:3.490) (96:3.477) (104:3.525) (112:3.658) (120:3.535) (128:3.536) (136:3.512) (144:3.534) (152:3.449) (160:3.611) (168:3.606) (176:3.565) (184:3.456) (192:3.562) (200:3.485) (208:3.536) (216:3.576) (224:3.649) (232:3.475) (240:3.497) (248:3.515) (256:3.558) (264:3.509) (272:3.632) (280:3.575) (288:3.488) (296:3.454) (304:3.574) (312:3.544) (320:3.556) (328:3.595) (336:3.568) (344:3.445) (352:3.487)};
+\foreach \a in {6,42,81,119,160,196,240,278,315}
+  \draw[crust,line width=.8pt] (\a:3.2) arc[start angle=\a,delta angle=15,radius=3.2];
+\foreach \x/\y/\r in {-1.71/2.01/.12,.31/2.43/.18,1.51/1.95/.30,2.38/1.41/.09,-2.54/.63/.28,-2.25/-.38/.11,-1.42/-.79/.19,-.55/-1.66/.13,.29/-2.66/.15,2.68/-.84/.13,.59/1.37/.09,1.07/-.78/.18,-2.99/.02/.07}
+  \filldraw[draw=cocoa,fill=cocoa!78] (\x,\y) circle (\r);
+\foreach \x/\y in {-.8/.6,2/0,-2.4/-1.8,1.5/-2,0/0}{
+  \begin{scope}[shift={(\x,\y)}]
+    \filldraw[draw=cocoa,fill=cocoa!90,line width=.8pt] (0,0) circle (.32);
+    \fill[coveraccent!55] (-.12,.09) circle (.053) (.10,.14) circle (.036) (.06,-.10) circle (.052);
+  \end{scope}}
+\node[tag,above] at (-.8,.95) {A};
+\node[tag,above] at (2,.35) {B};
+\node[tag,right] at (-2.04,-1.8) {C};
+\node[tag,above] at (1.5,-1.65) {D};
+\node[tag,below] at (0,-.35) {Milky};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.47\linewidth}
+\centering\footnotesize
+\textbf{Measurements relative to Milky}\par
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{crr}\hline
+Chip & $D$ ($\mathrm{cm}$) & $v$ ($\mathrm{cm\,min^{-1}}$)\\ \hline
+A & 10 & 70\\
+B & 20 & 140\\
+C & 30 & 210\\
+D & 25 & 100\\ \hline
+\end{tabular}
+\end{minipage}\par
+\begin{enumerate}[a.]
+\item Find $H_0$ from A, B and C. Why might Dr.\ Crumblesworth exclude D from this estimate? \m{2}
+
+A, B ও C থেকে $H_0$ নির্ণয় করো। এই হিসাব থেকে ড. ক্রাম্বলসওয়ার্থ কেন D বাদ দিতে পারেন?
+
+\item Estimate the time since baking began. Assume negligible initial separations and constant recession speeds for A, B and C. \m{1}
+
+কেকটি ওভেনে দেওয়ার পর কত সময় কেটেছে বলে অনুমান করা যায়? ধরো, শুরুতে মিল্কি থেকে A, B ও C-এর দূরত্ব ছিল নগণ্য এবং প্রতিটির সরে যাওয়ার দ্রুতি তখন থেকে অপরিবর্তিত ছিল।
+
+\item If uneven heating makes the measured $H_0$ larger by $15\%$, what time would the same method give? \m{1}
+
+ওভেনের সব জায়গায় সমান তাপ না পাওয়ায় $H_0$-এর মাপা মান $15\%$ বেড়ে গেলে একই পদ্ধতিতে কত সময় পাওয়া যাবে?
+
+\item If the chips gradually sped up during baking, would the estimate in (b) be too high or too low? Explain. \m{1}
+
+মিল্কি থেকে টুকরোগুলোর সরে যাওয়ার দ্রুতি যদি ধীরে ধীরে বেড়ে থাকে, তাহলে (b) অংশের হিসাবে প্রকৃত সময়ের চেয়ে বেশি সময় পাওয়া যাবে, নাকি কম? কেন?
+\end{enumerate}
+\bdoaaresult{a) $H_0=7\,\mathrm{min^{-1}}$; D: $v/D=4\,\mathrm{min^{-1}}$; b) $8.6\,\mathrm s$; c) $7.5\,\mathrm s$; d) Too low ($v_{\mathrm{now}}>\bar v$).}
+\endgroup

@@ -21,7 +21,7 @@ The graph models the fraction of the Moon's visible disc illuminated by the Sun.
   \draw (\x,0)--(\x,-.03) node[rotate=90,anchor=east,inner sep=1.5pt] {\d};
 \node[rotate=90] at (-6.5,.5) {Illuminated fraction};
 \draw[bdoaaNavy,line width=1pt,domain=0:58,samples=160,smooth]
-  plot (\x,{0.5+0.5*cos(360*(\x-7)/29)});
+  plot (\x,{0.5+0.5*cos((360/29)*(\x-7))});
 \end{tikzpicture}
 \end{center}
 

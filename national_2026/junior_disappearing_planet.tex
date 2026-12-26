@@ -1,12 +1,16 @@
 \begingroup
 \linespread{1}\fontsize{8.6}{10}\selectfont
-\setlength{\parskip}{1.5pt}
+\setlength{\parskip}{1pt}
+\setlength{\abovedisplayskip}{2pt}
+\setlength{\belowdisplayskip}{2pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{1pt}
 \par\Needspace{162mm}
 \pr{The Disappearing Planet}{N-J}{2026}
 
-Nyx-b is a planet of radius $R_p$ in a circular orbit of radius $a$ around a star of luminosity $L$. The star radiates isotropically. The planet reflects a fraction $A$ of the incident power diffusely and without delay. It absorbs the rest and emits thermal radiation. View the orbit edge-on and ignore eclipses.
+Nyx-b (radius $R_p$) orbits an isotropic star of luminosity $L$ in a circle of radius $a$. It reflects a fraction $A$ of the incident power diffusely without delay and absorbs the rest. Assume an edge-on orbit and ignore eclipses.
 
-Nyx-b গ্রহের ব্যাসার্ধ $R_p$। এটি $a$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে একটি তারাকে প্রদক্ষিণ করে। তারাটির দীপ্তি $L$। এটি সবদিকে সমানভাবে আলো বিকিরণ করে। গ্রহটি আপতিত আলোর $A$ অংশ সঙ্গে সঙ্গে বিভিন্ন দিকে প্রতিফলিত করে। বাকি অংশ শোষণ করে তাপীয় বিকিরণ হিসেবে ছেড়ে দেয়। ধরে নাও, পর্যবেক্ষকের দৃষ্টিরেখা কক্ষতলে অবস্থিত। গ্রহণ উপেক্ষা করো।
+$R_p$ ব্যাসার্ধের গ্রহ Nyx-b একটি তারাকে $a$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে প্রদক্ষিণ করে। তারাটি সবদিকে সমানভাবে আলো ছড়ায়। এর দীপ্তি $L$। গ্রহটি আপতিত আলোর $A$ অংশ সঙ্গে সঙ্গে বিভিন্ন দিকে প্রতিফলিত করে এবং বাকিটা শোষণ করে। দৃষ্টিরেখা কক্ষতলে ধরো। গ্রহণ উপেক্ষা করো।
 
 \begin{enumerate}[a.]
 \item Show that the power intercepted by Nyx-b is proportional to $R_p^2/a^2$. Explain both factors geometrically. \m{2}
@@ -17,28 +21,28 @@ Nyx-b গ্রহের ব্যাসার্ধ $R_p$। এটি $a$ ব�
 
 গ্রহটির প্রতিফলিত আলোর মোট দীপ্তি নির্ণয় করো। পৃথিবী থেকে দেখা প্রতিফলিত আলোর ফ্লাক্স গ্রহের কলার সঙ্গে বদলায় কেন? কখন এই ফ্লাক্স সর্বাধিক হয়?
 
-\item In steady state, the planet emits as much power as it absorbs. Derive the effective temperature $T$ in terms of $L$, $a$ and $A$. Assume local blackbody emission and define $T$ by the total thermal luminosity below. \m{3}
+\item Assume local blackbody emission. Balance absorbed and emitted power to find the effective temperature $T$ in terms of $L$, $a$ and $A$. \m{3}
 
-সাম্যাবস্থায় গ্রহটি প্রতি একক সময়ে যত শক্তি শোষণ করে, তত শক্তিই বিকিরণ করে। পৃষ্ঠের প্রতিটি অংশ কৃষ্ণবস্তুর মতো বিকিরণ করে ধরো। মোট তাপীয় দীপ্তির নিচের সম্পর্কটি ব্যবহার করে $L$, $a$ ও $A$-এর সাহায্যে গ্রহটির কার্যকর তাপমাত্রা $T$ প্রকাশ করো।
+পৃষ্ঠের প্রতিটি অংশকে কৃষ্ণবস্তু ধরো। শোষিত ও বিকিরিত ক্ষমতা সমান হলে নিচের সম্পর্ক থেকে $L$, $a$ ও $A$-এর সাহায্যে কার্যকর তাপমাত্রা $T$ নির্ণয় করো।
 \[
  L_{\mathrm{th}}=4\pi R_p^2\sigma T^4.
 \]
-\item Heat transport shifts the hottest region away from the point directly under the star. Its observed thermal flux peaks an orbital angle $\theta$ after full phase, where $0<\theta<90^\circ$. Approximate both observed fluxes by sinusoids of the same period with nonzero amplitudes. Sketch their sum over one orbit. Mark full phase and the combined maximum. Explain its position. \m{3}
+\item Heat transport shifts the hot spot. The observed thermal flux peaks an orbital angle $\theta$ after full phase ($0<\theta<90^\circ$). Model the reflected and thermal variations as sinusoids of the same period, both with nonzero amplitudes. Sketch the combined light curve. Mark full phase and explain where the maximum falls. \m{3}
 
-তাপ পরিবহনের ফলে গ্রহের উষ্ণতম অঞ্চলটি সেই বিন্দু থেকে কিছুটা সরে আছে যেখানে তারাটি ঠিক মাথার ওপরে থাকে। পূর্ণ কলার পর গ্রহটি কক্ষপথে $\theta$ কোণ এগোলে পৃথিবীতে প্রাপ্ত তাপীয় ফ্লাক্স সর্বাধিক হয়। এখানে $0<\theta<90^\circ$। প্রতিফলিত ও তাপীয় ফ্লাক্সের পরিবর্তনকে একই পর্যায়কালের দুটি সাইন তরঙ্গ ধরো। দুটিরই বিস্তার শূন্যের চেয়ে বেশি। একবার প্রদক্ষিণের জন্য সম্মিলিত লাইট কার্ভ আঁকো। পূর্ণ কলা ও সম্মিলিত ফ্লাক্সের সর্বোচ্চ বিন্দু চিহ্নিত করো। সর্বোচ্চ বিন্দুটি ওই অবস্থানে কেন হয়, তা ব্যাখ্যা করো।
+তাপ পরিবহনের কারণে গ্রহের উষ্ণতম অঞ্চলটি সরে যায়। পূর্ণ কলার পর গ্রহটি $\theta$ কোণ এগোলে পৃথিবীতে প্রাপ্ত তাপীয় ফ্লাক্স সর্বাধিক হয় ($0<\theta<90^\circ$)। প্রতিফলিত ও তাপীয় ফ্লাক্সের পরিবর্তনকে একই পর্যায়কালের দুটি সাইন তরঙ্গ ধরো। দুটিরই বিস্তার শূন্যের চেয়ে বেশি। সম্মিলিত লাইট কার্ভ এঁকে পূর্ণ কলা ও সর্বোচ্চ বিন্দু চিহ্নিত করো। বিন্দুটির অবস্থান ব্যাখ্যা করো।
 \end{enumerate}
 \noindent
 \begin{minipage}[c]{.45\linewidth}
 \begin{bdoaainfobox}
 \footnotesize
-\textbf{Hint.} Starlight spreads over a sphere. The planet intercepts it over a disc and emits from its whole surface.
+\textbf{Hint.} Compare the area of a disc with the surface area of a sphere.
 
-\textbf{ইঙ্গিত।} তারার আলো গোলকজুড়ে ছড়িয়ে পড়ে। আলো গ্রহণের ক্ষেত্রে গ্রহের বৃত্তাকার প্রস্থচ্ছেদ আর বিকিরণের ক্ষেত্রে পুরো পৃষ্ঠ বিবেচনা করো।
+\textbf{ইঙ্গিত।} আপতিত আলোর জন্য গ্রহের প্রস্থচ্ছেদ আর বিকিরণের জন্য পুরো পৃষ্ঠ বিবেচনা করো।
 \end{bdoaainfobox}
 \end{minipage}\hfill
 \begin{minipage}[c]{.53\linewidth}
 \centering
-\begin{tikzpicture}[x=3.35mm,y=3.35mm,font=\scriptsize]
+\begin{tikzpicture}[x=3.35mm,y=2.65mm,font=\scriptsize]
 \draw[very thin,black!22,step=.5] (0,0) grid (16,12);
 \draw[thin,black!55,step=2] (0,0) grid (16,12);
 \draw[thick,->] (0,0)--(16.4,0);

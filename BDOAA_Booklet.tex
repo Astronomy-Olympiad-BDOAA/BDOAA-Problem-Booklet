@@ -519,20 +519,23 @@ footskip=8mm
     \fontsize{9}{11.5}\selectfont
     \setlength{\parskip}{0pt}
     \newcommand{\creditheading}[1]{\par\medskip{\bfseries\color{bdoaaNavy}#1\par}\smallskip}
+    \newcommand{\arnabcredit}{\href{https://github.com/Arnab-Chowdhury}{\textcolor{bdoaaNavy}{Arnab~Chowdhury}}}
+    \newcommand{\coordstar}{\tikz[baseline=-.6pt]{\filldraw[fill=yellow!72!orange,draw=orange!72!black,line width=.23pt] (90:3.4pt) -- (126:1.55pt) -- (162:3.4pt) -- (198:1.55pt) -- (234:3.4pt) -- (270:1.55pt) -- (306:3.4pt) -- (342:1.55pt) -- (18:3.4pt) -- (54:1.55pt) -- cycle;}}
+    \newcommand{\coordterm}[1]{\enspace\coordstar\,{\fontsize{6.7}{8}\selectfont\textcolor{bdoaaNavy}{#1}}}
     \newcommand{\creditname}{\href{https://rajit13.github.io/}{\textcolor{bdoaaNavy}{Fahim Rajit Hossain Shwadhin}}}
     {\fontsize{13}{16}\selectfont\bfseries\color{bdoaaNavy}BDOAA Problem Booklet 2018--2026\par}
     {\color{bdoaaBurgundy}\rule{\linewidth}{0.55pt}\par}
 
     \creditheading{Compilation and Editing}
-    {\fontsize{8}{10}\selectfont \creditname, \href{https://sheikhabrar140.github.io/}{\textcolor{bdoaaNavy}{Sheikh~Hasin~Abrar~Alvi}}, Mehedi~Hasan~Javed, Arnab~Chowdhury and Tasdik~Ahmed\par}
+    {\fontsize{8}{10}\selectfont \creditname, \href{https://sheikhabrar140.github.io/}{\textcolor{bdoaaNavy}{Sheikh~Hasin~Abrar~Alvi}}, Mehedi~Hasan~Javed, \arnabcredit{} and Tasdik~Ahmed\par}
     \smallskip
     \textbf{Scientific audit}\enspace{\fontsize{8}{10}\selectfont\creditname\par}
 
     \creditheading{Acknowledgements}
-    We thank the original problem setters for their contributions.\par
-    \smallskip
     \begingroup
-    \fontsize{7.5}{9}\selectfont
+    \fontsize{7.5}{8.5}\selectfont
+    We thank the original problem setters. \quad\coordstar\ Academic coordinator and years of service.\par
+    \smallskip
     \setlength{\tabcolsep}{2pt}
     \renewcommand{\arraystretch}{1}
     \noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
@@ -543,14 +546,14 @@ footskip=8mm
     \hline
     Adnan Bin Alamgir & 2025 & 2025 & \\
     Anam Bin Morshed & 2025 & & \\
-    Arnab Chowdhury & & & 2025--2026\\
+    \arnabcredit & & & 2025--2026\\
     \creditname & 2018--2020 & & 2018--2026\\
     \href{https://hmdnayeem.github.io/}{\textcolor{bdoaaNavy}{Hasnat Mohammad Nayeem}} & & 2024 & 2023--2025\\
     Hritom Sarker Oyon & 2025--2026 & 2026 & \\
-    Imdadullah Raji & 2026 & & \\
+    \href{https://imdadullah-raji.github.io/}{\textcolor{bdoaaNavy}{Imdadullah Raji}}\coordterm{2026--2027} & 2026 & & \\
     Ishmam Mostafa & 2026 & & \\
-    Labib Bin Azad & 2026 & 2026 & \\
-    Md. Ahnaf Islam Rakin & 2025--2026 & & \\
+    Labib Bin Azad & 2026 & 2026 & 2026\\
+    Md. Ahnaf Islam Rakin\coordterm{2026--2027} & 2025--2026 & & \\
     Md. Bayezid Bostami & 2025--2026 & 2025--2026 & \\
     Md. Mahmudunnobe & 2018--2020 & & \\
     Mehedi Hasan Javed & 2025 & & \\
@@ -560,6 +563,7 @@ footskip=8mm
     Rafi Mahmud & & & 2025--2026\\
     \href{https://sheikhabrar140.github.io/}{\textcolor{bdoaaNavy}{Sheikh Hasin Abrar Alvi}} & 2026 & & \\
     Sreetoma Nath & 2025 & & \\
+    \href{https://www.linkedin.com/in/tahia-juthi-277394284/}{\textcolor{bdoaaNavy}{Tahia Juthi}}\coordterm{2025--2026} & 2024--2025 & & \\
     Tasdik Ahmed & 2025--2026 & & \\
     Turja Roy & & 2025 & 2025--2026\\
     \end{tabular*}\par

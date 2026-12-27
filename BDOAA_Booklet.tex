@@ -173,6 +173,7 @@ footskip=8mm
 % Coral identifies source codes, not problem numbers. Problem titles
 % and running heads use dark navy; gold is a minimal chapter accent.
 \colorlet{bdoaaInk}{coverband}
+\definecolor{creditLink}{HTML}{0068CC}
 \definecolor{bdoaaNavy}{HTML}{18334F}
 \definecolor{bdoaaBurgundy}{HTML}{702A3B}
 \colorlet{bdoaaMuted}{bdoaaNavy}
@@ -519,15 +520,15 @@ footskip=8mm
     \fontsize{9}{11.5}\selectfont
     \setlength{\parskip}{0pt}
     \newcommand{\creditheading}[1]{\par\medskip{\bfseries\color{bdoaaNavy}#1\par}\smallskip}
-    \newcommand{\arnabcredit}{\href{https://github.com/Arnab-Chowdhury}{\textcolor{bdoaaNavy}{Arnab~Chowdhury}}}
-    \newcommand{\coordstar}{\tikz[baseline=-.6pt]{\filldraw[fill=yellow!72!orange,draw=orange!72!black,line width=.23pt] (90:3.4pt) -- (126:1.55pt) -- (162:3.4pt) -- (198:1.55pt) -- (234:3.4pt) -- (270:1.55pt) -- (306:3.4pt) -- (342:1.55pt) -- (18:3.4pt) -- (54:1.55pt) -- cycle;}}
+    \newcommand{\arnabcredit}{\href{https://github.com/Arnab-Chowdhury}{\textcolor{creditLink}{Arnab~Chowdhury}}}
+    \newcommand{\coordstar}{\tikz[baseline=-4.2pt,scale=.72]{\filldraw[fill=yellow!72!orange,draw=orange!72!black,line width=.23pt] (90:3.4pt) -- (126:1.55pt) -- (162:3.4pt) -- (198:1.55pt) -- (234:3.4pt) -- (270:1.55pt) -- (306:3.4pt) -- (342:1.55pt) -- (18:3.4pt) -- (54:1.55pt) -- cycle;}}
     \newcommand{\coordterm}[1]{\enspace\coordstar\,{\fontsize{6.7}{8}\selectfont\textcolor{bdoaaNavy}{#1}}}
-    \newcommand{\creditname}{\href{https://rajit13.github.io/}{\textcolor{bdoaaNavy}{Fahim Rajit Hossain Shwadhin}}}
+    \newcommand{\creditname}{\href{https://rajit13.github.io/}{\textcolor{creditLink}{Fahim Rajit Hossain Shwadhin}}}
     {\fontsize{13}{16}\selectfont\bfseries\color{bdoaaNavy}BDOAA Problem Booklet 2018--2026\par}
     {\color{bdoaaBurgundy}\rule{\linewidth}{0.55pt}\par}
 
     \creditheading{Compilation and Editing}
-    {\fontsize{8}{10}\selectfont \creditname, \href{https://sheikhabrar140.github.io/}{\textcolor{bdoaaNavy}{Sheikh~Hasin~Abrar~Alvi}}, Mehedi~Hasan~Javed, \arnabcredit{} and Tasdik~Ahmed\par}
+    {\fontsize{8}{10}\selectfont \creditname, \href{https://sheikhabrar140.github.io/}{\textcolor{creditLink}{Sheikh~Hasin~Abrar~Alvi}}, Mehedi~Hasan~Javed, \arnabcredit{} and Tasdik~Ahmed\par}
     \smallskip
     \textbf{Scientific audit}\enspace{\fontsize{8}{10}\selectfont\creditname\par}
 
@@ -548,9 +549,9 @@ footskip=8mm
     Anam Bin Morshed & 2025 & & \\
     \arnabcredit & & & 2025--2026\\
     \creditname & 2018--2020 & & 2018--2026\\
-    \href{https://hmdnayeem.github.io/}{\textcolor{bdoaaNavy}{Hasnat Mohammad Nayeem}} & & 2024 & 2023--2025\\
+    \href{https://hmdnayeem.github.io/}{\textcolor{creditLink}{Hasnat Mohammad Nayeem}} & & 2024 & 2023--2025\\
     Hritom Sarker Oyon & 2025--2026 & 2026 & \\
-    \href{https://imdadullah-raji.github.io/}{\textcolor{bdoaaNavy}{Imdadullah Raji}}\coordterm{2026--2027} & 2026 & & \\
+    \href{https://imdadullah-raji.github.io/}{\textcolor{creditLink}{Imdadullah Raji}}\coordterm{2026--2027} & 2026 & & \\
     Ishmam Mostafa & 2026 & & \\
     Labib Bin Azad & 2026 & 2026 & 2026\\
     Md. Ahnaf Islam Rakin\coordterm{2026--2027} & 2025--2026 & & \\
@@ -561,9 +562,9 @@ footskip=8mm
     Nublat Hafsa Nidhi & 2025--2026 & 2025--2026 & \\
     Radh Chowdhury & 2025 & & \\
     Rafi Mahmud & & & 2025--2026\\
-    \href{https://sheikhabrar140.github.io/}{\textcolor{bdoaaNavy}{Sheikh Hasin Abrar Alvi}} & 2026 & & \\
+    \href{https://sheikhabrar140.github.io/}{\textcolor{creditLink}{Sheikh Hasin Abrar Alvi}} & 2026 & & \\
     Sreetoma Nath & 2025 & & \\
-    \href{https://www.linkedin.com/in/tahia-juthi-277394284/}{\textcolor{bdoaaNavy}{Tahia Juthi}}\coordterm{2025--2026} & 2024--2025 & & \\
+    \href{https://www.linkedin.com/in/tahia-juthi-277394284/}{\textcolor{creditLink}{Tahia Juthi}}\coordterm{2025--2026} & 2024--2025 & & \\
     Tasdik Ahmed & 2025--2026 & & \\
     Turja Roy & & 2025 & 2025--2026\\
     \end{tabular*}\par
@@ -727,7 +728,7 @@ The latitude and longitude of Dhaka are $23.8041^\circ$~N, $90.4152^\circ$~E, an
 
 In astronomy, angular size is defined by the angle an object subtends due to its diameter. Jupiter spans about $\theta_\Jupiter=40''$ in the night sky. Given the radius of Jupiter is $R_\Jupiter= 6.7\times10^4~\mathrm{km}$, what is the distance of Jupiter from us? Show your equation and calculation. Give your answer in AU. \m{1+1+1}
 
-কোনো বস্তুর ব্যাসের দুই প্রান্ত পর্যবেক্ষকের চোখে যে কোণ উৎপন্ন করে, তাকে বস্তুর কৌণিক ব্যাস বলে। পৃথিবী থেকে বৃহস্পতির কৌণিক ব্যাস প্রায় $\theta_\Jupiter=40''$। বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে পৃথিবী থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, মান বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বৈজ্ঞানিক এককে (AU) প্রকাশ করো।
+কোনো বস্তুর ব্যাসের দুই প্রান্ত পর্যবেক্ষকের চোখে যে কোণ উৎপন্ন করে, তাকে বস্তুর কৌণিক ব্যাস বলে। পৃথিবী থেকে বৃহস্পতি গ্রহের কৌণিক ব্যাস প্রায় $\theta_\Jupiter=40''$। বৃহস্পতি গ্রহের ব্যাসার্ধ $R_\Jupiter=6.7\times10^4~\mathrm{km}$ হলে পৃথিবী থেকে এর দূরত্ব কত? প্রয়োজনীয় সমীকরণ লেখো, মান বসিয়ে হিসাব করো এবং উত্তরটি জ্যোতির্বৈজ্ঞানিক এককে (AU) প্রকাশ করো।
 \bdoaaresult{$d_\Jupiter\simeq4.6\,\mathrm{AU}$.}
 
 \pr{Elliptical Mirror}{R}{2025}
@@ -758,7 +759,7 @@ Convert the length of the path traced by the Earth for a year along its orbit to
 \begin{bdoaainfobox}
 Use the following values: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ and the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$.
 
-নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ এবং আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
+নিচের মানগুলো ব্যবহার করো: $1~\mathrm{AU}\approx1.496\times10^{11}~\mathrm{m}$ এবং আলোর দ্রুতি $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
 \end{bdoaainfobox}
 \bdoaaresult{$s_\Earth\simeq9.9\times10^{-5}\,\mathrm{ly}$.}
 
@@ -837,12 +838,12 @@ Values from the constant table: radius of the Sun $R_\odot\approx6.955\times10^8
 
 Elongation refers to the angle we observe between the Sun and any planet, or the Sun--Earth--Planet angle. For inferior planets, there is a maximum value for this angle as well as a minimum. Knowing the Sun--Earth distance is $r_\Earth=1~\mathrm{AU}$ and Sun--Venus distance is $r_\Venus=0.72~\mathrm{AU}$, find the Earth--Venus distance during minimum and maximum elongation. \m{5}
 
-পৃথিবীর আকাশে আমরা সূর্য এবং অপর কোনো গ্রহের মধ্যে যে কৌণিক দূরত্ব পরিমাপ করি, অর্থাৎ সূর্য-পৃথিবী-গ্রহ কোণ, তাকেই দ্রাঘন বলে। অন্তঃস্থ গ্রহের ক্ষেত্রে এই কোণের একটি সর্বনিম্ন এবং একটি সর্বোচ্চ মান পর্যবেক্ষণ করা যায়। যদি সূর্য-পৃথিবী দূরত্ব $r_\Earth=1~\mathrm{AU}$ এবং সূর্য-শুক্র দূরত্ব $r_\Venus=0.72~\mathrm{AU}$ হয়, তবে সর্বনিম্ন ও সর্বোচ্চ দ্রাঘনের সময় পৃথিবী-শুক্র দূরত্ব কত হবে তা নির্ণয় করো।
+পৃথিবীর আকাশে আমরা সূর্য এবং অপর কোনো গ্রহের মধ্যে যে কৌণিক দূরত্ব পরিমাপ করি, অর্থাৎ সূর্য-পৃথিবী-গ্রহ কোণ, তাকেই দ্রাঘন বলে। অন্তঃস্থ গ্রহের ক্ষেত্রে এই কোণের একটি সর্বনিম্ন এবং একটি সর্বোচ্চ মান পর্যবেক্ষণ করা যায়। যদি সূর্য-পৃথিবী দূরত্ব $r_\Earth=1~\mathrm{AU}$ এবং সূর্য থেকে শুক্র গ্রহের দূরত্ব $r_\Venus=0.72~\mathrm{AU}$ হয়, তবে সর্বনিম্ন ও সর্বোচ্চ দ্রাঘনের সময় পৃথিবী থেকে শুক্র গ্রহের দূরত্ব কত হবে তা বের কর।
 
 \begin{bdoaainfobox}
 \textit{Hint:} Drawing a diagram will help you visualize.
 
-\textit{ইঙ্গিত:} সূর্য, পৃথিবী ও শুক্রের আপেক্ষিক অবস্থান এঁকে দেখো।
+\textit{ইঙ্গিত:} সূর্য, পৃথিবী ও শুক্র গ্রহের আপেক্ষিক অবস্থান এঁকে দেখো।
 \end{bdoaainfobox}
 \bdoaaresult{$\epsilon_{\min}:\ 0.28\,\mathrm{AU}$ (inferior), $1.72\,\mathrm{AU}$ (superior); $\epsilon_{\max}:\ 0.69\,\mathrm{AU}$.}
 
@@ -862,7 +863,7 @@ The minimum angular diameter of the Sun as seen from the Earth is $32'$ and the 
 
 Mercury rotates around its axis every $P_\Mercury=58.65$ Earth days, and completes a revolution around the Sun every $T_\Mercury=87.97$ Earth days. What is the fraction of the Mercurian (Hermean) year passed in two Mercurian (Hermean) days? \m{5}
 
-নিজের অক্ষের চারদিকে একবার ঘুরতে বুধের $P_\Mercury=58.65$ পার্থিব দিন লাগে। সূর্যকে একবার প্রদক্ষিণ করতে লাগে $T_\Mercury=87.97$ পার্থিব দিন। বুধে $2$ দিন পেরোলে সেখানকার এক বছরের কত অংশ কেটে যায়?
+নিজের অক্ষের চারদিকে একবার ঘুরতে বুধ গ্রহের $P_\Mercury=58.65$ পার্থিব দিন লাগে। সূর্যকে একবার প্রদক্ষিণ করতে লাগে $T_\Mercury=87.97$ পার্থিব দিন। বুধ গ্রহে $2$ দিন পেরোলে সেখানকার এক বছরের কত অংশ কেটে যায়?
 \bdoaaresult{$2P_{\rm solar}/T_\Mercury\simeq4.00$.}
 
 \begingroup
@@ -878,7 +879,7 @@ Mercury rotates around its axis every $P_\Mercury=58.65$ Earth days, and complet
 
 Venus, Earth and Mars move in circular, coplanar orbits in the same direction. Initially they are aligned with the Sun, with Venus between the Sun and Earth. Mars may be on either side of the Sun. About $68.5$ days later, Venus reaches greatest western elongation. Using the orbital radii below and Kepler's third law, find the angle between Venus and Mars as seen from Earth for both initial positions of Mars. \m{5}
 
-শুক্র, পৃথিবী ও মঙ্গল একই তলে বৃত্তাকার কক্ষপথে একই দিকে ঘুরছে। শুরুতে সূর্য ও তিনটি গ্রহ একই সরলরেখায় ছিল। শুক্র ছিল সূর্য ও পৃথিবীর মাঝখানে। মঙ্গল সূর্যের যেকোনো এক পাশে থাকতে পারে। প্রায় $68.5$ দিন পর শুক্রের সর্বাধিক পশ্চিম দ্রাঘন ঘটে। নিচের ব্যাসার্ধগুলো ও কেপলারের তৃতীয় সূত্র ব্যবহার করে মঙ্গলের দুই সম্ভাব্য প্রাথমিক অবস্থানের জন্য ওই মুহূর্তে পৃথিবী থেকে দেখা শুক্র ও মঙ্গলের মধ্যবর্তী কোণ নির্ণয় করো।
+শুক্র গ্রহ, পৃথিবী ও মঙ্গল গ্রহ একই তলে বৃত্তাকার কক্ষপথে একই দিকে ঘুরছে। শুরুতে সূর্য ও তিনটি গ্রহ একই সরলরেখায় ছিল। শুক্র গ্রহ ছিল সূর্য ও পৃথিবীর মাঝখানে। মঙ্গল গ্রহ সূর্যের যেকোনো এক পাশে থাকতে পারে। প্রায় $68.5$ দিন পর শুক্র গ্রহের সর্বাধিক পশ্চিম দ্রাঘন ঘটে। নিচের ব্যাসার্ধগুলো ও কেপলারের তৃতীয় সূত্র ব্যবহার করে মঙ্গল গ্রহের দুই সম্ভাব্য প্রাথমিক অবস্থানের জন্য ওই মুহূর্তে পৃথিবী থেকে দেখা শুক্র গ্রহ ও মঙ্গল গ্রহের মধ্যবর্তী কোণ নির্ণয় করো।
 
 \par\nobreak\noindent\makebox[\linewidth]{%
 \begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize,inner sep=1pt]
@@ -910,7 +911,7 @@ During the 3rd century BC, Eratosthenes---a Greek mathematician---measured the c
 
 This time, you have to measure the radius of the Earth using the following data: from Dhaka to Delhi, over a distance of $1600~\mathrm{km}$, the change of angle in the Sun's shadow is $14.4^\circ$. Can you measure the Earth's radius? \m{5}
 
-ঢাকা ও দিল্লির মধ্যবর্তী দূরত্ব $1600~\mathrm{km}$। দুই শহরে খাড়া লাঠির ছায়া থেকে মাপা সূর্যরশ্মির আপতন কোণের পার্থক্য $14.4^\circ$। এই তথ্য থেকে পৃথিবীর ব্যাসার্ধ নির্ণয় করো।
+ঢাকা ও দিল্লির মধ্যবর্তী দূরত্ব $1600~\mathrm{km}$। দুই শহরে খাড়া লাঠির ছায়া থেকে মাপা সূর্যরশ্মির আপতন কোণের পার্থক্য $14.4^\circ$। এই তথ্য থেকে পৃথিবীর ব্যাসার্ধ বের কর।
 \bdoaaresult{$R_\Earth\simeq6.37\times10^3\,\mathrm{km}$.}
 
 % Omitted from this edition by editorial decision.
@@ -1058,12 +1059,12 @@ An observer climbed the mountain peak and measured the angle $(\theta=90^\circ-\
 
 A great conjunction occurs when Jupiter and Saturn appear very close to each other in the sky. On 21 December 2020, the two planets reached a minimum apparent angular separation of approximately $6'$ (arcminutes). At that time, both planets were approximately $30^\circ$ east of the Sun in the sky.
 
-বৃহস্পতি এবং শনি গ্রহকে যখন আকাশে একে অপরের খুব কাছে দেখা যায়, তখন তাকে মহাযুতি (great conjunction) বলে। ২১শে ডিসেম্বর, ২০২০ তারিখে গ্রহ দুটির আপাত কৌণিক দূরত্ব সর্বনিম্ন হয়েছিল, যার মান ছিল প্রায় $6'$ (আর্কমিনিট)। এ সময় দুটি গ্রহই আকাশে সূর্যের প্রায় $30^\circ$ পূর্বে অবস্থান করছিল।
+বৃহস্পতি গ্রহ এবং শনি গ্রহকে যখন আকাশে একে অপরের খুব কাছে দেখা যায়, তখন তাকে মহাযুতি (great conjunction) বলে। ২১শে ডিসেম্বর, ২০২০ তারিখে গ্রহ দুটির আপাত কৌণিক দূরত্ব সর্বনিম্ন হয়েছিল, যার মান ছিল প্রায় $6'$ (আর্কমিনিট)। এ সময় দুটি গ্রহই আকাশে সূর্যের প্রায় $30^\circ$ পূর্বে অবস্থান করছিল।
 
 \begin{bdoaainfobox}
 For this problem, assume that Earth, Jupiter, and Saturn move in circular, coplanar orbits around the Sun. Their orbital radii are $a_\Earth=1.0$, $a_\Jupiter=5.2$, and $a_\Saturn=9.5~\mathrm{AU}$, respectively. Use a wavelength of $\lambda=550~\mathrm{nm}$, the Rayleigh resolution criterion, and a naked-eye angular resolution of $1'$.
 
-এই সমস্যায় ধরে নাও, পৃথিবী, বৃহস্পতি ও শনির কক্ষপথ বৃত্তাকার এবং একই সমতলে অবস্থিত। সূর্য থেকে এদের কক্ষপথের ব্যাসার্ধ যথাক্রমে $a_\Earth=1.0$, $a_\Jupiter=5.2$ এবং $a_\Saturn=9.5~\mathrm{AU}$। আলোর তরঙ্গদৈর্ঘ্য $\lambda=550~\mathrm{nm}$, Rayleigh criterion এবং খালি চোখের কৌণিক বিভেদন ক্ষমতা (angular resolution) $1'$ ব্যবহার করো।
+এই সমস্যায় ধরে নাও, পৃথিবী, বৃহস্পতি গ্রহ ও শনি গ্রহের কক্ষপথ বৃত্তাকার এবং একই সমতলে অবস্থিত। সূর্য থেকে এদের কক্ষপথের ব্যাসার্ধ যথাক্রমে $a_\Earth=1.0$, $a_\Jupiter=5.2$ এবং $a_\Saturn=9.5~\mathrm{AU}$। আলোর তরঙ্গদৈর্ঘ্য $\lambda=550~\mathrm{nm}$, Rayleigh criterion এবং খালি চোখের কৌণিক বিভেদন ক্ষমতা (angular resolution) $1'$ ব্যবহার করো।
 \end{bdoaainfobox}
 
 \begin{enumerate}[a.]
@@ -1074,11 +1075,11 @@ For this problem, assume that Earth, Jupiter, and Saturn move in circular, copla
 	
 	\item Calculate the distance between Jupiter and Saturn at the time of the conjunction. Assume that both planets lie on the same side of the Sun as seen from Earth, with an apparent angular separation of $6'$. Use the given orbital radii and solar elongation. \m{3}
 	
-	গ্রহযুতির সময় শনি ও বৃহস্পতির মধ্যে প্রকৃত দূরত্ব নির্ণয় করো। ধরে নাও, পৃথিবী থেকে গ্রহ দুটি সূর্যের একই পাশে দেখা যাচ্ছে এবং তাদের আপাত কৌণিক দূরত্ব $6'$। প্রদত্ত কক্ষপথের ব্যাসার্ধ ও সূর্য থেকে দ্রাঘন ব্যবহার করো।
+	গ্রহযুতির সময় শনি গ্রহ ও বৃহস্পতি গ্রহের মধ্যে প্রকৃত দূরত্ব বের কর। ধরে নাও, পৃথিবী থেকে গ্রহ দুটি সূর্যের একই পাশে দেখা যাচ্ছে এবং তাদের আপাত কৌণিক দূরত্ব $6'$। প্রদত্ত কক্ষপথের ব্যাসার্ধ ও সূর্য থেকে দ্রাঘন ব্যবহার করো।
 	
 	\item Using Kepler's third law, calculate the synodic period of Jupiter and Saturn, i.e., the time required for their relative heliocentric longitude to repeat. Assume that $P^2=a^3$ when $P$ is measured in years and $a$ in AU. \m{3}
 	
-	কেপলারের তৃতীয় সূত্র ব্যবহার করে বৃহস্পতি ও শনির যুতিকাল (Synodic Period) নির্ণয় করো, অর্থাৎ গ্রহ দুটির আপেক্ষিক সৌরকেন্দ্রিক (heliocentric) দ্রাঘিমা পুনরায় একই হতে কত সময় লাগবে? ধরে নাও, $P$ বছরে এবং $a$ AU এককে পরিমাপ করলে $P^2=a^3$।
+	কেপলারের তৃতীয় সূত্র ব্যবহার করে বৃহস্পতি গ্রহ ও শনি গ্রহের যুতিকাল (Synodic Period) নির্ণয় করো, অর্থাৎ গ্রহ দুটির আপেক্ষিক সৌরকেন্দ্রিক (heliocentric) দ্রাঘিমা পুনরায় একই হতে কত সময় লাগবে? ধরে নাও, $P$ বছরে এবং $a$ AU এককে পরিমাপ করলে $P^2=a^3$।
 	
 \end{enumerate}
 \bdoaaresult{a) $D_{\min}\simeq0.38\,\mathrm{mm}$, yes; b) $d_{\Jupiter\Saturn}\simeq4.3\,\mathrm{AU}$; c) $P_{\rm syn}\simeq20\,\mathrm{yr}$.}
@@ -1135,7 +1136,7 @@ Use the following values: $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$
 \linespread{0.98}\selectfont
 \pr{Sending Satellites to Mars}{R}{2023}
 Earth and Mars move in circular, coplanar orbits in the same direction, with $a_\Earth=1~\mathrm{AU}$ and $a_\Mars=1.5~\mathrm{AU}$. Use Kepler's third law with $P_\Earth=1~\mathrm{yr}$. A mission permits communication only during the shorter interval between successive quadratures of Mars.\par
-পৃথিবী ও মঙ্গল একই তলে একই দিকে বৃত্তাকার কক্ষপথে ঘোরে। কক্ষপথ দুটির ব্যাসার্ধ যথাক্রমে $a_\Earth=1~\mathrm{AU}$ ও $a_\Mars=1.5~\mathrm{AU}$। $P_\Earth=1~\mathrm{yr}$ ধরে কেপলারের তৃতীয় সূত্র ব্যবহার করো। মঙ্গলের পূর্ব ও পশ্চিম পাদসংস্থাপনের মধ্যবর্তী দুটি সময়ের মধ্যে কেবল ছোটটিতে যোগাযোগের অনুমতি আছে।
+পৃথিবী ও মঙ্গল গ্রহ একই তলে একই দিকে বৃত্তাকার কক্ষপথে ঘোরে। কক্ষপথ দুটির ব্যাসার্ধ যথাক্রমে $a_\Earth=1~\mathrm{AU}$ ও $a_\Mars=1.5~\mathrm{AU}$। $P_\Earth=1~\mathrm{yr}$ ধরে কেপলারের তৃতীয় সূত্র ব্যবহার করো। মঙ্গল গ্রহের পূর্ব ও পশ্চিম পাদসংস্থাপনের মধ্যবর্তী দুটি সময়ের মধ্যে কেবল ছোটটিতে যোগাযোগের অনুমতি আছে।
 \begin{enumerate}[(a)]
 \item Find the phase angle $\Psi$ of Mars at quadrature. \m{2}\par
 	পাদসংস্থাপনের সময় মঙ্গল গ্রহের কলা কোণ (phase angle, $\Psi$) কত হবে? 
@@ -1144,7 +1145,7 @@ Earth and Mars move in circular, coplanar orbits in the same direction, with $a_
 প্রতিযোগকে ঘিরে কত সময় যোগাযোগ করা যাবে? সংযোগকে ঘিরে কত সময় যোগাযোগ বন্ধ থাকবে?
 	
 \item A probe leaves Earth at eastern quadrature and reaches Mars at the next western quadrature. It travels in a straight line at constant velocity in the Sun's frame. Ignoring gravity and Earth's spin, find its launch speed relative to Earth's instantaneous orbital motion. \m{3}\par
-মঙ্গলের পূর্ব পাদসংস্থাপনের সময় পৃথিবী থেকে একটি মহাকাশযান রওনা হয়ে পরবর্তী পশ্চিম পাদসংস্থাপনের সময় মঙ্গলে পৌঁছায়। সূর্যের সাপেক্ষে যানটি সরলরেখায় সমবেগে চলে। মহাকর্ষ ও পৃথিবীর আহ্নিক ঘূর্ণন উপেক্ষা করে উৎক্ষেপণের মুহূর্তে পৃথিবীর সাপেক্ষে যানটির দ্রুতি নির্ণয় করো।
+মঙ্গল গ্রহের পূর্ব পাদসংস্থাপনের সময় পৃথিবী থেকে একটি মহাকাশযান রওনা হয়ে পরবর্তী পশ্চিম পাদসংস্থাপনের সময় মঙ্গল গ্রহে পৌঁছায়। সূর্যের সাপেক্ষে যানটি সরলরেখায় সমবেগে চলে। মহাকর্ষ ও পৃথিবীর আহ্নিক ঘূর্ণন উপেক্ষা করে উৎক্ষেপণের মুহূর্তে পৃথিবীর সাপেক্ষে যানটির দ্রুতি বের কর।
 \end{enumerate}
 \bdoaaresult{a) $\Psi\simeq42^\circ$; b) $0.59\,\mathrm{yr}$ (opposition), $1.6\,\mathrm{yr}$ (conjunction); c) $v_{\rm rel}\simeq34\,\mathrm{km\,s^{-1}}$.}
 \par\endgroup
@@ -1162,7 +1163,7 @@ Long ago, a person named Eratosthenes calculated the radius of the Earth using s
 	
 	\item Calculate the radius of the Earth using the given information. \m{4}
 	
-	উপরের তথ্যগুলো দিয়ে পৃথিবীর ব্যাসার্ধ নির্ণয় করো।
+	উপরের তথ্যগুলো দিয়ে পৃথিবীর ব্যাসার্ধ বের কর।
 	
 	\item Nihal measured a shadow length of $42~\mathrm{cm}$ for the same $1~\mathrm{m}$ vertical stick at the base of a mountain of height $5895~\mathrm{m}$. Determine the length of the mountain's shadow. \m{4}
 	
@@ -1231,7 +1232,7 @@ The graph shows the percentage of the apparent lunar disk that is illuminated at
 
 Scientists found a star whose mass and radius are the same as the mass and radius of our Sun. That star has a planet identical to Jupiter.
 
-বিজ্ঞানীরা একটি তারা খুঁজে পেয়েছেন যার ভর এবং ব্যাসার্ধ আমাদের সূর্যের ভর এবং ব্যাসার্ধের সমান। এর একটি গ্রহ আছে যা একেবারে বৃহস্পতির মতো।
+বিজ্ঞানীরা একটি তারা খুঁজে পেয়েছেন যার ভর এবং ব্যাসার্ধ আমাদের সূর্যের ভর এবং ব্যাসার্ধের সমান। এর একটি গ্রহ আছে যা একেবারে বৃহস্পতি গ্রহের মতো।
 
 The semi-major axis of the orbit is $a=7.785\times10^{11}~\mathrm{m}$ and the eccentricity is $e=0.0488$.
 
@@ -1240,14 +1241,14 @@ The semi-major axis of the orbit is $a=7.785\times10^{11}~\mathrm{m}$ and the ec
 \begin{bdoaainfobox}
 Use the following values: the mass of the Sun $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, the radius of the Sun $R_\odot\approx6.955\times10^8~\mathrm{m}$, the mass of Jupiter $M_\Jupiter=1.899\times10^{27}~\mathrm{kg}$, the radius of Jupiter $R_\Jupiter=7.149\times10^7~\mathrm{m}$, and $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$.
 
-নিচের মানগুলো ব্যবহার করো: সূর্যের ভর $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, বৃহস্পতির ভর $M_\Jupiter=1.899\times10^{27}~\mathrm{kg}$, বৃহস্পতির ব্যাসার্ধ $R_\Jupiter=7.149\times10^7~\mathrm{m}$ এবং $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$।
+নিচের মানগুলো ব্যবহার করো: সূর্যের ভর $M_\odot\approx1.989\times10^{30}~\mathrm{kg}$, সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, বৃহস্পতি গ্রহের ভর $M_\Jupiter=1.899\times10^{27}~\mathrm{kg}$, বৃহস্পতি গ্রহের ব্যাসার্ধ $R_\Jupiter=7.149\times10^7~\mathrm{m}$ এবং $G\approx6.674\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$।
 \end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
 	\item Find the largest and smallest distances between the star and the planet. \m{2}
 
-	গ্রহটি ও তারাটির মধ্যবর্তী সর্বোচ্চ ও সর্বনিম্ন দূরত্ব নির্ণয় করো।
+	গ্রহটি ও তারাটির মধ্যবর্তী সর্বোচ্চ ও সর্বনিম্ন দূরত্ব বের কর।
 
 \item A moon of radius $500~\mathrm{km}$ moves in a circular prograde orbit of radius $750000~\mathrm{km}$ about the planet's centre. At closest approach to the star, an observer on the planet's surface sees the moon pass centrally across the star at the zenith. Is the eclipse total or annular? \m{4}
 
@@ -1285,7 +1286,7 @@ You're the Royal Astronomer in an alternate universe where Caesar ignored his ad
 
 \item Now consider a separate calendar based on the sidereal year. Assume that precession shifts the solstices by one calendar day every $72$ years. How long would winter take to shift to June? Compare with part (c). \m{2}
 
-এবার আলাদাভাবে নাক্ষত্র বছরভিত্তিক একটি পঞ্জিকা বিবেচনা করো। ধরে নাও, অয়নচলনের কারণে এই পঞ্জিকায় প্রতি $72$ বছরে অয়নান্তের তারিখ এক দিন করে সরে যায়। কত বছর পর জুন মাসে শীতকাল আসবে? (c) অংশের উত্তরের সঙ্গে তুলনা করো।
+এবার ধরে নাও, পঞ্জিকাটি নাক্ষত্র বছরভিত্তিক। অয়নচলনের কারণে এই পঞ্জিকায় প্রতি $72$ বছরে অয়নান্তের তারিখ এক দিন করে সরে যায়। কত বছর পর জুন মাসে শীতকাল আসবে? (c) অংশের উত্তরের সঙ্গে তুলনা করো।
 
 \end{enumerate}
 \bdoaaresult{a) $\simeq754\,\mathrm{yr}$; b) $365.2425\,\mathrm{d}$; c) $\simeq5.895\times10^5\,\mathrm{yr}$; d) $13\,140\,\mathrm{yr}$, about $45$ times sooner.}
@@ -1380,7 +1381,7 @@ On 22 June, Abir was observing the sky. At some point in the afternoon, he notic
 
 At sunset, Abir observed that the altitude of Venus was $a_\Venus=+19.36^\circ$, meaning that Venus was $19.36^\circ$ above the horizon.
 
-আবার সূর্যাস্তের সময় আবির লক্ষ করল যে শুক্রগ্রহের উন্নতি $a_\Venus=+19.36^\circ$ (অর্থাৎ দিগন্ত থেকে শুক্রগ্রহটি $19.36^\circ$ উপরে অবস্থান করছিল)।
+আবার সূর্যাস্তের সময় আবির লক্ষ করল যে শুক্র গ্রহের উন্নতি $a_\Venus=+19.36^\circ$ (অর্থাৎ দিগন্ত থেকে শুক্র গ্রহটি $19.36^\circ$ উপরে অবস্থান করছিল)।
 
 \begin{enumerate}[a.]
 	
@@ -1390,7 +1391,7 @@ At sunset, Abir observed that the altitude of Venus was $a_\Venus=+19.36^\circ$,
 	
 	\item How long after sunset would Abir observe Venus setting below the horizon? \m{2}
 	
-	সে সূর্যাস্তের কতক্ষণ পর শুক্রগ্রহকে অস্ত যেতে দেখবে?
+	সে সূর্যাস্তের কতক্ষণ পর শুক্র গ্রহকে অস্ত যেতে দেখবে?
 	
 	\item What was the latitude, $\phi$ of Abir's observing location? \m{3}
 	
@@ -1613,7 +1614,7 @@ Disha lives in Panchagarh. She loves to observe the stars every night. On a wint
 	
 \item During a central solar eclipse at latitude $23.4^\circ$ N in Bangladesh, the Sun is at the zenith. Assume the shadow moves due east, with speed $2\pi d/P_{\rm syn}$ before allowing for Earth's spin. Use $d=384400~\mathrm{km}$ and $P_{\rm syn}=29.53~\mathrm d$. Find the shadow's ground speed. \m{4}
 	
-বাংলাদেশের $23.4^\circ$ উত্তর অক্ষাংশে একটি কেন্দ্রীয় সূর্যগ্রহণের সময় সূর্য ঠিক মাথার ওপরে। পৃথিবীর আহ্নিক ঘূর্ণন হিসাব করার আগে চাঁদের ছায়ার বেগ পূর্ব দিকে $2\pi d/P_{\rm syn}$ ধরো। $d=384400~\mathrm{km}$ ও $P_{\rm syn}=29.53~\mathrm d$ হলে ভূপৃষ্ঠের সাপেক্ষে ছায়ার দ্রুতি নির্ণয় করো।
+বাংলাদেশের $23.4^\circ$ উত্তর অক্ষাংশে একটি কেন্দ্রীয় সূর্যগ্রহণের সময় সূর্য ঠিক মাথার ওপরে। পৃথিবীর আহ্নিক ঘূর্ণন হিসাব করার আগে চাঁদের ছায়ার বেগ পূর্ব দিকে $2\pi d/P_{\rm syn}$ ধরো। $d=384400~\mathrm{km}$ ও $P_{\rm syn}=29.53~\mathrm d$ হলে ভূপৃষ্ঠের সাপেক্ষে ছায়ার দ্রুতি বের কর।
 	
 \end{enumerate}
 \bdoaaresult{a) No daily Earthrise; b) Yes, $\mu_{\leftmoon}\simeq3.49\,\mathrm{mag\,arcsec^{-2}}$; c) $\simeq0.52\,\mathrm{km\,s^{-1}}$ eastward.}
@@ -1637,7 +1638,7 @@ Assume Earth is a perfect sphere of radius $R_\Earth=6371~\mathrm{km}$. Measure 
 	\needspace{5\baselineskip}
 	\item Calculate the shortest distance along Earth's surface between Paris and Turja's city. \m{3}
 	
-	পৃথিবীর পৃষ্ঠতল বরাবর প্যারিস এবং তূর্যের শহরের মধ্যবর্তী সর্বনিম্ন দূরত্ব নির্ণয় করো।
+	পৃথিবীর পৃষ্ঠতল বরাবর প্যারিস এবং তূর্যের শহরের মধ্যবর্তী সর্বনিম্ন দূরত্ব বের কর।
 	
 	\item Suppose satellite X also passes directly over Paris. When the satellite is at the zenith of Paris, determine the azimuth of its position as viewed from Turja's city, regardless of whether it is above or below the horizon. \m{4}
 	
@@ -1732,14 +1733,14 @@ Bangladesh Satellite-1, formerly Bangabandhu Satellite-1, is Bangladesh's first 
 
 Pogson's law for stellar magnitude is
 
-নক্ষত্রের ঔজ্জ্বল্যের জন্য পগসনের সূত্রটি হলো
+তারার ঔজ্জ্বল্যের জন্য পগসনের সূত্রটি হলো
 \[
 M=M_\odot-2.5\log\frac{L}{L_\odot}
 \]
 
 What is the luminosity of a star (in units of solar luminosity) with absolute magnitude $M=0.5$? (The absolute magnitude of the Sun is $M_\odot=4.7$.) \m{3}
 
-একটি নক্ষত্রের পরম ঔজ্জ্বল্য $M=0.5$। সূর্যের দীপ্তির এককে নক্ষত্রটির দীপ্তি কত? সূর্যের পরম ঔজ্জ্বল্য $M_\odot=4.7$ ধরো।
+একটি তারার পরম ঔজ্জ্বল্য $M=0.5$। সূর্যের দীপ্তির এককে তারাটির দীপ্তি কত? সূর্যের পরম ঔজ্জ্বল্য $M_\odot=4.7$ ধরো।
 \bdoaaresult{$L\simeq48\,\mathrm{L}_\odot$.}
 
 \pr{Solar House}{R}{2024}
@@ -1760,7 +1761,7 @@ If the brightness of a star with magnitude $5$ is $2.5$ times that of a star wit
 
 A star at $d=10~\mathrm{pc}$ has apparent magnitude $m=1$. It recedes directly from us at a constant $v_r=30~\mathrm{km\,s^{-1}}$. Assuming constant luminosity and negligible extinction, how many years will it take to reach the naked-eye limit $m=6$? \m{5}
 
-আমাদের থেকে $d=10~\mathrm{pc}$ দূরে একটি তারার আপাত ঔজ্জ্বল্য $m=1$। তারাটি দৃষ্টিরেখা বরাবর $v_r=30~\mathrm{km\,s^{-1}}$ সমবেগে দূরে সরে যাচ্ছে। তারাটির দীপ্তি অপরিবর্তিত ধরে এবং আন্তঃনাক্ষত্রিক বিলুপ্তি উপেক্ষা করে নির্ণয় করো, কত বছর পর তারাটির আপাত ঔজ্জ্বল্য খালি চোখে দেখার সীমা $m=6$-এ পৌঁছাবে?
+আমাদের থেকে $d=10~\mathrm{pc}$ দূরে একটি তারার আপাত ঔজ্জ্বল্য $m=1$। তারাটি দৃষ্টিরেখা বরাবর $v_r=30~\mathrm{km\,s^{-1}}$ সমদ্রুতিতে দূরে সরে যাচ্ছে। তারাটির দীপ্তি অপরিবর্তিত ধরে এবং আন্তঃনাক্ষত্রিক বিলুপ্তি উপেক্ষা করে নির্ণয় করো, কত বছর পর তারাটির আপাত ঔজ্জ্বল্য খালি চোখে দেখার সীমা $m=6$-এ পৌঁছাবে?
 \bdoaaresult{$t\simeq2.9\times10^6\,\mathrm{yr}$.}
 
 \pr{Heat Shield}{R}{2025}
@@ -1798,7 +1799,7 @@ You may need the following data and formulas (N.B.: To convert pro\-por\-tion\-a
 
 The Hercules Globular Cluster (M13 or NGC 6205) is a globular star cluster in our Milky Way Galaxy. It contains approximately $300,000$ stars.
 
-Hercules Globular Cluster (M13 বা NGC 6205) আমাদের আকাশগঙ্গা ছায়াপথের একটি গুচ্ছস্তবক (Globular Cluster)। এই গুচ্ছস্তবকে প্রায় $300,000$ টি তারা রয়েছে।
+Hercules Globular Cluster (M13 বা NGC 6205) আমাদের আকাশগঙ্গার একটি গুচ্ছস্তবক (Globular Cluster)। এই গুচ্ছস্তবকে প্রায় $300,000$ টি তারা রয়েছে।
 
 For simplicity, assume that every star in the cluster has a true apparent magnitude of $m=+19.5$. However, due to a fault in the observing instrument, the measured apparent magnitude of each star is $0.05$ greater than its true value.
 
@@ -1831,7 +1832,7 @@ Vincent van Gogh's famous painting ``Starry Night'' is marked by its deeper mean
 
 \item Venus appears five times as wide as the star. For this model, take the Earth--Venus distance to be $d_\Venus=1.00~\mathrm{AU}$.
 
-শুক্রের কৌণিক ব্যাস তারাটির কৌণিক ব্যাসের পাঁচ গুণ। এই মডেলে পৃথিবী থেকে শুক্রের দূরত্ব $d_\Venus=1.00~\mathrm{AU}$ ধরো।
+শুক্র গ্রহের কৌণিক ব্যাস তারাটির কৌণিক ব্যাসের পাঁচ গুণ। এই মডেলে পৃথিবী থেকে শুক্র গ্রহের দূরত্ব $d_\Venus=1.00~\mathrm{AU}$ ধরো।
 
 \item Model the star as a blackbody whose spectrum per unit wavelength peaks at $500~\mathrm{nm}$.
 
@@ -1846,14 +1847,14 @@ Vincent van Gogh's famous painting ``Starry Night'' is marked by its deeper mean
 \begin{bdoaainfobox}
 Use the following values: radius of the Sun $R_\odot\approx6.955\times10^8~\mathrm{m}$, radius of Venus $R_\Venus=6.052\times10^6~\mathrm{m}$, Wien's constant $b=2.898\times10^{-3}~\mathrm{m\,K}$, Stefan's constant $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$, and the solar constant $S_\odot\approx1367~\mathrm{W\,m^{-2}}$.
 
-নিচের মানগুলো ব্যবহার করো: সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, শুক্রের ব্যাসার্ধ $R_\Venus=6.052\times10^6~\mathrm{m}$, ভিনের ধ্রুবক $b=2.898\times10^{-3}~\mathrm{m\,K}$, স্টেফানের ধ্রুবক $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$ এবং সৌর ধ্রুবক $S_\odot\approx1367~\mathrm{W\,m^{-2}}$।
+নিচের মানগুলো ব্যবহার করো: সূর্যের ব্যাসার্ধ $R_\odot\approx6.955\times10^8~\mathrm{m}$, শুক্র গ্রহের ব্যাসার্ধ $R_\Venus=6.052\times10^6~\mathrm{m}$, ভিনের ধ্রুবক $b=2.898\times10^{-3}~\mathrm{m\,K}$, স্টেফানের ধ্রুবক $\sigma=5.670\times10^{-8}~\mathrm{W\,m^{-2}\,K^{-4}}$ এবং সৌর ধ্রুবক $S_\odot\approx1367~\mathrm{W\,m^{-2}}$।
 \end{bdoaainfobox}
 
 \begin{enumerate}[a.]
 
 	\item Estimate the temperature of the star. \m{2}
 
-তারাটির তাপমাত্রা নির্ণয় করো।
+তারাটির তাপমাত্রা বের কর।
 
 \item Estimate the stellar flux received at Earth. \m{2}
 
@@ -1961,7 +1962,7 @@ Imagine a Minecraft-style cubical Sun with unchanged luminosity. All faces radia
 
 Ishraque plans to place a large telescope outside Earth's atmosphere to observe distant galaxies and exoplanets with greater accuracy. He wants to observe an exoplanet located $19.44~\mathrm{pc}$ from Earth, orbiting its host star at a distance of $9.2~\mathrm{AU}$. Assume that the planet follows a circular, face-on orbit. The telescope operates at an infrared wavelength of $\lambda=1650~\mathrm{nm}$.
 
-ইশরাক দূরবর্তী ছায়াপথ ও বাহ্যগ্রহ আরও নির্ভুলভাবে পর্যবেক্ষণের জন্য পৃথিবীর বায়ুমণ্ডলের বাইরে একটি বড় দূরবীন স্থাপন করতে চায়। পৃথিবী থেকে $19.44~\mathrm{pc}$ দূরে অবস্থিত একটি বাহ্যগ্রহকে সে পর্যবেক্ষণ করতে চায়, যা তার মাতৃতারা থেকে $9.2~\mathrm{AU}$ দূরে আবর্তন করে। ধরে নাও, গ্রহটির কক্ষপথ বৃত্তাকার এবং কক্ষতল দৃষ্টিরেখার উপর লম্ব। দূরবীনটি $\lambda=1650~\mathrm{nm}$ অবলোহিত তরঙ্গদৈর্ঘ্যে কাজ করে।
+ইশরাক দূরবর্তী গ্যালাক্সি ও বাহ্যগ্রহ আরও নির্ভুলভাবে পর্যবেক্ষণের জন্য পৃথিবীর বায়ুমণ্ডলের বাইরে একটি বড় দূরবীন স্থাপন করতে চায়। পৃথিবী থেকে $19.44~\mathrm{pc}$ দূরে অবস্থিত একটি বাহ্যগ্রহকে সে পর্যবেক্ষণ করতে চায়, যা তার মাতৃতারা থেকে $9.2~\mathrm{AU}$ দূরে আবর্তন করে। ধরে নাও, গ্রহটির কক্ষপথ বৃত্তাকার এবং কক্ষতল দৃষ্টিরেখার উপর লম্ব। দূরবীনটি $\lambda=1650~\mathrm{nm}$ অবলোহিত তরঙ্গদৈর্ঘ্যে কাজ করে।
 
 Meanwhile, Fahim proposes placing a large, opaque circular solar shield between the Earth and the Sun to reduce the direct sunlight reaching Earth. Assume that the shield is maintained perpendicular to the Sun--Earth line and that its position can be actively controlled.
 
@@ -2004,15 +2005,15 @@ Meanwhile, Fahim proposes placing a large, opaque circular solar shield between 
 \par\endgroup
 \pr{Supernova}{R}{2019}
 
-In 1993, the famous Crab Nebula had an angular radius of $3~\mathrm{arcmin}$. The nebula is expanding at an angular rate of $0.21~\mathrm{arcsec\,yr^{-1}}$. The expansion speed of the nebular gas is $1300~\mathrm{km\,s^{-1}}$. Assume that the nebula expands spherically at a constant speed and that the transverse velocity of the gas is equal to the given expansion speed.
+In 1993, the famous Crab Nebula had an angular radius of $3~\mathrm{arcmin}$. The nebula is expanding at an angular rate of $0.21~\mathrm{arcsec\,yr^{-1}}$. The expansion speed of the nebular gas is $1300~\mathrm{km\,s^{-1}}$. Assume that the nebula expands spherically at a constant speed and that the magnitude of the transverse velocity of the gas is equal to the given expansion speed.
 
-১৯৯৩ সালে বিখ্যাত ক্র্যাব নীহারিকার কৌণিক ব্যাসার্ধ ছিল $3~\mathrm{arcmin}$। নীহারিকাটি প্রতি বছর $0.21~\mathrm{arcsec}$ হারে কৌণিকভাবে প্রসারিত হচ্ছে। নীহারিকার গ্যাসের প্রসারণ বেগ $1300~\mathrm{km\,s^{-1}}$। ধরে নাও, নীহারিকাটি গোলীয়ভাবে সমান বেগে প্রসারিত হচ্ছে এবং গ্যাসের স্পর্শকীয় বেগ (transverse velocity) প্রদত্ত প্রসারণ বেগের সমান।
+১৯৯৩ সালে বিখ্যাত ক্র্যাব নীহারিকার কৌণিক ব্যাসার্ধ ছিল $3~\mathrm{arcmin}$। নীহারিকাটি প্রতি বছর $0.21~\mathrm{arcsec}$ হারে কৌণিকভাবে প্রসারিত হচ্ছে। নীহারিকার গ্যাসের প্রসারণ দ্রুতি $1300~\mathrm{km\,s^{-1}}$। ধরে নাও, নীহারিকাটি সব দিকে সমদ্রুতিতে প্রসারিত হচ্ছে এবং গ্যাসের স্পর্শকীয় বেগের মান প্রদত্ত প্রসারণ দ্রুতির সমান।
 
 \begin{enumerate}[a.]
 	
 	\item Calculate the distance from Earth to the Crab Nebula. \m{3}
 	
-	পৃথিবী থেকে নীহারিকাটির দূরত্ব নির্ণয় করো।
+	পৃথিবী থেকে নীহারিকাটির দূরত্ব বের কর।
 	
 	\item Assume that the supernova which produced the Crab Nebula had a peak absolute magnitude of $M_{\mathrm{peak}}=-18$. Neglecting interstellar extinction, determine the apparent magnitude $m$ of the supernova as seen from Earth. \m{3}
 	
@@ -2177,7 +2178,7 @@ A solar sail uses the momentum carried by sunlight to propel a spacecraft. To se
 \begin{bdoaainfobox}
 Use the following values: the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, the solar constant $S_\odot\approx1367~\mathrm{W\,m^{-2}}$, and the acceleration due to gravity $g_\Earth=9.8~\mathrm{m\,s^{-2}}$.
 
-আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, সৌর ধ্রুবক $S_\odot\approx1367~\mathrm{W\,m^{-2}}$ এবং অভিকর্ষজ ত্বরণ $g_\Earth=9.8~\mathrm{m\,s^{-2}}$ ব্যবহার করো।
+আলোর দ্রুতি $c\approx3\times10^8~\mathrm{m\,s^{-1}}$, সৌর ধ্রুবক $S_\odot\approx1367~\mathrm{W\,m^{-2}}$ এবং অভিকর্ষজ ত্বরণ $g_\Earth=9.8~\mathrm{m\,s^{-2}}$ ব্যবহার করো।
 \end{bdoaainfobox}
 
 \begin{enumerate}[a.]
@@ -2213,7 +2214,7 @@ $P$ ক্ষমতার একটি লেজার রশ্মি মেঝ
 
 Consider the matter in a region whose present radius is $4.35\times10^{26}~\mathrm{m}$ and whose present mean matter density is $2.43\times10^{-27}~\mathrm{kg\,m^{-3}}$.
 
-মহাবিশ্বের একটি গোলাকার অঞ্চলের বর্তমান ব্যাসার্ধ $4.35\times10^{26}~\mathrm{m}$ এবং এতে পদার্থের বর্তমান গড় ঘনত্ব $2.43\times10^{-27}~\mathrm{kg\,m^{-3}}$।
+ধরে নাও, মহাবিশ্বের একটি গোলাকার অঞ্চলের বর্তমান ব্যাসার্ধ $4.35\times10^{26}~\mathrm{m}$ এবং এতে পদার্থের বর্তমান গড় ঘনত্ব $2.43\times10^{-27}~\mathrm{kg\,m^{-3}}$।
 
 When this same region was the size of an orange (radius $4~\mathrm{cm}$), what was its mean matter density? Assume conserved matter mass and ignore radiation. \m{5}
 
@@ -2237,7 +2238,7 @@ Assume a daily requirement of $2000~\mathrm{kcal}$ and use $1~\mathrm{kcal}=4.2\
 
 Use the following value: the speed of light $c\approx3\times10^8~\mathrm{m\,s^{-1}}$.
 
-নিচের মানটি ব্যবহার করো: আলোর বেগ $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
+নিচের মানটি ব্যবহার করো: আলোর দ্রুতি $c\approx3\times10^8~\mathrm{m\,s^{-1}}$।
 \end{bdoaainfobox}
 \bdoaaresult{$m_{\mathrm H}\simeq1.3\times10^{-8}\,\mathrm{kg}$ per day.}
 
@@ -2355,7 +2356,7 @@ For this exercise, define the habitable zone as the range of distances where a p
 
 Tidal forces heat the interior of Jupiter's moon Io. Compare this heating with absorbed sunlight. Take Io's radius as $1821~\mathrm{km}$, its Bond albedo as $0.63$ and its distance from the Sun as $5.2~\mathrm{AU}$. Average both fluxes over the entire surface and use $L_\odot=3.826\times10^{26}~\mathrm W$.
 
-জোয়ারি বলের প্রভাবে বৃহস্পতির উপগ্রহ আইওর অভ্যন্তরে তাপ উৎপন্ন হয়। এই তাপের সঙ্গে শোষিত সূর্যালোকের তুলনা করো। আইওর ব্যাসার্ধ $1821~\mathrm{km}$, বন্ড আলবিডো $0.63$ এবং সূর্য থেকে দূরত্ব $5.2~\mathrm{AU}$। উভয় ফ্লাক্সের গড় সমগ্র পৃষ্ঠের ওপর নাও। সূর্যের দীপ্তি $L_\odot=3.826\times10^{26}~\mathrm W$ ধরো।
+জোয়ারি বলের প্রভাবে বৃহস্পতি গ্রহের উপগ্রহ আইওর অভ্যন্তরে তাপ উৎপন্ন হয়। এই তাপের সঙ্গে শোষিত সূর্যালোকের তুলনা করো। আইওর ব্যাসার্ধ $1821~\mathrm{km}$, বন্ড আলবিডো $0.63$ এবং সূর্য থেকে দূরত্ব $5.2~\mathrm{AU}$। উভয় ফ্লাক্সের গড় সমগ্র পৃষ্ঠের ওপর নাও। সূর্যের দীপ্তি $L_\odot=3.826\times10^{26}~\mathrm W$ ধরো।
 
 \begin{enumerate}[a.]
 
@@ -2402,7 +2403,7 @@ Spectroscopic observations reveal that the absorption lines in the star's spectr
 }\par\nobreak
 Assume that these wavelength shifts are caused entirely by the star's motion along the line of sight (Doppler shift), with speeds much smaller than the speed of light. Neglect gravitational redshift and all other effects.
 
-ধরে নাও, এই পরিবর্তন সম্পূর্ণভাবে তারাটির দৃষ্টিরেখা বরাবর গতির কারণে সৃষ্ট ডপলার সরণ (Doppler Shift), এবং বেগ আলোর বেগের তুলনায় অনেক কম। মহাকর্ষীয় লোহিতসরণ ও অন্যান্য প্রভাব উপেক্ষা করো।
+ধরে নাও, এই পরিবর্তন সম্পূর্ণভাবে তারাটির দৃষ্টিরেখা বরাবর গতির কারণে সৃষ্ট ডপলার সরণ (Doppler Shift)। তারাটির অরীয় বেগের মান আলোর দ্রুতির তুলনায় অনেক কম। মহাকর্ষীয় লোহিতসরণ ও অন্যান্য প্রভাব উপেক্ষা করো।
 
 \begin{enumerate}[a.]
 
@@ -2436,7 +2437,7 @@ In a simplified model, a star consumes hydrogen at a rate of $\Delta M/\Delta t=
 
 	\item Calculate the luminosity of the star. \m{4}
 
-	তারাটির দীপ্তি নির্ণয় করো।
+	তারাটির দীপ্তি বের কর।
 
 	\item Express the radius of the star in units of the solar radius. \m{4}
 
@@ -2511,7 +2512,7 @@ Here $M$ and $R$ are the mass and radius of the planet.
 
 	\item What is the gravitational binding energy of Mars in joules? The mass and radius of Mars are $M_\Mars=6.39\times10^{23}~\mathrm{kg}$ and $R_\Mars=3390~\mathrm{km}$, respectively. ($G=6.673\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$) \m{3}
 
-	মঙ্গলের মহাকর্ষীয় বন্ধনশক্তি কত জুল হবে? মঙ্গলের ভর ও ব্যাসার্ধ যথাক্রমে $M_\Mars=6.39\times10^{23}~\mathrm{kg}$ এবং $R_\Mars=3390~\mathrm{km}$। ($G=6.673\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$)
+	মঙ্গল গ্রহের মহাকর্ষীয় বন্ধনশক্তি কত জুল হবে? মঙ্গল গ্রহের ভর ও ব্যাসার্ধ যথাক্রমে $M_\Mars=6.39\times10^{23}~\mathrm{kg}$ এবং $R_\Mars=3390~\mathrm{km}$। ($G=6.673\times10^{-11}~\mathrm{N\,m^2\,kg^{-2}}$)
 
 \item For how many days must the Sun radiate to emit this much energy? Use $L_\odot=3.846\times10^{26}~\mathrm W$. \m{2}
 
@@ -2540,7 +2541,7 @@ Use the following value: Wien's constant $b=2.898\times10^{-3}~\mathrm{m\,K}$.
 
 \item Find the temperature of Awesome~1 to the nearest $1000~\mathrm K$. Use this rounded value throughout. \m{2}
 
-নিকটতম $1000~\mathrm K$ পর্যন্ত Awesome~1-এর তাপমাত্রা নির্ণয় করো। পরের অংশগুলোতে এই মান ব্যবহার করো।
+নিকটতম $1000~\mathrm K$ পর্যন্ত Awesome~1-এর তাপমাত্রা বের কর। পরের অংশগুলোতে এই মান ব্যবহার করো।
 
 	\item What is the ratio of the luminosities of Awesome~1 and Awesome~2? \m{5}
 
@@ -2639,14 +2640,14 @@ The eccentricity of an ellipse is $e=\sqrt{1-\frac{b^2}{a^2}}$, where $a$ and $b
 
 Three lines drawn from the Sun to a planet's elliptical orbit divide the enclosed area into three regions A, B and C, covering $50\%$, $30\%$ and $20\%$ of the total area, respectively. If the orbital period is $100$ days, how long does the planet take to travel through region C? \m{2}
 
-সূর্য থেকে একটি গ্রহের উপবৃত্তাকার কক্ষপথের তিনটি বিন্দুতে সরলরেখা টানা হলো। রেখা তিনটি উপবৃত্তের ভেতরের অংশকে A, B ও C অঞ্চলে ভাগ করে। অঞ্চল তিনটির ক্ষেত্রফল মোট ক্ষেত্রফলের যথাক্রমে $50\%$, $30\%$ ও $20\%$। গ্রহটির পর্যায়কাল $100$ দিন হলে C অঞ্চল অতিক্রম করতে কত সময় লাগবে?
+সূর্য থেকে একটি গ্রহের উপবৃত্তাকার কক্ষপথের তিনটি বিন্দুতে সরলরেখা টানা হলো। রেখা তিনটি উপবৃত্তের ভেতরের অংশকে A, B ও C অঞ্চলে ভাগ করে। অঞ্চল তিনটির ক্ষেত্রফল মোট ক্ষেত্রফলের যথাক্রমে $50\%$, $30\%$ ও $20\%$। গ্রহটির পর্যায়কাল $100$ দিন হলে C অঞ্চলের কক্ষপথ বরাবর গ্রহটির যাত্রাকাল কত?
 \bdoaaresult{$t_C=20\,\mathrm d$.}
 
 \pr{Orbital Resonance}{R}{2023}
 
 Io, Europa and Ganymede orbit Jupiter in the same direction in coplanar circular orbits, with increasing orbital periods. The synodic period $P_{\mathrm{syn}}$ of two moons is the time between successive alignments on the same side of Jupiter. For each neighbouring pair, the resonance condition is $P_{\mathrm{syn}}=2P_1$, where $P_1$ is the shorter orbital period. Find the ratio of the orbital periods of the three moons. \m{3}
 
-আইও, ইউরোপা ও গ্যানিমিড একই সমতলে একই দিকে বৃত্তাকার কক্ষপথে বৃহস্পতিকে প্রদক্ষিণ করে। এই ক্রমে তাদের কক্ষপথের পর্যায়কাল বৃদ্ধি পায়। দুটি উপগ্রহ বৃহস্পতির একই পাশে পরপর দুবার একই সরলরেখায় অবস্থান করার মধ্যবর্তী সময়কে যুতিকাল $P_{\mathrm{syn}}$ বলে। পাশাপাশি থাকা প্রতি জোড়া উপগ্রহের জন্য অনুনাদের শর্ত $P_{\mathrm{syn}}=2P_1$, যেখানে $P_1$ জোড়াটির ভেতরের উপগ্রহের পর্যায়কাল। তিনটি উপগ্রহের পর্যায়কালের অনুপাত নির্ণয় করো।
+আইও, ইউরোপা ও গ্যানিমিড একই সমতলে একই দিকে বৃত্তাকার কক্ষপথে বৃহস্পতি গ্রহকে প্রদক্ষিণ করে। এই ক্রমে তাদের কক্ষপথের পর্যায়কাল বৃদ্ধি পায়। দুটি উপগ্রহ বৃহস্পতি গ্রহের একই পাশে পরপর দুবার একই সরলরেখায় অবস্থান করার মধ্যবর্তী সময়কে যুতিকাল $P_{\mathrm{syn}}$ বলে। পাশাপাশি থাকা প্রতি জোড়া উপগ্রহের জন্য অনুনাদের শর্ত $P_{\mathrm{syn}}=2P_1$, যেখানে $P_1$ জোড়াটির ভেতরের উপগ্রহের পর্যায়কাল। তিনটি উপগ্রহের পর্যায়কালের অনুপাত বের কর।
 \bdoaaresult{$P_{\mathrm{Io}}:P_{\mathrm{Europa}}:P_{\mathrm{Ganymede}}=1:2:4$.}
 
 \pr{Earth's Mass Loss}{R}{2024}
@@ -2661,7 +2662,7 @@ Suppose Earth loses a significant amount of its mass without changing its radius
 
 Suppose Earth is replaced by a black hole of mass $3\,\mathrm{M}_\odot$. The Sun and the black hole orbit their common barycentre in circular orbits with a separation of $1\,\mathrm{AU}$. Calculate their orbital period. \m{3}
 
-ধরো, পৃথিবীর পরিবর্তে $3\,\mathrm{M}_\odot$ ভরের একটি কৃষ্ণগহ্বর স্থাপন করা হলো। সূর্য ও কৃষ্ণগহ্বর পরস্পর থেকে $1\,\mathrm{AU}$ দূরত্বে তাদের সাধারণ ভরকেন্দ্রকে ঘিরে বৃত্তাকার কক্ষপথে আবর্তন করছে। তাদের পর্যায়কাল নির্ণয় করো।
+ধরো, পৃথিবীর পরিবর্তে $3\,\mathrm{M}_\odot$ ভরের একটি কৃষ্ণগহ্বর স্থাপন করা হলো। সূর্য ও কৃষ্ণগহ্বর পরস্পর থেকে $1\,\mathrm{AU}$ দূরত্বে তাদের সাধারণ ভরকেন্দ্রকে ঘিরে বৃত্তাকার কক্ষপথে আবর্তন করছে। তাদের পর্যায়কাল বের কর।
 \bdoaaresult{$T\simeq0.50\,\mathrm{yr}$.}
 
 \pr{Great Opposition}{R}{2018}
@@ -2729,7 +2730,7 @@ A planet can approximately retain an atmospheric gas over long periods if its es
 
     \item Find the minimum mass required for the planet to retain such an atmosphere, keeping its radius and temperature unchanged. \m{2}
 
-    ব্যাসার্ধ ও তাপমাত্রা অপরিবর্তিত থাকলে এরূপ বায়ুমণ্ডল ধরে রাখার জন্য গ্রহটির ন্যূনতম ভর নির্ণয় করো।
+    ব্যাসার্ধ ও তাপমাত্রা অপরিবর্তিত থাকলে এরূপ বায়ুমণ্ডল ধরে রাখার জন্য গ্রহটির ন্যূনতম ভর বের কর।
 \end{enumerate}
 \bdoaaresult{a) No; $\bar v\simeq438\,\mathrm{m\,s^{-1}}$, $v_e\simeq255\,\mathrm{m\,s^{-1}}$; b) $M_{\min}\simeq2.12\times10^{23}\,\mathrm{kg}$.}
 
@@ -2742,19 +2743,19 @@ You are an astronomer observing a star named Luminara. You discover a planet orb
 \begin{enumerate}[a.]
     \item How long does Orvion take to travel from one end of the major axis to the other? \m{2}
 
-    বৃহৎ অক্ষের এক প্রান্ত থেকে অপর প্রান্তে পৌঁছাতে অরভিয়নের কত সময় লাগে?
+    বৃহৎ অক্ষের এক প্রান্ত থেকে অপর প্রান্তে অরভিয়নের যাত্রাকাল কত?
 
     \item Find the minimum and maximum times taken by Orvion to travel from one end of the minor axis to the other. \m{4}
 
-    ক্ষুদ্র অক্ষের এক প্রান্ত থেকে অপর প্রান্তে পৌঁছাতে অরভিয়নের সর্বনিম্ন ও সর্বোচ্চ সময় নির্ণয় করো।
+    ক্ষুদ্র অক্ষের এক প্রান্ত থেকে অপর প্রান্তে অরভিয়নের সর্বনিম্ন ও সর্বোচ্চ যাত্রাকাল বের কর।
 \end{enumerate}
 \bdoaaresult{a) $183\,\mathrm d$; b) $0.231\,\mathrm{yr}$ (via periapsis), $0.770\,\mathrm{yr}$ (via apoapsis).}
 
 \pr{High Altitude Projectile}{R}{2023}
 
-Assume a spherical, nonrotating Earth and neglect air resistance. An object is launched from Earth's surface with a speed of $\sqrt{\frac{4GM_\Earth}{3R_\Earth}}$ and reaches a maximum altitude of $1.5R_\Earth$.
+Assume a spherical, nonrotating Earth and neglect air resistance. An object is launched from Earth's surface with a speed of $\sqrt{\frac{4GM_\Earth}{3R_\Earth}}$ and reaches a maximum altitude of $1.5\,\mathrm{R}_\Earth$.
 
-পৃথিবীকে গোলাকার ধরে এর ঘূর্ণন ও বায়ুর বাধা উপেক্ষা করো। পৃথিবীপৃষ্ঠ থেকে একটি বস্তুকে $\sqrt{\frac{4GM_\Earth}{3R_\Earth}}$ দ্রুতিতে নিক্ষেপ করা হলে এর সর্বোচ্চ উচ্চতা হয় $1.5R_\Earth$।
+পৃথিবীকে গোলাকার ধরে এর ঘূর্ণন ও বায়ুর বাধা উপেক্ষা করো। পৃথিবীপৃষ্ঠ থেকে একটি বস্তুকে $\sqrt{\frac{4GM_\Earth}{3R_\Earth}}$ দ্রুতিতে নিক্ষেপ করা হলে এর সর্বোচ্চ উচ্চতা হয় $1.5\,\mathrm{R}_\Earth$।
 
 \begin{enumerate}[a.]
     \item What is the shape of its trajectory? Justify your answer. \m{2}
@@ -2763,13 +2764,13 @@ Assume a spherical, nonrotating Earth and neglect air resistance. An object is l
 
     \item Calculate its speed at the maximum altitude. \m{2}
 
-    সর্বোচ্চ উচ্চতায় বস্তুটির দ্রুতি নির্ণয় করো।
+    সর্বোচ্চ উচ্চতায় বস্তুটির দ্রুতি বের কর।
 
     \item Determine the angle of projection with the horizontal. \m{2}
 
     স্থানীয় অনুভূমিক তলের সঙ্গে কত কোণে বস্তুটি নিক্ষেপ করা হয়েছিল?
 \end{enumerate}
-\bdoaaresult{a) Elliptical arc, $a=1.5R_\Earth$; b) $v_a=\sqrt{2GM_\Earth/(15R_\Earth)}$; c) $37.8^\circ$.}
+\bdoaaresult{a) Elliptical arc, $a=1.5\,\mathrm{R}_\Earth$; b) $v_a=\sqrt{2GM_\Earth/(15R_\Earth)}$; c) $37.8^\circ$.}
 
 \pr{Realistic Orbits}{R}{2025}
 
@@ -2780,11 +2781,11 @@ Although we commonly say ``The Moon orbits the Earth,'' both bodies actually orb
 \begin{enumerate}[a.]
     \item Determine the distance between the centers of the planet and the moon. \m{5}
 
-    গ্রহ ও উপগ্রহের কেন্দ্রদ্বয়ের মধ্যবর্তী দূরত্ব নির্ণয় করো।
+    গ্রহ ও উপগ্রহের কেন্দ্রদ্বয়ের মধ্যবর্তী দূরত্ব বের কর।
 
     \item Find the ratio of the planet's mass to the moon's mass. \m{2}
 
-    গ্রহ ও উপগ্রহের ভরের অনুপাত নির্ণয় করো।
+    গ্রহ ও উপগ্রহের ভরের অনুপাত বের কর।
 \end{enumerate}
 \bdoaaresult{a) $d\simeq7.29\times10^4\,\mathrm{km}$ (non-overlapping bodies); b) $M_p/M_m\simeq8.85$.}
 
@@ -2792,7 +2793,7 @@ Although we commonly say ``The Moon orbits the Earth,'' both bodies actually orb
 
 Consider the Sun and Jupiter orbiting their common barycentre in circular orbits with a separation of $5.2\,\mathrm{AU}$. Their masses are $M_\odot=2\times10^{30}\,\mathrm{kg}$ and $M_\Jupiter=1.898\times10^{27}\,\mathrm{kg}$, respectively.
 
-ধরো, সূর্য ও বৃহস্পতি তাদের সাধারণ ভরকেন্দ্রকে ঘিরে বৃত্তাকার কক্ষপথে আবর্তন করছে। তাদের কেন্দ্রের মধ্যবর্তী দূরত্ব $5.2\,\mathrm{AU}$ এবং ভর যথাক্রমে $M_\odot=2\times10^{30}\,\mathrm{kg}$ ও $M_\Jupiter=1.898\times10^{27}\,\mathrm{kg}$।
+ধরে নাও, সূর্য ও বৃহস্পতি গ্রহ তাদের সাধারণ ভরকেন্দ্রকে ঘিরে বৃত্তাকার কক্ষপথে আবর্তন করছে। তাদের কেন্দ্রের মধ্যবর্তী দূরত্ব $5.2\,\mathrm{AU}$ এবং ভর যথাক্রমে $M_\odot=2\times10^{30}\,\mathrm{kg}$ ও $M_\Jupiter=1.898\times10^{27}\,\mathrm{kg}$।
 
 \begin{enumerate}[a.]
     \item How far is the barycentre from the centre of the Sun? \m{2}
@@ -2801,7 +2802,7 @@ Consider the Sun and Jupiter orbiting their common barycentre in circular orbits
 
     \item Calculate the orbital speed of the Sun around the barycentre. \m{3}
 
-    ভরকেন্দ্রকে ঘিরে সূর্যের কক্ষীয় দ্রুতি নির্ণয় করো।
+    ভরকেন্দ্রকে ঘিরে সূর্যের কক্ষীয় দ্রুতি বের কর।
 
     \item As observed from a distance of $2\,\mathrm{pc}$, what is the maximum angular displacement of the Sun from its mean position? What is its orbital period? \m{3}
 
@@ -2826,7 +2827,7 @@ A main-belt asteroid initially orbits the Sun in a circular orbit of radius $3\,
 
     \item Neglecting Earth's gravity, calculate the asteroid's speed relative to Earth at the encounter. Will the asteroid catch up with Earth from behind, or will Earth overtake the asteroid? \m{4}
 
-    পৃথিবীর মহাকর্ষ উপেক্ষা করে সংঘর্ষের সময় পৃথিবীর সাপেক্ষে গ্রহাণুটির দ্রুতি নির্ণয় করো। গ্রহাণুটি কি পেছন থেকে পৃথিবীকে এসে ধরবে, নাকি পৃথিবী গ্রহাণুটিকে অতিক্রম করবে?
+    পৃথিবীর মহাকর্ষ উপেক্ষা করে সংঘর্ষের সময় পৃথিবীর সাপেক্ষে গ্রহাণুটির দ্রুতি বের কর। গ্রহাণুটি কি পেছন থেকে পৃথিবীকে এসে ধরবে, নাকি পৃথিবী গ্রহাণুটিকে অতিক্রম করবে?
 \end{enumerate}
 \bdoaaresult{a) $a=2\,\mathrm{AU}$, $e=0.5$; b) $1.41\,\mathrm{yr}$; c) $6.7\,\mathrm{km\,s^{-1}}$, asteroid overtakes Earth.}
 
@@ -2837,21 +2838,21 @@ A main-belt asteroid initially orbits the Sun in a circular orbit of radius $3\,
 
 Mars orbits the Sun with an eccentricity of $0.0934$.
 
-মঙ্গলের কক্ষপথের উৎকেন্দ্রিকতা $0.0934$।
+মঙ্গল গ্রহের কক্ষপথের উৎকেন্দ্রিকতা $0.0934$।
 
 \begin{enumerate}[a.]
     \item Find the ratio of the minimum to maximum energy flux received by Mars from the Sun. \m{2}
 
-    মঙ্গলে আপতিত সৌর বিকিরণের ফ্লাক্সের সর্বনিম্ন ও সর্বোচ্চ মানের অনুপাত নির্ণয় করো।
+    মঙ্গল গ্রহে আপতিত সৌর বিকিরণের ফ্লাক্সের সর্বনিম্ন ও সর্বোচ্চ মানের অনুপাত বের কর।
 
     \item Find the ratio of Mars's orbital angular momentum to that in a circular orbit of the same semi-major axis. \m{3}
 
-    মঙ্গলের বর্তমান কক্ষীয় কৌণিক ভরবেগ ও একই অর্ধবৃহৎ অক্ষবিশিষ্ট বৃত্তাকার কক্ষপথে এর কৌণিক ভরবেগের অনুপাত নির্ণয় করো।
+    মঙ্গল গ্রহের বর্তমান কক্ষীয় কৌণিক ভরবেগ ও একই অর্ধবৃহৎ অক্ষবিশিষ্ট বৃত্তাকার কক্ষপথে এর কৌণিক ভরবেগের অনুপাত বের কর।
 
     \par\Needspace{10\baselineskip}
     \item Assume a nonrotating Mars and a launch from rest with no losses. Including orbital insertion, calculate the minimum energy required to launch a $100\,\mathrm{kg}$ satellite from the surface of Mars into an orbit with a semi-minor axis $b=10000\,\mathrm{km}$ and an eccentricity of $e=0.0934$. \m{4}
 
-    মঙ্গলের পৃষ্ঠে স্থির অবস্থায় থাকা $100\,\mathrm{kg}$ ভরের একটি উপগ্রহকে এমন একটি কক্ষপথে স্থাপন করতে হবে যার অর্ধক্ষুদ্র অক্ষ $b=10000\,\mathrm{km}$ এবং উৎকেন্দ্রিকতা $e=0.0934$। মঙ্গলের ঘূর্ণন ও শক্তিক্ষয় উপেক্ষা করলে উৎক্ষেপণ থেকে কক্ষপথে স্থাপন পর্যন্ত ন্যূনতম কত শক্তি লাগবে?
+    মঙ্গল গ্রহের পৃষ্ঠে স্থির অবস্থায় থাকা $100\,\mathrm{kg}$ ভরের একটি উপগ্রহকে এমন একটি কক্ষপথে স্থাপন করতে হবে যার অর্ধক্ষুদ্র অক্ষ $b=10000\,\mathrm{km}$ এবং উৎকেন্দ্রিকতা $e=0.0934$। মঙ্গল গ্রহের ঘূর্ণন ও শক্তিক্ষয় উপেক্ষা করলে উৎক্ষেপণ থেকে কক্ষপথে স্থাপন পর্যন্ত ন্যূনতম কত শক্তি লাগবে?
 \end{enumerate}
 \bdoaaresult{a) $F_{\min}/F_{\max}\simeq0.688$; b) $L_{\rm ellipse}/L_{\rm circle}\simeq0.9956$; c) $1.04\times10^9\,\mathrm J$ (neglecting rotation and losses).}
 
@@ -2859,12 +2860,12 @@ Mars orbits the Sun with an eccentricity of $0.0934$.
 
 Titan, Saturn's largest moon, is known for its dense nitrogen atmosphere and liquid methane lakes. Although larger than Mercury, Titan has a much lower surface gravity.
 
-শনির বৃহত্তম উপগ্রহ টাইটান তার ঘন নাইট্রোজেন বায়ুমণ্ডল ও তরল মিথেনের হ্রদের জন্য পরিচিত। বুধের চেয়ে বড় হলেও টাইটানের পৃষ্ঠের অভিকর্ষজ ত্বরণ অনেক কম।
+শনি গ্রহের বৃহত্তম উপগ্রহ টাইটান তার ঘন নাইট্রোজেন বায়ুমণ্ডল ও তরল মিথেনের হ্রদের জন্য পরিচিত। বুধ গ্রহের চেয়ে বড় হলেও টাইটানের পৃষ্ঠের অভিকর্ষজ ত্বরণ অনেক কম।
 
 \begin{enumerate}[a.]
     \item At Saturn's opposition, when Earth lies between the Sun and Saturn, Titan's angular diameter is $0.8''$. Its surface gravity is $1.35~\mathrm{m\,s^{-2}}$ and Saturn's orbital radius is $9.5~\mathrm{AU}$. Assuming circular planetary orbits, determine Titan's mean density. \m{4}
 
-    শনির প্রতিযোগে, অর্থাৎ পৃথিবী যখন সূর্য ও শনির মাঝখানে থাকে, তখন টাইটানের কৌণিক ব্যাস $0.8''$। এর পৃষ্ঠের অভিকর্ষজ ত্বরণ $1.35~\mathrm{m\,s^{-2}}$ এবং শনির কক্ষপথের ব্যাসার্ধ $9.5~\mathrm{AU}$। গ্রহগুলোর কক্ষপথ বৃত্তাকার ধরে টাইটানের গড় ঘনত্ব নির্ণয় করো।
+    শনি গ্রহের প্রতিযোগে, অর্থাৎ পৃথিবী যখন সূর্য ও শনি গ্রহের মাঝখানে থাকে, তখন টাইটানের কৌণিক ব্যাস $0.8''$। এর পৃষ্ঠের অভিকর্ষজ ত্বরণ $1.35~\mathrm{m\,s^{-2}}$ এবং শনি গ্রহের কক্ষপথের ব্যাসার্ধ $9.5~\mathrm{AU}$। গ্রহগুলোর কক্ষপথ বৃত্তাকার ধরে টাইটানের গড় ঘনত্ব নির্ণয় করো।
 
     \item Titan's exobase, above which molecular collisions become rare, lies approximately $1500~\mathrm{km}$ above its surface. Calculate the escape velocity at this altitude. \m{2}
 
@@ -2873,7 +2874,7 @@ Titan, Saturn's largest moon, is known for its dense nitrogen atmosphere and liq
     \par\Needspace{14\baselineskip}
     \item At the exobase, the temperature is $150~\mathrm{K}$. The mean molecular speed of nitrogen ($\mu=28~\mathrm{g\,mol^{-1}}$) is given below, where $R$ is the universal gas constant. Calculate the ratio of escape velocity to mean molecular speed. Use unrounded intermediate values. If a gas can be retained approximately when this ratio is at least $6$, can Titan retain nitrogen? \m{4}
 
-    এক্সোবেজে তাপমাত্রা $150~\mathrm{K}$। নাইট্রোজেনের ($\mu=28~\mathrm{g\,mol^{-1}}$) অণুগুলোর গড় দ্রুতির সূত্র নিচে দেওয়া হলো, যেখানে $R$ সার্বজনীন গ্যাস ধ্রুবক। মুক্তিবেগ ও গড় দ্রুতির অনুপাত নির্ণয় করো। চূড়ান্ত ফল পাওয়ার আগে দশমিকের পরের অঙ্কগুলো ছেঁটে ফেলো না। গ্যাস ধরে রাখার শর্ত হলো এই অনুপাত অন্তত $6$ হতে হবে। এই শর্ত অনুযায়ী টাইটান কি নাইট্রোজেন ধরে রাখতে পারবে?
+    এক্সোবেজে তাপমাত্রা $150~\mathrm{K}$। নাইট্রোজেনের ($\mu=28~\mathrm{g\,mol^{-1}}$) অণুগুলোর গড় দ্রুতির সূত্র নিচে দেওয়া হলো, যেখানে $R$ সার্বজনীন গ্যাস ধ্রুবক। মুক্তিবেগ ও গড় দ্রুতির অনুপাত বের কর। চূড়ান্ত ফল পাওয়ার আগে দশমিকের পরের অঙ্কগুলো ছেঁটে ফেলো না। গ্যাস ধরে রাখার শর্ত হলো এই অনুপাত অন্তত $6$ হতে হবে। এই শর্ত অনুযায়ী টাইটান কি নাইট্রোজেন ধরে রাখতে পারবে?
     \[
     \bar{v}=\sqrt{\frac{8RT}{\pi\mu}}.
     \]
@@ -2884,12 +2885,12 @@ Titan, Saturn's largest moon, is known for its dense nitrogen atmosphere and liq
 
 Consider a planetary system of radius $150\,\mathrm{AU}$ around a Sun-like star. Several spherical gas clouds of uniform density, each of mass $M=2.74\times10^{24}\,\mathrm{kg}$, contract under their own gravity from a density of $\rho_i=5.44\,\mathrm{kg\,m^{-3}}$ to $\rho_f=5510\,\mathrm{kg\,m^{-3}}$ without losing mass. The habitable zone extends from $0.9\,\mathrm{AU}$ to $1.5\,\mathrm{AU}$.
 
-সূর্যের মতো একটি তারার চারপাশে $150\,\mathrm{AU}$ ব্যাসার্ধের একটি গ্রহীয় ব্যবস্থা রয়েছে। সমঘনত্বের কয়েকটি গোলাকার গ্যাসের মেঘ নিজ মহাকর্ষের প্রভাবে সংকুচিত হয়। প্রতিটি মেঘের ভর $M=2.74\times10^{24}\,\mathrm{kg}$ এবং ভর অপরিবর্তিত রেখে ঘনত্ব $\rho_i=5.44\,\mathrm{kg\,m^{-3}}$ থেকে $\rho_f=5510\,\mathrm{kg\,m^{-3}}$ হয়। বাসযোগ্য অঞ্চল (Habitable Zone) $0.9\,\mathrm{AU}$ থেকে $1.5\,\mathrm{AU}$ পর্যন্ত বিস্তৃত।
+ধরে নাও, সূর্যের মতো একটি তারার চারপাশে $150\,\mathrm{AU}$ ব্যাসার্ধের একটি গ্রহীয় ব্যবস্থা রয়েছে। সমঘনত্বের কয়েকটি গোলাকার গ্যাসের মেঘ নিজ মহাকর্ষের প্রভাবে সংকুচিত হয়। প্রতিটি মেঘের ভর $M=2.74\times10^{24}\,\mathrm{kg}$ এবং ভর অপরিবর্তিত রেখে ঘনত্ব $\rho_i=5.44\,\mathrm{kg\,m^{-3}}$ থেকে $\rho_f=5510\,\mathrm{kg\,m^{-3}}$ হয়। বাসযোগ্য অঞ্চল (Habitable Zone) $0.9\,\mathrm{AU}$ থেকে $1.5\,\mathrm{AU}$ পর্যন্ত বিস্তৃত।
 
 \begin{enumerate}[a.]
     \item Calculate the initial and final radii of a gas cloud. \m{2}
 
-    একটি গ্যাসের মেঘের প্রাথমিক ও চূড়ান্ত ব্যাসার্ধ নির্ণয় করো।
+    একটি গ্যাসের মেঘের প্রাথমিক ও চূড়ান্ত ব্যাসার্ধ বের কর।
 
     \item Assume zero external torque. If the rotation period of a cloud before contraction is $400$ days, determine its rotation period after contraction. The moment of inertia of a uniform sphere is $I=\frac{2}{5}MR^2$. \m{3}
 
@@ -2901,7 +2902,7 @@ Consider a planetary system of radius $150\,\mathrm{AU}$ around a Sun-like star.
 
     \item The minimum distance from the centre of a star at which a fluid body can remain intact against tidal forces (Roche limit) is given below, where $R_\star=6.96\times10^8\,\mathrm{m}$ and $\rho_\star=1408\,\mathrm{kg\,m^{-3}}$ are the stellar radius and mean density. Calculate this distance for the initial gas cloud. \m{2}
 
-    জোয়ারীয় বলের প্রভাবে বিচ্ছিন্ন না হয়ে একটি তরল বস্তু তারার কেন্দ্র থেকে ন্যূনতম যে দূরত্বে থাকতে পারে (রোশ সীমা), তা নিচের সূত্র দ্বারা নির্ণয় করা যায়। এখানে $R_\star=6.96\times10^8\,\mathrm{m}$ ও $\rho_\star=1408\,\mathrm{kg\,m^{-3}}$ যথাক্রমে তারার ব্যাসার্ধ ও গড় ঘনত্ব। প্রাথমিক গ্যাসের মেঘটির জন্য এই দূরত্ব নির্ণয় করো।
+    জোয়ারীয় বলের প্রভাবে বিচ্ছিন্ন না হয়ে একটি তরল বস্তু তারার কেন্দ্র থেকে ন্যূনতম যে দূরত্বে থাকতে পারে (রোশ সীমা), তা নিচের সূত্র দ্বারা নির্ণয় করা যায়। এখানে $R_\star=6.96\times10^8\,\mathrm{m}$ ও $\rho_\star=1408\,\mathrm{kg\,m^{-3}}$ যথাক্রমে তারার ব্যাসার্ধ ও গড় ঘনত্ব। প্রাথমিক গ্যাসের মেঘটির জন্য এই দূরত্ব বের কর।
     \[
         d_R=2.44R_\star
         \left(\frac{\rho_\star}{\rho_i}\right)^{1/3}.
@@ -2911,14 +2912,14 @@ Consider a planetary system of radius $150\,\mathrm{AU}$ around a Sun-like star.
 
 \pr{Perturbed Circular Orbit}{R}{2024}
 
-A spacecraft of mass $5000\,\mathrm{kg}$ is in a circular orbit around Earth at an altitude of $15R_\Earth$. It suddenly ejects $500\,\mathrm{kg}$ of its mass radially towards Earth's centre at a speed of $4\,\mathrm{km\,s^{-1}}$ relative to the remaining spacecraft.
+A spacecraft of mass $5000\,\mathrm{kg}$ is in a circular orbit around Earth at an altitude of $15\,\mathrm{R}_\Earth$. It suddenly ejects $500\,\mathrm{kg}$ of its mass radially towards Earth's centre at a speed of $4\,\mathrm{km\,s^{-1}}$ relative to the remaining spacecraft.
 
-$5000\,\mathrm{kg}$ ভরের একটি মহাকাশযান পৃথিবীপৃষ্ঠ থেকে $15R_\Earth$ উচ্চতায় বৃত্তাকার কক্ষপথে ঘুরছে। হঠাৎ সেটি পৃথিবীর কেন্দ্রের দিকে $500\,\mathrm{kg}$ ভরের একটি অংশ ছুড়ে দিল। মহাকাশযানের অবশিষ্ট অংশের সাপেক্ষে নিক্ষিপ্ত অংশটির দ্রুতি $4\,\mathrm{km\,s^{-1}}$।
+$5000\,\mathrm{kg}$ ভরের একটি মহাকাশযান পৃথিবীপৃষ্ঠ থেকে $15\,\mathrm{R}_\Earth$ উচ্চতায় বৃত্তাকার কক্ষপথে ঘুরছে। হঠাৎ সেটি পৃথিবীর কেন্দ্রের দিকে $500\,\mathrm{kg}$ ভরের একটি অংশ ছুড়ে দিল। মহাকাশযানের অবশিষ্ট অংশের সাপেক্ষে নিক্ষিপ্ত অংশটির দ্রুতি $4\,\mathrm{km\,s^{-1}}$।
 
 \begin{enumerate}[a.]
     \item Calculate the speed of the spacecraft before and after ejection. \m{4}
 
-    অংশটি ছুড়ে দেওয়ার ঠিক আগে ও পরে মহাকাশযানের দ্রুতি নির্ণয় করো।
+    অংশটি ছুড়ে দেওয়ার ঠিক আগে ও পরে মহাকাশযানের দ্রুতি বের কর।
 
     \item Compare the entire spacecraft just before ejection with the remaining $4500\,\mathrm{kg}$ immediately afterwards. Calculate the changes in the spacecraft's angular momentum $L$ about Earth's centre and its total mechanical energy $E$. \m{3}
 
@@ -2926,7 +2927,7 @@ $5000\,\mathrm{kg}$ ভরের একটি মহাকাশযান পৃ
 
     \item The eccentricity of an orbit is given below, where $M$ and $m$ are the central and orbiting masses, respectively. Find the maximum and minimum distances of the spacecraft from Earth's centre in its new orbit. \m{4}
 
-    কক্ষপথের উৎকেন্দ্রিকতা $e$ নিচের সূত্র দ্বারা প্রকাশ করা যায়, যেখানে $M$ ও $m$ যথাক্রমে কেন্দ্রীয় ও প্রদক্ষিণকারী বস্তুর ভর। নতুন কক্ষপথে পৃথিবীর কেন্দ্র থেকে মহাকাশযানটির সর্বোচ্চ ও সর্বনিম্ন দূরত্ব নির্ণয় করো।
+    কক্ষপথের উৎকেন্দ্রিকতা $e$ নিচের সূত্র দ্বারা প্রকাশ করা যায়, যেখানে $M$ ও $m$ যথাক্রমে কেন্দ্রীয় ও প্রদক্ষিণকারী বস্তুর ভর। নতুন কক্ষপথে পৃথিবীর কেন্দ্র থেকে মহাকাশযানটির সর্বোচ্চ ও সর্বনিম্ন দূরত্ব বের কর।
     \[
         e=\sqrt{1+\frac{2EL^2}{G^2M^2m^3}}.
     \]
@@ -2958,7 +2959,7 @@ $5000\,\mathrm{kg}$ ভরের একটি মহাকাশযান পৃ
 
     \item Calculate the speed of each star immediately before contact. \m{2}
 
-    পরস্পরকে স্পর্শ করার ঠিক আগে প্রতিটি তারার দ্রুতি নির্ণয় করো।
+    পরস্পরকে স্পর্শ করার ঠিক আগে প্রতিটি তারার দ্রুতি বের কর।
 
     \item Assuming $a\gg R$, calculate the approximate time taken for the stars to collide. \m{4}
 
@@ -2978,7 +2979,7 @@ $5000\,\mathrm{kg}$ ভরের একটি মহাকাশযান পৃ
 \pr{Kepler's Law}{R}{2021}
 Tycho Brahe was a Danish astronomer. Although the telescope had not yet been invented, Tycho developed instruments to measure the positions of stars and planets with remarkable accuracy. He carefully recorded his observations over many years. After Tycho's death in 1601, Johannes Kepler began analysing this wealth of data, which eventually led to his three laws of planetary motion.
 
-টাইকো ব্রাহে ছিলেন একজন ডেনিশ জ্যোতির্বিজ্ঞানী। তখনও দূরবীন আবিষ্কৃত হয়নি। তা সত্ত্বেও টাইকো এমন কিছু যন্ত্র তৈরি করেন, যার সাহায্যে নক্ষত্র ও গ্রহের অবস্থান অত্যন্ত নির্ভুলভাবে পরিমাপ করা যেত। বহু বছর ধরে তিনি এসব পর্যবেক্ষণ যত্নসহকারে লিপিবদ্ধ করেন। ১৬০১ সালে টাইকোর মৃত্যুর পর ইয়োহানেস কেপলার এই বিপুল উপাত্ত বিশ্লেষণ করতে শুরু করেন, যার ফলশ্রুতিতে তিনি গ্রহের গতিসংক্রান্ত তিনটি সূত্র প্রতিষ্ঠা করেন।
+টাইকো ব্রাহে ছিলেন একজন ডেনিশ জ্যোতির্বিজ্ঞানী। তখনও দূরবীন আবিষ্কৃত হয়নি। তা সত্ত্বেও টাইকো এমন কিছু যন্ত্র তৈরি করেন, যার সাহায্যে তারা\footnote{এই বইয়ে ‘তারা’ ও ‘নক্ষত্র’ ভিন্ন অর্থে ব্যবহৃত হয়েছে। সূর্যের মতো জ্যোতিষ্ককে বলেছি তারা। প্রাচীন ভারতীয় জ্যোতির্বিজ্ঞানে চাঁদের চলার পথের একেকটি অঞ্চলকে বলা হয় নক্ষত্র বা চন্দ্রাবাস। দেখো \href{https://rajit13.github.io/astro-bangla-dict.html\#nakshatra}{\textcolor{bdoaaBurgundy}{তারা বনাম নক্ষত্র}}।} ও গ্রহের অবস্থান অত্যন্ত নির্ভুলভাবে পরিমাপ করা যেত। বহু বছর ধরে তিনি এসব পর্যবেক্ষণ যত্নসহকারে লিপিবদ্ধ করেন। ১৬০১ সালে টাইকোর মৃত্যুর পর ইয়োহানেস কেপলার এই বিপুল উপাত্ত বিশ্লেষণ করতে শুরু করেন। এভাবেই তিনি গ্রহের গতিসংক্রান্ত তিনটি সূত্র প্রতিষ্ঠা করেন।
 
 \begin{enumerate}[a.]
     \item Escape velocity is the minimum speed required for an object to escape the gravitational attraction of a celestial body. Derive an expression for the escape velocity at a distance $r$ from the centre of a planet of mass $M$. \m{2}
@@ -3001,9 +3002,9 @@ Tycho Brahe was a Danish astronomer. Although the telescope had not yet been inv
 
     গ্রহের মহাকর্ষীয় আকর্ষণ থেকে মুক্ত হতে নিকটবিন্দু ও দূরবিন্দুতে উপগ্রহের দ্রুতি ন্যূনতম কতটুকু বৃদ্ধি করতে হবে? কোন অবস্থানে দ্রুতি কম বাড়ালেই চলবে?
 
-    \item The planet orbits a Sun-like star at a distance of $2\,\mathrm{AU}$. The satellite is at apoapsis ($d_a=4R_\Earth$), farthest from the star. The spherical satellite has an albedo of $A_b=0.7$, a uniform surface temperature and emits thermal radiation as a blackbody. Neglecting the planet's shadow and radiation, calculate the satellite's equilibrium temperature. \m{4}
+    \item The planet orbits a Sun-like star at a distance of $2\,\mathrm{AU}$. The satellite is at apoapsis ($d_a=4\,\mathrm{R}_\Earth$), farthest from the star. The spherical satellite has an albedo of $A_b=0.7$, a uniform surface temperature and emits thermal radiation as a blackbody. Neglecting the planet's shadow and radiation, calculate the satellite's equilibrium temperature. \m{4}
 
-    গ্রহটি একটি সূর্যসদৃশ তারাকে $2\,\mathrm{AU}$ দূরত্বে প্রদক্ষিণ করে। উপগ্রহটি দূরবিন্দুতে ($d_a=4R_\Earth$), তারাটি থেকে সর্বোচ্চ দূরত্বে অবস্থান করছে। গোলাকার উপগ্রহটির আলবিডো $A_b=0.7$, পৃষ্ঠের তাপমাত্রা সর্বত্র সমান এবং এটি কৃষ্ণবস্তুর মতো তাপ বিকিরণ করে। গ্রহের ছায়া ও বিকিরণ উপেক্ষা করে উপগ্রহটির সাম্যাবস্থার তাপমাত্রা নির্ণয় করো।
+    গ্রহটি একটি সূর্যসদৃশ তারাকে $2\,\mathrm{AU}$ দূরত্বে প্রদক্ষিণ করে। উপগ্রহটি দূরবিন্দুতে ($d_a=4\,\mathrm{R}_\Earth$), তারাটি থেকে সর্বোচ্চ দূরত্বে অবস্থান করছে। গোলাকার উপগ্রহটির আলবিডো $A_b=0.7$, পৃষ্ঠের তাপমাত্রা সর্বত্র সমান এবং এটি কৃষ্ণবস্তুর মতো তাপ বিকিরণ করে। গ্রহের ছায়া ও বিকিরণ উপেক্ষা করে উপগ্রহটির সাম্যাবস্থার তাপমাত্রা বের কর।
 \end{enumerate}
 \bdoaaresult{a) $v_e=\sqrt{2GM/r}$; b) $v_p^2-v_a^2=2GM(1/d_p-1/d_a)$; c) $d_pv_p=d_av_a$; d) Parabolic trajectory, $E=0$; e) $\Delta v_p=\sqrt{2GM/d_p}-v_p$, $\Delta v_a=\sqrt{2GM/d_a}-v_a$, smaller at periapsis; f) $146\,\mathrm K$.}
 
